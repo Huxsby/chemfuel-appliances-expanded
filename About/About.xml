@@ -35,6 +35,7 @@
     <li>VanillaExpanded.VChemfuelE</li>
     <li>VanillaExpanded.VFEProduction</li>
     <li>VanillaExpanded.HelixienGas</li>
+	<li>OskarPotocki.VFE.Empire</li>
   </loadAfter>
   <description>Extra Appliances for your colony.</description>
 </ModMetaData>

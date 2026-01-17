@@ -77,6 +77,9 @@
           <isMealSource>true</isMealSource>
           <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
           <heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
+		  <workTableRoomRole>Kitchen</workTableRoomRole>
+		  <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+
         </building>
         <designationHotKey>Misc8</designationHotKey>
         <placeWorkers>
@@ -174,6 +177,9 @@
         </comps>
         <building>
             <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+		  <workTableRoomRole>Workshop</workTableRoomRole>
+		  <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+
         </building>
         <designationHotKey>Misc7</designationHotKey>
         <placeWorkers>

@@ -226,6 +226,8 @@
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
 			<heatPerTickWhileWorking>0.32</heatPerTickWhileWorking>
 			<forceShowRoomStats>true</forceShowRoomStats>
+		  <workTableRoomRole>Workshop</workTableRoomRole>
+		  <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
 			<buildingTags>
 				<li>Production</li>
 			</buildingTags>
@@ -374,6 +376,9 @@
 		</inspectorTabs>
 		<building>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
+		  <workTableRoomRole>Workshop</workTableRoomRole>
+		  <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+
 		</building>
 		<comps>
 			<li Class="CompProperties_Refuelable">
@@ -485,6 +490,9 @@
 		<building>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
 			<heatPerTickWhileWorking>0.32</heatPerTickWhileWorking>
+		  <workTableRoomRole>Workshop</workTableRoomRole>
+		  <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+
 		</building>
 		<designationHotKey>Misc10</designationHotKey>
 		<placeWorkers>
@@ -760,6 +768,8 @@
 			<isMealSource>true</isMealSource>
 			<spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
 			<heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
+      <workTableRoomRole>Kitchen</workTableRoomRole>
+      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
 		</building>
 		<placeWorkers>
 			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
