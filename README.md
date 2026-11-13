@@ -2,6 +2,8 @@
 
 Chemfuel-powered appliances for RimWorld: workbenches, stoves, smelters, a crematorium, heaters, coolers, lights, sun lamps, braziers, turbines and a chemfuel deep drill, with extra content for Vanilla Expanded mods.
 
+On the Steam Workshop: [Chemfuel Appliances Expanded (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3838917129).
+
 A continuation of [Appliances Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359) by Scorpio, for RimWorld **1.6 and 1.7** (tested on 1.7). The 1.3 to 1.5 folders are kept as the original left them and declared so the Workshop accepts the upload, but they are neither updated nor tested. Package ID: `huxsby.chemfuelappliances`.
 
 ## Credits
