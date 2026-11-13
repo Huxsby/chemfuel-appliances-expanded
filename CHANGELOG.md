@@ -2,6 +2,14 @@
 
 Release notes of Chemfuel Appliances Expanded (Continued), newest first.
 
+## 1.0.1
+
+1.0.1 - first Workshop release of Chemfuel Appliances Expanded (Continued). Everything listed in the description is new in this continuation; full notes in the 1.0.0 entry of the change notes.
+
+### Changes since 1.0.0
+- RimWorld 1.3 to 1.5 are declared too, so the Workshop accepts the upload. That content is kept as the original left it, without updates or testing: on those versions the original mod is the better choice. 1.6 and 1.7 are the maintained versions.
+- An unused copy of the Vanilla Furniture Expanded - Power content was removed (it never loaded).
+
 ## 1.0.0
 
 1.0.0 - first release of Chemfuel Appliances Expanded (Continued), for RimWorld 1.6 and 1.7 (tested on 1.7).

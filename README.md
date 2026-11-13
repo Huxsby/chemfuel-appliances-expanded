@@ -2,7 +2,7 @@
 
 Chemfuel-powered appliances for RimWorld: workbenches, stoves, smelters, a crematorium, heaters, coolers, lights, sun lamps, braziers, turbines and a chemfuel deep drill, with extra content for Vanilla Expanded mods.
 
-A continuation of [Appliances Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359) by Scorpio, for RimWorld **1.6 and 1.7** (tested on 1.7). Package ID: `huxsby.chemfuelappliances`.
+A continuation of [Appliances Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359) by Scorpio, for RimWorld **1.6 and 1.7** (tested on 1.7). The 1.3 to 1.5 folders are kept as the original left them and declared so the Workshop accepts the upload, but they are neither updated nor tested. Package ID: `huxsby.chemfuelappliances`.
 
 ## Credits
 
@@ -33,7 +33,7 @@ About/            name, package ID, credits, preview
 Languages/        strings of the mod's own code
 Patches/          patches shared by every game version
 Textures/         art (Sir Van and Argon)
-1.3/ 1.4/ 1.5/    older game versions, kept as the original left them
+1.3/ 1.4/ 1.5/    older game versions, kept as the original left them (declared, not maintained)
 1.6/              the current content: Defs, patches, assemblies and C# source
   Source/         the main assembly (builds for 1.6 and, with -p:GameVersion=1.7, for 1.7)
   VChemE/Source/  the assembly used with Vanilla Chemfuel Expanded (needs VEF's PipeSystem)

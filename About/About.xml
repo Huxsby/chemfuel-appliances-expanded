@@ -10,13 +10,17 @@
     <li>Argon</li>
     <li>Huxsby</li>
   </authors>
-  <!-- 1.3 to 1.5 stay in the package as upstream left them, but this continuation neither
-       tests nor maintains them: it only declares the versions that are tested. -->
+  <!-- 1.3 to 1.5 are declared because their load folders ship and the Workshop uploader
+       refuses a loadFolders.xml version missing here. That
+       content stays as upstream left it: only 1.6 and 1.7 are tested and maintained. -->
   <supportedVersions>
+    <li>1.3</li>
+    <li>1.4</li>
+    <li>1.5</li>
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.0.0</modVersion>
+  <modVersion>1.0.1</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -51,7 +55,7 @@
   </loadAfter>
   <description>Chemfuel-powered appliances for your colony: workbenches, stoves, smelters, a crematorium, heaters, coolers, lights, sun lamps, braziers, turbines and a chemfuel deep drill, with extra content for Vanilla Expanded mods.
 
-This is a continuation of Appliances Expanded by Scorpio for RimWorld 1.6 and 1.7 (tested on 1.7).
+This is a continuation of Appliances Expanded by Scorpio for RimWorld 1.6 and 1.7 (tested on 1.7). The content for 1.3 to 1.5 is kept as the original left it, without updates or testing.
 
 WHAT'S NEW IN THIS CONTINUATION
 - Appliances that burn fuel all the time (lamps, sun lamps, braziers, turbines, heater and cooler) can be switched off with the usual toggle (V). Off, they burn nothing; switching back on costs a short warm-up.
