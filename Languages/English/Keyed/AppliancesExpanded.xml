@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Inspect panel of a switched-off appliance: {0} amount, {1} fuel (chemfuel, wood...) -->
+  <AE_RestartCost>Switching back on costs {0} {1} (warm-up).</AE_RestartCost>
+</LanguageData>

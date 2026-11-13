@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Empty on purpose: it hides the root Patches/RoyaltyPatches.xml in 1.6 and 1.7 (for each
+  relative path, the game only loads the file of the last loadFolders.xml folder that has
+  it: DirectXmlLoader.XmlAssetsInModFolder).
+
+  That file adds the chemfuel braziers to the throne room requirements and to meditation
+  focus, just like 1.6/Royalty/Patches/RoyaltyPatchVanilla.xml. With both (and
+  RoyalRoom.xml, which upstream added in its last commit and was removed here), each
+  brazier appeared three times in the list and RoomRequirement_ThingAnyOfCount counted it
+  three times: a single chemfuel brazier met a knight's "2 braziers". Besides, the root one
+  loads without Royalty, and without RoyalTitleDef its patch fails.
+
+  The root one is not deleted because 1.3, 1.4 and 1.5 also load it, and they are not touched.
+-->
+<Patch>
+</Patch>

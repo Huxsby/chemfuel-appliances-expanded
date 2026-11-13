@@ -1,0 +1,5 @@
+# Build outputs (the DLLs in the Assemblies/ folders ARE versioned: the game loads them)
+bin/
+obj/
+.vs/
+*.user

@@ -18,8 +18,11 @@ namespace AppliancesExpanded
         }
         public override void TickRare()
         {
-            if (!compRefuelable.HasFuel)
+            // Switched off (toggle, V): no cooling and no fuel, like vanilla's cooler without
+            // power. It used to check only the fuel and kept running.
+            if (!compRefuelable.HasFuel || !FlickUtility.WantsToBeOn(this))
             {
+                compTempControl.operatingAtHighPower = false;
                 return;
             }
             IntVec3 intVec = base.Position + IntVec3.South.RotatedBy(base.Rotation);
@@ -71,7 +74,8 @@ namespace AppliancesExpanded
         }
         public override void TickRare()
         {
-            if (compRefuelable.HasFuel)
+            // Same as the cooler: switched off means no heat and no fuel.
+            if (compRefuelable.HasFuel && FlickUtility.WantsToBeOn(this))
             {
                 float ambientTemperature = base.AmbientTemperature;
                 float num = (ambientTemperature < 20f) ? 1f : ((!(ambientTemperature > 120f)) ? Mathf.InverseLerp(120f, 20f, ambientTemperature) : 0f);
@@ -88,6 +92,10 @@ namespace AppliancesExpanded
                     compRefuelable.ConsumeFuel(compRefuelable.ConsumptionRatePerTick * compTempControl.Props.lowPowerConsumptionFactor);
                 }
                 compTempControl.operatingAtHighPower = flag;
+            }
+            else
+            {
+                compTempControl.operatingAtHighPower = false;
             }
         }
     }

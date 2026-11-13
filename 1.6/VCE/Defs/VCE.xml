@@ -84,8 +84,9 @@
 					<li>ToolCabinet</li>
 				</linkableFacilities>
 			</li>
-			<li>
-				<compClass>CompReportWorkSpeed</compClass>
+			<!-- With its properties, like vanilla's workbenches: with a bare <li><compClass>, the inspect panel threw InvalidCastException -->
+			<li Class="CompProperties_ReportWorkSpeed">
+				<workSpeedStat>WorkTableWorkSpeedFactor</workSpeedStat>
 			</li>
 		</comps>
 		<placeWorkers>
@@ -371,8 +372,9 @@
 					<li>ToolCabinet</li>
 				</linkableFacilities>
 			</li>
-			<li>
-				<compClass>CompReportWorkSpeed</compClass>
+			<!-- With its properties, like vanilla's workbenches: with a bare <li><compClass>, the inspect panel threw InvalidCastException -->
+			<li Class="CompProperties_ReportWorkSpeed">
+				<workSpeedStat>WorkTableWorkSpeedFactor</workSpeedStat>
 			</li>
 		</comps>
 		<placeWorkers>

@@ -1,1 +1,51 @@
-# Appliances-Expanded-
+# Chemfuel Appliances Expanded (Continued)
+
+Chemfuel-powered appliances for RimWorld: workbenches, stoves, smelters, a crematorium, heaters, coolers, lights, sun lamps, braziers, turbines and a chemfuel deep drill, with extra content for Vanilla Expanded mods.
+
+A continuation of [Appliances Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359) by Scorpio, for RimWorld **1.6 and 1.7** (tested on 1.7). Package ID: `huxsby.chemfuelappliances`.
+
+## Credits
+
+Original mod: [Appliances Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359) by Scorpio ([original repository](https://github.com/Scorpiopt/Appliances-Expanded-)).
+
+- **Scorpio**: direction and XML
+- **Taranchuk**: C#
+- **Sir Van**: art and infographics
+- **Argon**: art and XML
+
+Continued with the permission Scorpio gave to anyone who wishes to continue his mods, as long as the original and its contributors are credited. The history of this repository starts with Scorpio's own commits.
+
+## Requirements
+
+- [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
+- [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
+
+Optional content loads only with Royalty, Ideology, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Power and Production, Vanilla Factions Expanded - Empire, Helixien Gas or Better Architect Menu (see `loadFolders.xml`). Not compatible with Combat Extended.
+
+## Moving from the original
+
+Do not run this together with the original Appliances Expanded (`scpchemfuel.appliances`): both define the same buildings. Unsubscribe from the original first. The buildings keep their internal names, so they stay in your saves.
+
+## Layout
+
+```
+About/            name, package ID, credits, preview
+Languages/        strings of the mod's own code
+Patches/          patches shared by every game version
+Textures/         art (Sir Van and Argon)
+1.3/ 1.4/ 1.5/    older game versions, kept as the original left them
+1.6/              the current content: Defs, patches, assemblies and C# source
+  Source/         the main assembly (builds for 1.6 and, with -p:GameVersion=1.7, for 1.7)
+  VChemE/Source/  the assembly used with Vanilla Chemfuel Expanded (needs VEF's PipeSystem)
+1.7/              only what differs on 1.7: the assemblies built for .NET 10 and Harmony 3
+```
+
+On 1.7 the game loads the 1.6 folders and then `1.7` on top, so a file in `1.7/` replaces the one with the same path in `1.6/`.
+
+## Bug reports and pull requests
+
+Bug reports are welcome on the Steam page or as issues here: please include your `Player.log` and mod list. Pull requests should change `1.6/` (and `1.7/` only for what must differ there); the older version folders are not edited. The C# is built with the .NET SDK against the `Krafs.Rimworld.Ref` NuGet packages; the game's own DLLs are never committed.
+
+## License
+
+The original mod has no license. This continuation does not add one to code and art it does not own; Scorpio's permission covers continuing and distributing the mod with the credits above.

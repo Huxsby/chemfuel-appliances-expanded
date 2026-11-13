@@ -1,76 +1,72 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The mod's second assembly: the ThingComp of the infinite deepchem extractor
+    (CA_InfiniteDeepchemPumpjack). Only loaded with Vanilla Chemfuel Expanded.
+
+    It depends on PipeSystem, part of Vanilla Expanded Framework. There is no NuGet
+    package and its DLL is never copied into the repo: it builds against the copy Steam
+    has installed (VefDir), the same one the game will load. Without VEF installed this
+    project does not build; the versioned DLL still works.
+
+    GameVersion, as in the main one:
+      1.7 (-p:GameVersion=1.7): net10.0 against 1.7's PipeSystem. Output to
+          1.7/VChemE/Assemblies/, which in 1.7 hides the 1.6 DLL.
+      1.6 (default): net48 against 1.6's PipeSystem, to ../Assemblies/.
+  -->
+
   <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{97FA1308-3ED7-41D8-827D-0CC3A3291EE8}</ProjectGuid>
-    <OutputType>Library</OutputType>
-    <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>VChemEAppliances</RootNamespace>
+    <GameVersion Condition="'$(GameVersion)' == ''">1.6</GameVersion>
     <AssemblyName>VChemEAppliances</AssemblyName>
-    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
-    <FileAlignment>512</FileAlignment>
-    <Deterministic>true</Deterministic>
-    <TargetFrameworkProfile />
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <DebugSymbols>false</DebugSymbols>
-    <DebugType>none</DebugType>
-    <Optimize>false</Optimize>
-    <OutputPath>..\Assemblies\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
+    <RootNamespace>VChemEAppliances</RootNamespace>
     <LangVersion>latest</LangVersion>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <!-- Upstream's Properties/AssemblyInfo.cs is kept. -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <VefDir Condition="'$(VefDir)' == ''">$(VEF_DIR_WSL)</VefDir>
+    <PipeSystemDll>$(VefDir)/$(GameVersion)/Assemblies/PipeSystem.dll</PipeSystemDll>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <DebugType>pdbonly</DebugType>
-    <Optimize>true</Optimize>
-    <OutputPath>bin\Release\</OutputPath>
-    <DefineConstants>TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
+
+  <PropertyGroup Condition="'$(GameVersion)' == '1.6'">
+    <TargetFramework>net48</TargetFramework>
+    <OutputPath>../Assemblies/</OutputPath>
   </PropertyGroup>
-  <ItemGroup>
-    <Reference Include="PipeSystem">
-      <HintPath>..\..\..\..\VanillaExpandedFramework\1.5\Assemblies\PipeSystem.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="System" />
-    <Reference Include="System.Core" />
-    <Reference Include="System.Xml.Linq" />
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="Microsoft.CSharp" />
-    <Reference Include="System.Data" />
-    <Reference Include="System.Net.Http" />
-    <Reference Include="System.Xml" />
-    <Reference Include="VCHE">
-      <HintPath>..\..\..\..\VanillaChemfuelExpanded\1.5\Assemblies\VCHE.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-  </ItemGroup>
+
+  <PropertyGroup Condition="'$(GameVersion)' == '1.7'">
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputPath>../../../1.7/VChemE/Assemblies/</OutputPath>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
   <ItemGroup>
     <Compile Include="VChemEAppliancesMod.cs" />
-    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties/AssemblyInfo.cs" />
   </ItemGroup>
+
+  <ItemGroup Condition="'$(GameVersion)' == '1.6'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(GameVersion)' == '1.7'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5005-unstable" />
+  </ItemGroup>
+
   <ItemGroup>
-    <PackageReference Include="Krafs.Publicizer">
-      <Version>2.3.0</Version>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
-    <PackageReference Include="Krafs.Rimworld.Ref">
-      <Version>1.6.4528-beta</Version>
-    </PackageReference>
-    <PackageReference Include="Lib.Harmony">
-      <ExcludeAssets>runtime</ExcludeAssets>
-      <Version>2.3.6</Version>
-      <IncludeAssets>compile; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
+    <!-- Private=false: PipeSystem.dll is not copied next to the mod's DLL. -->
+    <Reference Include="PipeSystem">
+      <HintPath>$(PipeSystemDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
   </ItemGroup>
-  <ItemGroup>
-    <Publicize Include="Assembly-CSharp" />
-  </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+
+  <Target Name="CheckPipeSystem" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(PipeSystemDll)')" Text="Cannot find Vanilla Expanded Framework's PipeSystem.dll at '$(PipeSystemDll)'. Subscribe to VEF on Steam or give its folder with -p:VefDir=... (VEF_DIR_WSL in environment/env.sh)." />
+  </Target>
+
 </Project>

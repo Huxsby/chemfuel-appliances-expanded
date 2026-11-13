@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Better Architect Menu (ferny.BetterArchitect) compatibility. Only loaded with that mod
+  active (loadFolders.xml).
+
+  Why here: Better Architect ships its own folder for Appliances Expanded, but conditions it
+  on the original's packageId (scpchemfuel.appliances), so with this continuation's id it
+  does not apply. Their patch is not copied (it has no license): this one follows its own
+  rule, that each appliance goes to the category where Better Architect puts its vanilla
+  (or VCE, VFE Production and VChemE) counterpart, so the chemfuel stove sits next to the
+  wood one and not in a separate menu.
+
+  Turbines are already in Power, like vanilla's generators, and lamps inherit from
+  LampBase, which Better Architect sends to Ferny_Lighting: no need to touch them.
+
+  Each block first checks that the category exists (if Better Architect renames it, the
+  appliance stays where it was instead of giving an error) and, when its appliances depend
+  on a DLC or another mod, that they are loaded.
+-->
+<Patch>
+
+  <!-- Kitchen: FueledStove, VCE_Grill, VCE_ElectricPot, VCE_DeepFrier, VFE_TableStoveLarge -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_Kitchen"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="CE_ChemfuelStove" or defName="CE_ChemfuelGrill" or defName="CE_ChemfuelPot" or defName="CE_ChemfuelDeepFrier" or defName="CE_AirFryer" or defName="CA_ChemfuelStoveLarge"]/designationCategory</xpath>
+      <value>
+        <designationCategory>Ferny_Kitchen</designationCategory>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Production: FueledSmithy, VFE_TableSmithyLarge, DeepDrill -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_Production"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="CA_ChemfuelSmithy" or defName="CE_FueledSmithyLarge" or defName="SCP_ChemDrill"]/designationCategory</xpath>
+      <value>
+        <designationCategory>Ferny_Production</designationCategory>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Processing: ElectricSmelter, ElectricCrematorium -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_ProcessingProduction"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="CA_ChemfuelSmelter" or defName="CA_ChemfuelCrematorium"]/designationCategory</xpath>
+      <value>
+        <designationCategory>Ferny_ProcessingProduction</designationCategory>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Temperature: Heater, Cooler -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_Heating"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="CAS_ChemfuelHeater"]/designationCategory</xpath>
+      <value>
+        <designationCategory>Ferny_Heating</designationCategory>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_Cooling"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="CAS_ChemfuelCooler"]/designationCategory</xpath>
+      <value>
+        <designationCategory>Ferny_Cooling</designationCategory>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Lighting: Brazier, DarklightBrazier (the braziers only exist with Royalty or Ideology) -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_Lighting"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="CA_ChemfuelBrazier" or defName="CA_ChemfuelBrazierDark"]/designationCategory</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="CA_ChemfuelBrazier" or defName="CA_ChemfuelBrazierDark"]/designationCategory</xpath>
+        <value>
+          <designationCategory>Ferny_Lighting</designationCategory>
+        </value>
+      </match>
+    </match>
+  </Operation>
+
+  <!-- Chemfuel network: VCHE_DeepchemPumpjack. The category only exists with VChemE -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/DesignationCategoryDef[defName="Ferny_ChemfuelNetwork"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="CA_InfiniteDeepchemPumpjack" or defName="CE_InfiniteChemfuelPump"]/designationCategory</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="CA_InfiniteDeepchemPumpjack" or defName="CE_InfiniteChemfuelPump"]/designationCategory</xpath>
+        <value>
+          <designationCategory>Ferny_ChemfuelNetwork</designationCategory>
+        </value>
+      </match>
+    </match>
+  </Operation>
+
+</Patch>

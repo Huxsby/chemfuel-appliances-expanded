@@ -1,29 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Appliances Expanded</name>
-  <author>Scorpio</author>
+  <name>Chemfuel Appliances Expanded (Continued)</name>
+  <packageId>huxsby.chemfuelappliances</packageId>
+  <!-- Mandatory credit: it is the condition of Scorpio's permission. -->
+  <authors>
+    <li>Scorpio</li>
+    <li>Taranchuk</li>
+    <li>Sir Van</li>
+    <li>Argon</li>
+    <li>Huxsby</li>
+  </authors>
+  <!-- 1.3 to 1.5 stay in the package as upstream left them, but this continuation neither
+       tests nor maintains them: it only declares the versions that are tested. -->
   <supportedVersions>
-    <li>1.3</li>
-    <li>1.4</li>
-    <li>1.5</li>
-      <li>1.6</li>
+    <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
-  <packageId>scpchemfuel.appliances</packageId>
+  <modVersion>1.0.0</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
       <displayName>Harmony</displayName>
       <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
     </li>
     <li>
       <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
       <displayName>Vanilla Expanded Framework</displayName>
-      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=1854607105</steamWorkshopUrl>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2023507013</steamWorkshopUrl>
     </li>
   </modDependencies>
-   <loadBefore>
-	<li>bambaryla.VCEPU</li>
+  <!-- The original defines the same Defs: with both active, the game duplicates every building. -->
+  <incompatibleWith>
+    <li>scpchemfuel.appliances</li>
+  </incompatibleWith>
+  <loadBefore>
+    <li>bambaryla.VCEPU</li>
   </loadBefore>
   <loadAfter>
     <li>Ludeon.RimWorld</li>
@@ -35,7 +47,28 @@
     <li>VanillaExpanded.VChemfuelE</li>
     <li>VanillaExpanded.VFEProduction</li>
     <li>VanillaExpanded.HelixienGas</li>
-	<li>OskarPotocki.VFE.Empire</li>
+    <li>OskarPotocki.VFE.Empire</li>
   </loadAfter>
-  <description>Extra Appliances for your colony.</description>
+  <description>Chemfuel-powered appliances for your colony: workbenches, stoves, smelters, a crematorium, heaters, coolers, lights, sun lamps, braziers, turbines and a chemfuel deep drill, with extra content for Vanilla Expanded mods.
+
+This is a continuation of Appliances Expanded by Scorpio for RimWorld 1.6 and 1.7 (tested on 1.7).
+
+WHAT'S NEW IN THIS CONTINUATION
+- Appliances that burn fuel all the time (lamps, sun lamps, braziers, turbines, heater and cooler) can be switched off with the usual toggle (V). Off, they burn nothing; switching back on costs a short warm-up.
+- Sun lamps work like the vanilla one: dark and burning no fuel at night.
+- Fixes: the heater and cooler kept running when switched off; the crematorium burned fuel while idle; the deep fryers threw an error in their info panel; the darklight brazier had an orange flame; chemfuel braziers counted three times towards throne room requirements; red errors without Royalty.
+- Vanilla Furniture Expanded - Production: the chemfuel smithy and stove link to its cabinets and kitchen sink.
+- Better Architect Menu: each appliance sits next to its vanilla counterpart.
+
+CREDITS
+Original mod: Appliances Expanded by Scorpio
+https://steamcommunity.com/sharedfiles/filedetails/?id=2869098359
+Scorpio: direction and XML
+Taranchuk: C#
+Sir Van: art and infographics
+Argon: art and XML
+Continued with the permission Scorpio gave to anyone who wishes to continue the mod, as long as the original and its contributors are credited.
+
+MOVING FROM THE ORIGINAL
+This version uses its own package ID. Do not run it together with the original Appliances Expanded: unsubscribe from the original first. The buildings keep the same internal names, so they stay in your saves (tested); the game will warn that the mod list changed.</description>
 </ModMetaData>
