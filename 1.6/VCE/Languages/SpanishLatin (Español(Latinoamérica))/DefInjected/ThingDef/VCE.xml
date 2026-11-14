@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: healthy fried meat -->
+  <CE_DeepFriedBigMeatNoBadHediff.label>carne frita saludable</CE_DeepFriedBigMeatNoBadHediff.label>
+  <!-- EN: Meat tenderized then filleted, then rolled in a thick batter before being air fried. The end result is a tasty soul food - Not quite as filling as a meal, but very pleasing to eat. -->
+  <CE_DeepFriedBigMeatNoBadHediff.description>Carne ablandada, fileteada y rebozada en una masa espesa antes de freírla con aire. El resultado es una comida sabrosa y reconfortante: no llena tanto como una comida completa, pero es muy agradable de comer.</CE_DeepFriedBigMeatNoBadHediff.description>
+  <!-- EN: healthy fried vegetables -->
+  <CE_DeepFriedVegetablesNoBadHediff.label>verduras fritas saludables</CE_DeepFriedVegetablesNoBadHediff.label>
+  <!-- EN: Vegetables julienned then patted dry before being air fried until golden brown. As crispy and pleasing as they are, these deep fried treats are not as filling as a normal meal. -->
+  <CE_DeepFriedVegetablesNoBadHediff.description>Verduras cortadas en juliana y secadas antes de freírlas con aire hasta dorarlas. Por crujientes y agradables que sean, no llenan tanto como una comida normal.</CE_DeepFriedVegetablesNoBadHediff.description>
+  <!-- EN: chemfuel deep fryer -->
+  <CE_ChemfuelDeepFrier.label>freidora de quimbustible</CE_ChemfuelDeepFrier.label>
+  <!-- EN: A deep fryer is a kitchen appliance used for deep frying, and this particular model uses chemfuel to power itself. Deep frying is a method of cooking by submerging food into oil at high heat, typically between temperatures of 350 °F and 375 °F (175 °C to 190 °C). -->
+  <CE_ChemfuelDeepFrier.description>Una freidora es un aparato de cocina que fríe los alimentos sumergiéndolos en aceite, normalmente entre 175 °C y 190 °C. Este modelo funciona con quimbustible.</CE_ChemfuelDeepFrier.description>
+  <!-- EN: chemfuel grill -->
+  <CE_ChemfuelGrill.label>parrilla de quimbustible</CE_ChemfuelGrill.label>
+  <!-- EN: A grill is a device that cooks food by applying heat from below. This is a chemfuel powered grill that needs chemfuel as fuel to work. -->
+  <CE_ChemfuelGrill.description>Una parrilla cocina los alimentos con calor desde abajo. Esta funciona con quimbustible.</CE_ChemfuelGrill.description>
+  <!-- EN: chemfuel pot -->
+  <CE_ChemfuelPot.label>olla de quimbustible</CE_ChemfuelPot.label>
+  <!-- EN: Soup is ancient as time itself, well almost. This is a chemfuel powered cooking pot, which needs chemfuel to work. -->
+  <CE_ChemfuelPot.description>La sopa es casi tan antigua como el propio tiempo. Esta olla funciona con quimbustible.</CE_ChemfuelPot.description>
+  <!-- EN: air fryer -->
+  <CE_AirFryer.label>freidora de aire</CE_AirFryer.label>
+  <!-- EN: An air fryer is a small countertop convection oven designed to simulate deep frying without submerging the food in oil. A fan circulates hot air at high speed, producing a crisp layer via browning reactions. Much healthier than deep frying. -->
+  <CE_AirFryer.description>Una freidora de aire es un pequeño horno de convección de encimera que imita la fritura sin sumergir la comida en aceite. Un ventilador hace circular aire caliente a gran velocidad y forma una capa crujiente. Mucho más sana que la fritura.</CE_AirFryer.description>
+</LanguageData>

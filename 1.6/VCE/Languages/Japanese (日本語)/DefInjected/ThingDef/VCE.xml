@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: healthy fried meat -->
+  <CE_DeepFriedBigMeatNoBadHediff.label>ヘルシーなフライドミート</CE_DeepFriedBigMeatNoBadHediff.label>
+  <!-- EN: Meat tenderized then filleted, then rolled in a thick batter before being air fried. The end result is a tasty soul food - Not quite as filling as a meal, but very pleasing to eat. -->
+  <CE_DeepFriedBigMeatNoBadHediff.description>叩いて柔らかくした肉を切り分け、厚い衣をつけてエアフライヤーで揚げたもの。おいしいソウルフードで、食事ほどお腹は満たされないが、とても満足感がある。</CE_DeepFriedBigMeatNoBadHediff.description>
+  <!-- EN: healthy fried vegetables -->
+  <CE_DeepFriedVegetablesNoBadHediff.label>ヘルシーなフライドベジタブル</CE_DeepFriedVegetablesNoBadHediff.label>
+  <!-- EN: Vegetables julienned then patted dry before being air fried until golden brown. As crispy and pleasing as they are, these deep fried treats are not as filling as a normal meal. -->
+  <CE_DeepFriedVegetablesNoBadHediff.description>千切りにして水気を拭いた野菜を、エアフライヤーできつね色に揚げたもの。サクサクでおいしいが、普通の食事ほどお腹は満たされない。</CE_DeepFriedVegetablesNoBadHediff.description>
+  <!-- EN: chemfuel deep fryer -->
+  <CE_ChemfuelDeepFrier.label>フライヤー(液化燃料)</CE_ChemfuelDeepFrier.label>
+  <!-- EN: A deep fryer is a kitchen appliance used for deep frying, and this particular model uses chemfuel to power itself. Deep frying is a method of cooking by submerging food into oil at high heat, typically between temperatures of 350 °F and 375 °F (175 °C to 190 °C). -->
+  <CE_ChemfuelDeepFrier.description>フライヤーは食材を油に沈めて揚げる調理器具で、油温は通常175°Cから190°C。このモデルは液化燃料で動く。</CE_ChemfuelDeepFrier.description>
+  <!-- EN: chemfuel grill -->
+  <CE_ChemfuelGrill.label>グリル(液化燃料)</CE_ChemfuelGrill.label>
+  <!-- EN: A grill is a device that cooks food by applying heat from below. This is a chemfuel powered grill that needs chemfuel as fuel to work. -->
+  <CE_ChemfuelGrill.description>グリルは下からの熱で食材を焼く。これは液化燃料で動く。</CE_ChemfuelGrill.description>
+  <!-- EN: chemfuel pot -->
+  <CE_ChemfuelPot.label>鍋(液化燃料)</CE_ChemfuelPot.label>
+  <!-- EN: Soup is ancient as time itself, well almost. This is a chemfuel powered cooking pot, which needs chemfuel to work. -->
+  <CE_ChemfuelPot.description>スープは時間そのものと同じくらい古い、と言ってもいい。この鍋は液化燃料で動く。</CE_ChemfuelPot.description>
+  <!-- EN: air fryer -->
+  <CE_AirFryer.label>エアフライヤー</CE_AirFryer.label>
+  <!-- EN: An air fryer is a small countertop convection oven designed to simulate deep frying without submerging the food in oil. A fan circulates hot air at high speed, producing a crisp layer via browning reactions. Much healthier than deep frying. -->
+  <CE_AirFryer.description>エアフライヤーは、食材を油に沈めずに揚げ物を再現する卓上の小型コンベクションオーブン。ファンが熱風を高速で循環させ、カリッとした衣を作る。揚げ物よりずっとヘルシー。</CE_AirFryer.description>
+</LanguageData>

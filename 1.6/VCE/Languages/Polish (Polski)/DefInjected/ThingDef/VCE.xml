@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: healthy fried meat -->
+  <CE_DeepFriedBigMeatNoBadHediff.label>Zdrowe smażone mięso</CE_DeepFriedBigMeatNoBadHediff.label>
+  <!-- EN: Meat tenderized then filleted, then rolled in a thick batter before being air fried. The end result is a tasty soul food - Not quite as filling as a meal, but very pleasing to eat. -->
+  <CE_DeepFriedBigMeatNoBadHediff.description>Mięso rozbite, pokrojone w filety i obtoczone w gęstym cieście, a następnie usmażone we frytownicy beztłuszczowej. Smaczne, sycące jedzenie – nie tak pożywne jak posiłek, ale bardzo przyjemne w jedzeniu.</CE_DeepFriedBigMeatNoBadHediff.description>
+  <!-- EN: healthy fried vegetables -->
+  <CE_DeepFriedVegetablesNoBadHediff.label>Zdrowe smażone warzywa</CE_DeepFriedVegetablesNoBadHediff.label>
+  <!-- EN: Vegetables julienned then patted dry before being air fried until golden brown. As crispy and pleasing as they are, these deep fried treats are not as filling as a normal meal. -->
+  <CE_DeepFriedVegetablesNoBadHediff.description>Warzywa pokrojone w słupki i osuszone, a następnie usmażone na złoto we frytownicy beztłuszczowej. Choć chrupiące i smaczne, nie sycą tak jak zwykły posiłek.</CE_DeepFriedVegetablesNoBadHediff.description>
+  <!-- EN: chemfuel deep fryer -->
+  <CE_ChemfuelDeepFrier.label>Frytownica na chem-paliwo</CE_ChemfuelDeepFrier.label>
+  <!-- EN: A deep fryer is a kitchen appliance used for deep frying, and this particular model uses chemfuel to power itself. Deep frying is a method of cooking by submerging food into oil at high heat, typically between temperatures of 350 °F and 375 °F (175 °C to 190 °C). -->
+  <CE_ChemfuelDeepFrier.description>Frytownica to urządzenie kuchenne do smażenia potraw zanurzonych w oleju, zwykle w temperaturze od 175 °C do 190 °C. Ten model działa na chem-paliwo.</CE_ChemfuelDeepFrier.description>
+  <!-- EN: chemfuel grill -->
+  <CE_ChemfuelGrill.label>Grill na chem-paliwo</CE_ChemfuelGrill.label>
+  <!-- EN: A grill is a device that cooks food by applying heat from below. This is a chemfuel powered grill that needs chemfuel as fuel to work. -->
+  <CE_ChemfuelGrill.description>Grill przyrządza potrawy ciepłem od spodu. Ten działa na chem-paliwo.</CE_ChemfuelGrill.description>
+  <!-- EN: chemfuel pot -->
+  <CE_ChemfuelPot.label>Kocioł na chem-paliwo</CE_ChemfuelPot.label>
+  <!-- EN: Soup is ancient as time itself, well almost. This is a chemfuel powered cooking pot, which needs chemfuel to work. -->
+  <CE_ChemfuelPot.description>Zupa jest niemal tak stara jak sam czas. Ten kocioł działa na chem-paliwo.</CE_ChemfuelPot.description>
+  <!-- EN: air fryer -->
+  <CE_AirFryer.label>Frytownica beztłuszczowa</CE_AirFryer.label>
+  <!-- EN: An air fryer is a small countertop convection oven designed to simulate deep frying without submerging the food in oil. A fan circulates hot air at high speed, producing a crisp layer via browning reactions. Much healthier than deep frying. -->
+  <CE_AirFryer.description>Frytownica beztłuszczowa to mały piekarnik konwekcyjny na blat, który naśladuje smażenie bez zanurzania jedzenia w oleju. Wentylator szybko obraca gorące powietrze i tworzy chrupiącą skórkę. Dużo zdrowsza niż smażenie.</CE_AirFryer.description>
+</LanguageData>

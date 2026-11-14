@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: healthy fried meats x20 -->
+  <CE_DeepFryMeatsNoBadHediff.label>炸健康肉块 x20</CE_DeepFryMeatsNoBadHediff.label>
+  <!-- EN: Deep fry large meat chunks. Air fried food is very tasty. -->
+  <CE_DeepFryMeatsNoBadHediff.description>炸制大块的肉。空气炸锅做的食物非常美味。</CE_DeepFryMeatsNoBadHediff.description>
+  <!-- EN: Deep frying meats. -->
+  <CE_DeepFryMeatsNoBadHediff.jobString>正在炸肉。</CE_DeepFryMeatsNoBadHediff.jobString>
+  <!-- EN: healthy fried vegetables x20 -->
+  <CE_DeepFryVegetables.label>炸健康蔬菜 x20</CE_DeepFryVegetables.label>
+  <!-- EN: Healthy fried vegetables. Air fried food is very tasty. -->
+  <CE_DeepFryVegetables.description>健康的炸蔬菜。空气炸锅做的食物非常美味。</CE_DeepFryVegetables.description>
+  <!-- EN: Deep frying vegetables. -->
+  <CE_DeepFryVegetables.jobString>正在炸蔬菜。</CE_DeepFryVegetables.jobString>
+</LanguageData>

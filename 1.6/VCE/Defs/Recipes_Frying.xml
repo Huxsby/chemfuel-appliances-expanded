@@ -3,7 +3,7 @@
 
 	<RecipeDef>
 		<defName>CE_DeepFryMeatsNoBadHediff</defName>
-		<label>Healthy fried meats x20</label>
+		<label>healthy fried meats x20</label>
 		<description>Deep fry large meat chunks. Air fried food is very tasty.</description>
 		<jobString>Deep frying meats.</jobString>
 		<workSpeedStat>CookSpeed</workSpeedStat>

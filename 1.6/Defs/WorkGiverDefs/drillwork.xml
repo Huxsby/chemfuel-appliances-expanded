@@ -4,7 +4,7 @@
 
   <WorkGiverDef>
     <defName>SCP_ChemDrill</defName>
-    <label>drill at chemfuel deep drill</label>
+    <label>drill at chemfuel-powered excavator</label>
     <giverClass>AppliancesExpanded.WorkGiver_DeepDrillChemfuel</giverClass>
     <workType>Mining</workType>
     <priorityInType>50</priorityInType>

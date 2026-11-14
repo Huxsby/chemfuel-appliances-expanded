@@ -42,6 +42,7 @@
 
   <ItemGroup>
     <Compile Include="AE_DefOf.cs" />
+    <Compile Include="AppliancesExpandedMod.cs" />
     <Compile Include="Building_HeaterFueled.cs" />
     <Compile Include="CompChemfuelDeepDrill.cs" />
     <Compile Include="CompRefuelableAppliance.cs" />

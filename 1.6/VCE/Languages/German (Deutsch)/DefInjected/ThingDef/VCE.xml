@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: healthy fried meat -->
+  <CE_DeepFriedBigMeatNoBadHediff.label>gesundes frittiertes Fleisch</CE_DeepFriedBigMeatNoBadHediff.label>
+  <!-- EN: Meat tenderized then filleted, then rolled in a thick batter before being air fried. The end result is a tasty soul food - Not quite as filling as a meal, but very pleasing to eat. -->
+  <CE_DeepFriedBigMeatNoBadHediff.description>Zartgeklopftes, filetiertes Fleisch, in dickem Teig gewälzt und in der Heißluftfritteuse zubereitet. Das Ergebnis ist leckeres Wohlfühlessen – nicht ganz so sättigend wie eine Mahlzeit, aber sehr angenehm zu essen.</CE_DeepFriedBigMeatNoBadHediff.description>
+  <!-- EN: healthy fried vegetables -->
+  <CE_DeepFriedVegetablesNoBadHediff.label>gesundes frittiertes Gemüse</CE_DeepFriedVegetablesNoBadHediff.label>
+  <!-- EN: Vegetables julienned then patted dry before being air fried until golden brown. As crispy and pleasing as they are, these deep fried treats are not as filling as a normal meal. -->
+  <CE_DeepFriedVegetablesNoBadHediff.description>In Streifen geschnittenes, trockengetupftes Gemüse, in der Heißluftfritteuse goldbraun gebacken. So knusprig und angenehm es auch ist, es sättigt nicht so sehr wie eine normale Mahlzeit.</CE_DeepFriedVegetablesNoBadHediff.description>
+  <!-- EN: chemfuel deep fryer -->
+  <CE_ChemfuelDeepFrier.label>Sprit-Fritteuse</CE_ChemfuelDeepFrier.label>
+  <!-- EN: A deep fryer is a kitchen appliance used for deep frying, and this particular model uses chemfuel to power itself. Deep frying is a method of cooking by submerging food into oil at high heat, typically between temperatures of 350 °F and 375 °F (175 °C to 190 °C). -->
+  <CE_ChemfuelDeepFrier.description>Eine Fritteuse ist ein Küchengerät, das Speisen in heißem Öl gart, meist bei 175 °C bis 190 °C. Dieses Modell läuft mit Sprit.</CE_ChemfuelDeepFrier.description>
+  <!-- EN: chemfuel grill -->
+  <CE_ChemfuelGrill.label>Sprit-Grill</CE_ChemfuelGrill.label>
+  <!-- EN: A grill is a device that cooks food by applying heat from below. This is a chemfuel powered grill that needs chemfuel as fuel to work. -->
+  <CE_ChemfuelGrill.description>Ein Grill gart Speisen mit Hitze von unten. Dieser läuft mit Sprit.</CE_ChemfuelGrill.description>
+  <!-- EN: chemfuel pot -->
+  <CE_ChemfuelPot.label>Sprit-Topf</CE_ChemfuelPot.label>
+  <!-- EN: Soup is ancient as time itself, well almost. This is a chemfuel powered cooking pot, which needs chemfuel to work. -->
+  <CE_ChemfuelPot.description>Suppe ist fast so alt wie die Zeit selbst. Dieser Kochtopf läuft mit Sprit.</CE_ChemfuelPot.description>
+  <!-- EN: air fryer -->
+  <CE_AirFryer.label>Heißluftfritteuse</CE_AirFryer.label>
+  <!-- EN: An air fryer is a small countertop convection oven designed to simulate deep frying without submerging the food in oil. A fan circulates hot air at high speed, producing a crisp layer via browning reactions. Much healthier than deep frying. -->
+  <CE_AirFryer.description>Eine Heißluftfritteuse ist ein kleiner Umluftofen für die Arbeitsplatte, der das Frittieren nachahmt, ohne die Speisen in Öl zu tauchen. Ein Ventilator wälzt heiße Luft mit hoher Geschwindigkeit um und erzeugt eine knusprige Schicht. Viel gesünder als Frittieren.</CE_AirFryer.description>
+</LanguageData>

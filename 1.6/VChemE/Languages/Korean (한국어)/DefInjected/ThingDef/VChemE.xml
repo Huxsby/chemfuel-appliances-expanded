@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: infinite deepchem reactor -->
+  <CA_InfiniteDeepchemPumpjack.label>무한 deepchem 반응로</CA_InfiniteDeepchemPumpjack.label>
+  <!-- EN: Slowly extracts deepchem using atoms extracted from the air and deep crust. A sustainable way to extract Deepchem indefinitely. -->
+  <CA_InfiniteDeepchemPumpjack.description>공기와 깊은 지각에서 추출한 원자로 deepchem을 천천히 뽑아냅니다. deepchem을 끝없이 얻는 지속 가능한 방법입니다.</CA_InfiniteDeepchemPumpjack.description>
+</LanguageData>

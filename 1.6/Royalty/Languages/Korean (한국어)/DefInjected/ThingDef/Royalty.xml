@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: chemfuel brazier -->
+  <CA_ChemfuelBrazier.label>화학연료 화로</CA_ChemfuelBrazier.label>
+  <!-- EN: A chemfuel brazier. Will light the surroundings and create heat. -->
+  <CA_ChemfuelBrazier.description>화학연료를 태우는 화로입니다. 주변을 밝히고 열을 냅니다.</CA_ChemfuelBrazier.description>
+</LanguageData>

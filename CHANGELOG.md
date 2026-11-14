@@ -2,6 +2,29 @@
 
 Release notes of Chemfuel Appliances Expanded (Continued), newest first.
 
+## 1.0.2
+
+1.0.2 - translations, mod settings and a full review against the base game.
+
+### New
+- Translated into Spanish (Spain and Latin America), French, Brazilian Portuguese, Italian, German, Polish, Russian, Simplified and Traditional Chinese, Japanese and Korean, with each language's own RimWorld terms. They are machine-assisted drafts: if something reads wrong in your language, please tell me in the comments.
+- Mod settings: the warm-up cost of switching an appliance back on can be turned off or scaled from 25% to 300%. Switching off always stops the fuel burn.
+
+### Balance
+- Sun lamps grow exactly the zone their growing-zone button makes, like the vanilla one, with a slightly smaller light (as their description always said), for 13 chemfuel a day while lit: what the vanilla sun lamp costs on a chemfuel generator. They used to grow over twice the area for a third of the cost. Crops planted beyond that zone stop growing at night or indoors.
+- Heater and cooler burn 2 chemfuel a day at full power (were 3): a campfire's worth of heat.
+- The cooler's exhaust carries the heat of its fuel: it vents twice the heat it removes, more than an electric cooler.
+- The floodlight only lights at night, as its description says, so it burns half as much.
+
+### Fixes
+- The chemfuel excavator burned only a fraction of its fuel (less the further the camera was), and could drill while switched off.
+- The smelter, crematorium and excavator heated their room for free while idle. Now a small pilot flame, like the vanilla fueled stove.
+- Switching the heater or cooler back on cost 3.75 chemfuel instead of about 0.4.
+- The darklight sun lamp burned twice the fuel of the plain one.
+- With developer mode on, selecting the heater or cooler logged a red error.
+- The chemfuel braziers now count each other for meditation focus.
+- The chemfuel grill no longer shares its name with Vanilla Cooking Expanded's grill; other names and typos.
+
 ## 1.0.1
 
 1.0.1 - first Workshop release of Chemfuel Appliances Expanded (Continued). Everything listed in the description is new in this continuation; full notes in the 1.0.0 entry of the change notes.

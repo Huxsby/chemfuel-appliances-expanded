@@ -2,4 +2,9 @@
 <LanguageData>
   <!-- Inspect panel of a switched-off appliance: {0} amount, {1} fuel (chemfuel, wood...) -->
   <AE_RestartCost>Switching back on costs {0} {1} (warm-up).</AE_RestartCost>
+  <!-- Mod settings -->
+  <AE_Settings_RestartCost>Switching an appliance back on costs a warm-up</AE_Settings_RestartCost>
+  <AE_Settings_RestartCostTip>Lamps, sun lamps, braziers, turbines, the heater and the cooler burn no fuel while switched off (V). With this on, switching them back on costs one hour of consumption plus 2% of the tank, never more than a quarter of it. Off, switching back on is free.</AE_Settings_RestartCostTip>
+  <!-- {0}: a percentage, 100% being the default warm-up -->
+  <AE_Settings_RestartCostScale>Warm-up cost: {0} of the default</AE_Settings_RestartCostScale>
 </LanguageData>

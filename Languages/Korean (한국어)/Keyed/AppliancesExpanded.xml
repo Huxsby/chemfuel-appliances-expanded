@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: Switching back on costs {0} {1} (warm-up). -->
+  <AE_RestartCost>다시 켜려면 {1} {0}이(가) 필요합니다 (예열).</AE_RestartCost>
+  <!-- EN: Switching an appliance back on costs a warm-up -->
+  <AE_Settings_RestartCost>기기를 다시 켤 때 예열 비용이 듭니다</AE_Settings_RestartCost>
+  <!-- EN: Lamps, sun lamps, braziers, turbines, the heater and the cooler burn no fuel while switched off (V). With this on, switching them back on costs one hour of consumption plus 2% of the tank, never more than a quarter of it. Off, switching back on is free. -->
+  <AE_Settings_RestartCostTip>램프, 태양등, 화로, 터빈, 전열기, 냉방기는 꺼져 있는 동안(V) 연료를 소모하지 않습니다. 이 옵션을 켜면 다시 켤 때 한 시간 소모량에 연료통의 2%를 더한 만큼이 들며, 연료통의 4분의 1을 넘지 않습니다. 끄면 다시 켜는 데 비용이 들지 않습니다.</AE_Settings_RestartCostTip>
+  <!-- EN: Warm-up cost: {0} of the default -->
+  <AE_Settings_RestartCostScale>예열 비용: 기본값의 {0}</AE_Settings_RestartCostScale>
+</LanguageData>

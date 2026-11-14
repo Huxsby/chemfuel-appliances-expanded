@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: large chemfuel stove -->
+  <CA_ChemfuelStoveLarge.label>fornello grande a chemfuel</CA_ChemfuelStoveLarge.label>
+  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. -->
+  <CA_ChemfuelStoveLarge.description>Un fornello industriale di grandi dimensioni con più forni a chemfuel per preparare i pasti molto più in fretta.</CA_ChemfuelStoveLarge.description>
+  <!-- EN: large chemfuel-powered smithy -->
+  <CE_FueledSmithyLarge.label>forgia grande a chemfuel</CE_FueledSmithyLarge.label>
+  <!-- EN: A huge chemfuel-powered work center for smithing non-mechanical weapons and tools. Consumes a lot of chemfuel. -->
+  <CE_FueledSmithyLarge.description>Un'enorme postazione alimentata a chemfuel per forgiare armi e attrezzi non meccanici. Consuma molto chemfuel.</CE_FueledSmithyLarge.description>
+</LanguageData>

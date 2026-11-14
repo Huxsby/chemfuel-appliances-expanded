@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: chemfuel cooler -->
+  <CAS_ChemfuelCooler.label>空調（化合燃料）</CAS_ChemfuelCooler.label>
+  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. The exhaust also carries the heat of the burnt chemfuel, so it vents about twice the heat it removes, more than an electric cooler. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
+  <CAS_ChemfuelCooler.description>一種以化合燃料為動力的冷卻設備，可以嵌入牆中。一側吹出冷風，另一側排出熱氣。排出的熱氣也帶走燃燒化合燃料產生的熱量，因此排出的熱量約為吸收熱量的兩倍，比電力空調更多。可用於夏天替房間降溫，或建造冷凍庫。</CAS_ChemfuelCooler.description>
+  <!-- EN: chemfuel heater -->
+  <CAS_ChemfuelHeater.label>電暖爐（化合燃料）</CAS_ChemfuelHeater.label>
+  <!-- EN: A device that burns chemfuel to produce heat. It holds the temperature you set, giving as much heat as a campfire for about 2 chemfuel a day at full power. -->
+  <CAS_ChemfuelHeater.description>燃燒化合燃料來產生熱量的設備。它會維持你設定的溫度，全功率運轉時每天消耗約2單位化合燃料，提供與營火相當的熱量。</CAS_ChemfuelHeater.description>
+  <!-- EN: chemfuel crematorium -->
+  <CA_ChemfuelCrematorium.label>焚化爐（化合燃料）</CA_ChemfuelCrematorium.label>
+  <!-- EN: A huge crematorium that runs via chemfuel, which vaporizes corpses with extremely high temperatures. -->
+  <CA_ChemfuelCrematorium.description>以化合燃料為動力的巨型焚化爐，用極高的溫度將屍體汽化。</CA_ChemfuelCrematorium.description>
+  <!-- EN: chemfuel sun lamp -->
+  <CA_Sunlamp.label>太陽燈（化合燃料）</CA_Sunlamp.label>
+  <!-- EN: An industrial lamp which lights an area brightly enough to grow crops, but consumes a huge amount of chemfuel. It also has a slightly lower lighting radius. Automatically turns itself off at night. -->
+  <CA_Sunlamp.description>一種工業照明燈，能將一片區域照亮到足以種植作物的程度，但會消耗大量化合燃料。照明半徑也略小。夜間自動關閉。</CA_Sunlamp.description>
+  <!-- EN: Off for plant resting period -->
+  <CA_Sunlamp.comps.CompSchedule.offMessage>在非植物生長期間自動關閉</CA_Sunlamp.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel-powered standing lamp -->
+  <CA_ChemfuelStandingLamp.label>立燈（化合燃料）</CA_ChemfuelStandingLamp.label>
+  <!-- EN: A chemfuel-powered standing lamp that lights an area. People need light to move and work at full speed. -->
+  <CA_ChemfuelStandingLamp.description>以化合燃料為動力的立燈，可照亮一片區域。人們需要光照才能全速移動和工作。</CA_ChemfuelStandingLamp.description>
+  <!-- EN: chemfuel smithy -->
+  <CA_ChemfuelSmithy.label>鍛造桌（化合燃料）</CA_ChemfuelSmithy.label>
+  <!-- EN: A chemfuel-powered station for smithing non-mechanical weapons and tools. -->
+  <CA_ChemfuelSmithy.description>以化合燃料為動力的工作桌，用於鍛造非機械武器和工具。</CA_ChemfuelSmithy.description>
+  <!-- EN: chemfuel smelter -->
+  <CA_ChemfuelSmelter.label>金屬提煉器（化合燃料）</CA_ChemfuelSmelter.label>
+  <!-- EN: Extracts usable metal from slag chunks and other mixed metal items. Consumes a lot of chemfuel and runs very hot. -->
+  <CA_ChemfuelSmelter.description>從金屬碎片和其他混合金屬物品中提煉出可用的金屬。消耗大量化合燃料，運轉時溫度很高。</CA_ChemfuelSmelter.description>
+  <!-- EN: wood-fired turbine -->
+  <CA_WoodFiredTurbine.label>渦輪發電機（燃木）</CA_WoodFiredTurbine.label>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
+  <CA_WoodFiredTurbine.description>以木柴為燃料的渦輪噴射發電機。雖然笨重，但發電量很大。需要手動補充燃料。</CA_WoodFiredTurbine.description>
+  <!-- EN: chemfuel turbine -->
+  <CA_ChemfuelTurbine.label>渦輪發電機（化合燃料）</CA_ChemfuelTurbine.label>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
+  <CA_ChemfuelTurbine.description>以化合燃料為動力的渦輪噴射發電機。雖然笨重，但發電量很大，並且可以透過化合燃料管線補充燃料。</CA_ChemfuelTurbine.description>
+  <!-- EN: chemfuel floodlight -->
+  <CA_ChemfuelFloodlight.label>泛光燈（化合燃料）</CA_ChemfuelFloodlight.label>
+  <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->
+  <CA_ChemfuelFloodlight.description>一種高大的化合燃料燈，可照亮一片區域。可以放在室外而不會起火，非常適合道路照明，而且只在夜間點亮。</CA_ChemfuelFloodlight.description>
+  <!-- EN: Off during the day -->
+  <CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>白天關閉</CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel stove -->
+  <CE_ChemfuelStove.label>爐灶（化合燃料）</CE_ChemfuelStove.label>
+  <!-- EN: A chemfuel-powered stove with an attached countertop for preparing meals. -->
+  <CE_ChemfuelStove.description>以化合燃料為動力的爐灶，附有料理台，用於烹煮餐點。</CE_ChemfuelStove.description>
+  <!-- EN: chemfuel wall light -->
+  <CAS_ChemfuelWallLight.label>掛牆燈（化合燃料）</CAS_ChemfuelWallLight.label>
+  <!-- EN: A chemfuel-powered wall light that lights an area. People need light to move and work at full speed. Can be safely placed outdoors. -->
+  <CAS_ChemfuelWallLight.description>以化合燃料為動力的掛牆燈，可照亮一片區域。人們需要光照才能全速移動和工作。可以安全地放在室外。</CAS_ChemfuelWallLight.description>
+  <!-- EN: chemfuel-powered excavator -->
+  <SCP_ChemDrill.label>挖掘機（化合燃料）</SCP_ChemDrill.label>
+  <!-- EN: A chemfuel-powered deep-crust drilling excavator for extracting minerals from deep under the surface. Great for caravaning due to its portability. -->
+  <SCP_ChemDrill.description>以化合燃料為動力的深層鑽探挖掘機，用於開採地表深處的礦物。方便攜帶，非常適合商隊。</SCP_ChemDrill.description>
+</LanguageData>

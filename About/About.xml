@@ -20,7 +20,7 @@
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.0.1</modVersion>
+  <modVersion>1.0.2</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -58,7 +58,7 @@
 This is a continuation of Appliances Expanded by Scorpio for RimWorld 1.6 and 1.7 (tested on 1.7). The content for 1.3 to 1.5 is kept as the original left it, without updates or testing.
 
 WHAT'S NEW IN THIS CONTINUATION
-- Appliances that burn fuel all the time (lamps, sun lamps, braziers, turbines, heater and cooler) can be switched off with the usual toggle (V). Off, they burn nothing; switching back on costs a short warm-up.
+- Appliances that burn fuel all the time (lamps, sun lamps, braziers, turbines, heater and cooler) can be switched off with the usual toggle (V). Off, they burn nothing; switching back on costs a short warm-up, which the mod settings can scale or turn off.
 - Sun lamps work like the vanilla one: dark and burning no fuel at night.
 - Fixes: the heater and cooler kept running when switched off; the crematorium burned fuel while idle; the deep fryers threw an error in their info panel; the darklight brazier had an orange flame; chemfuel braziers counted three times towards throne room requirements; red errors without Royalty.
 - Vanilla Furniture Expanded - Production: the chemfuel smithy and stove link to its cabinets and kitchen sink.

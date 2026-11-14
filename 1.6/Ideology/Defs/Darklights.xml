@@ -4,7 +4,7 @@
 	<!-- Chemfuel sunlamp -->
 	<ThingDef ParentName="LampBase">
 		<defName>CA_SunlampDark</defName>
-		<label>Darklight chemfuel sun lamp</label>
+		<label>darklight chemfuel sun lamp</label>
 		<description>An industrial lamp which lights an area with Darklight enough to grow crops, but consumes a huge amount of chemfuel. It also has a slightly lower lighting radius. Automatically turns itself off at night.</description>
 		<thingClass>Building_SunLamp</thingClass>
 		<graphicData>
@@ -21,14 +21,16 @@
 		</costList>
 		<comps>
 			<li Class="CompProperties_Glower">
-				<overlightRadius>10.0</overlightRadius>
-				<glowRadius>20</glowRadius>
+				<!-- Crops only grow on overlit tiles: other artificial light stops at 50% (GlowGrid.GroundGlowAt) and crops need 51%. A tile is overlit when its light distance (1 at the lamp, +1 per straight step, +1.41 per diagonal one) is under overlightRadius: 7 overlights 101 tiles, exactly the growing zone the lamp's button makes (radius 5.8), and is the least that covers it, as vanilla's sun lamp has. These had 10 since 2022 (225 tiles); the lighting radius is slightly lower than vanilla's 14, as their description says -->
+				<overlightRadius>7</overlightRadius>
+				<glowRadius>12</glowRadius>
 				<glowColor>(78, 226, 229, 0)</glowColor>
 			</li>
 			<li Class="CompProperties_Refuelable">
 				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
-				<fuelConsumptionRate>18.0</fuelConsumptionRate>
+				<!-- Same as the plain one: both burned 18 until 2023, when upstream halved only the plain one ("fixes", 55a8bb2) -->
+				<fuelConsumptionRate>13</fuelConsumptionRate>
 				<fuelCapacity>90.0</fuelCapacity>
 				<fuelFilter>
 					<thingDefs>

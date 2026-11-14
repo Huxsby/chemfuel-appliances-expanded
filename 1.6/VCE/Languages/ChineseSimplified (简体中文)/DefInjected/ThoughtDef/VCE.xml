@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: ate deep fried food -->
+  <CE_AteFriedGoods.stages.0.label>吃了油炸食品</CE_AteFriedGoods.stages.0.label>
+  <!-- EN: Greasy food. So delicious. -->
+  <CE_AteFriedGoods.stages.0.description>油腻的食物。太好吃了。</CE_AteFriedGoods.stages.0.description>
+</LanguageData>

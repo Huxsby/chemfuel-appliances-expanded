@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: drill at chemfuel-powered excavator -->
+  <SCP_ChemDrill.label>taladrar con la excavadora de biocombustible</SCP_ChemDrill.label>
+  <!-- EN: drill -->
+  <SCP_ChemDrill.verb>taladrar</SCP_ChemDrill.verb>
+  <!-- EN: drilling -->
+  <SCP_ChemDrill.gerund>taladrando</SCP_ChemDrill.gerund>
+</LanguageData>

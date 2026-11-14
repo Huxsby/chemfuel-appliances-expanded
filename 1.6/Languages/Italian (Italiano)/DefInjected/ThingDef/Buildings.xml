@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: chemfuel cooler -->
+  <CAS_ChemfuelCooler.label>refrigeratore a chemfuel</CAS_ChemfuelCooler.label>
+  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. The exhaust also carries the heat of the burnt chemfuel, so it vents about twice the heat it removes, more than an electric cooler. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
+  <CAS_ChemfuelCooler.description>Una macchina refrigerante alimentata a chemfuel, che si può incassare in un muro. L'aria fredda esce da un lato e quella calda dall'altro. L'aria calda porta con sé anche il calore del chemfuel bruciato, quindi espelle circa il doppio del calore che sottrae, più di un refrigeratore elettrico. Serve a rinfrescare le stanze d'estate o a creare una cella frigorifera.</CAS_ChemfuelCooler.description>
+  <!-- EN: chemfuel heater -->
+  <CAS_ChemfuelHeater.label>stufa a chemfuel</CAS_ChemfuelHeater.label>
+  <!-- EN: A device that burns chemfuel to produce heat. It holds the temperature you set, giving as much heat as a campfire for about 2 chemfuel a day at full power. -->
+  <CAS_ChemfuelHeater.description>Un apparecchio che brucia chemfuel per produrre calore. Mantiene la temperatura impostata e scalda quanto un falò consumando circa 2 di chemfuel al giorno alla massima potenza.</CAS_ChemfuelHeater.description>
+  <!-- EN: chemfuel crematorium -->
+  <CA_ChemfuelCrematorium.label>forno crematorio a chemfuel</CA_ChemfuelCrematorium.label>
+  <!-- EN: A huge crematorium that runs via chemfuel, which vaporizes corpses with extremely high temperatures. -->
+  <CA_ChemfuelCrematorium.description>Un enorme forno crematorio alimentato a chemfuel che vaporizza i cadaveri a temperature altissime.</CA_ChemfuelCrematorium.description>
+  <!-- EN: chemfuel sun lamp -->
+  <CA_Sunlamp.label>lampada solare a chemfuel</CA_Sunlamp.label>
+  <!-- EN: An industrial lamp which lights an area brightly enough to grow crops, but consumes a huge amount of chemfuel. It also has a slightly lower lighting radius. Automatically turns itself off at night. -->
+  <CA_Sunlamp.description>Una lampada industriale che illumina un'area abbastanza da far crescere le colture, ma consuma moltissimo chemfuel. Ha anche un raggio di illuminazione leggermente inferiore. Si spegne automaticamente di notte.</CA_Sunlamp.description>
+  <!-- EN: Off for plant resting period -->
+  <CA_Sunlamp.comps.CompSchedule.offMessage>Spenta nel periodo di riposo delle piante</CA_Sunlamp.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel-powered standing lamp -->
+  <CA_ChemfuelStandingLamp.label>lampada a chemfuel</CA_ChemfuelStandingLamp.label>
+  <!-- EN: A chemfuel-powered standing lamp that lights an area. People need light to move and work at full speed. -->
+  <CA_ChemfuelStandingLamp.description>Una lampada a stelo alimentata a chemfuel che illumina un'area. Le persone hanno bisogno di luce per muoversi e lavorare alla massima velocità.</CA_ChemfuelStandingLamp.description>
+  <!-- EN: chemfuel smithy -->
+  <CA_ChemfuelSmithy.label>forgia a chemfuel</CA_ChemfuelSmithy.label>
+  <!-- EN: A chemfuel-powered station for smithing non-mechanical weapons and tools. -->
+  <CA_ChemfuelSmithy.description>Una postazione alimentata a chemfuel per forgiare armi e attrezzi non meccanici.</CA_ChemfuelSmithy.description>
+  <!-- EN: chemfuel smelter -->
+  <CA_ChemfuelSmelter.label>fonderia a chemfuel</CA_ChemfuelSmelter.label>
+  <!-- EN: Extracts usable metal from slag chunks and other mixed metal items. Consumes a lot of chemfuel and runs very hot. -->
+  <CA_ChemfuelSmelter.description>Estrae metallo utilizzabile da rottami e altri oggetti di metalli misti. Consuma molto chemfuel e si scalda moltissimo.</CA_ChemfuelSmelter.description>
+  <!-- EN: wood-fired turbine -->
+  <CA_WoodFiredTurbine.label>turbina a legna</CA_WoodFiredTurbine.label>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
+  <CA_WoodFiredTurbine.description>Un generatore a turbogetto alimentato a legna. Sebbene ingombrante, produce molta energia. Va rifornito a mano.</CA_WoodFiredTurbine.description>
+  <!-- EN: chemfuel turbine -->
+  <CA_ChemfuelTurbine.label>turbina a chemfuel</CA_ChemfuelTurbine.label>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
+  <CA_ChemfuelTurbine.description>Un turbogetto alimentato a chemfuel. Sebbene ingombrante, produce molta energia e può essere rifornito tramite tubature di chemfuel.</CA_ChemfuelTurbine.description>
+  <!-- EN: chemfuel floodlight -->
+  <CA_ChemfuelFloodlight.label>faretto a chemfuel</CA_ChemfuelFloodlight.label>
+  <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->
+  <CA_ChemfuelFloodlight.description>Un faretto alto a chemfuel che illumina un'area. Si può collocare all'aperto senza rischio d'incendio, ideale per illuminare le strade, e si accende solo di notte.</CA_ChemfuelFloodlight.description>
+  <!-- EN: Off during the day -->
+  <CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>Spento durante il giorno</CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel stove -->
+  <CE_ChemfuelStove.label>fornello a chemfuel</CE_ChemfuelStove.label>
+  <!-- EN: A chemfuel-powered stove with an attached countertop for preparing meals. -->
+  <CE_ChemfuelStove.description>Un fornello a chemfuel con piano di lavoro per preparare i pasti.</CE_ChemfuelStove.description>
+  <!-- EN: chemfuel wall light -->
+  <CAS_ChemfuelWallLight.label>lampada da parete a chemfuel</CAS_ChemfuelWallLight.label>
+  <!-- EN: A chemfuel-powered wall light that lights an area. People need light to move and work at full speed. Can be safely placed outdoors. -->
+  <CAS_ChemfuelWallLight.description>Una lampada da parete alimentata a chemfuel che illumina un'area. Le persone hanno bisogno di luce per muoversi e lavorare alla massima velocità. Si può collocare all'aperto senza pericolo.</CAS_ChemfuelWallLight.description>
+  <!-- EN: chemfuel-powered excavator -->
+  <SCP_ChemDrill.label>escavatore a chemfuel</SCP_ChemDrill.label>
+  <!-- EN: A chemfuel-powered deep-crust drilling excavator for extracting minerals from deep under the surface. Great for caravaning due to its portability. -->
+  <SCP_ChemDrill.description>Un escavatore per trivellazioni profonde alimentato a chemfuel, per estrarre minerali dalle profondità. Ottimo per le carovane grazie alla sua portabilità.</SCP_ChemDrill.description>
+</LanguageData>

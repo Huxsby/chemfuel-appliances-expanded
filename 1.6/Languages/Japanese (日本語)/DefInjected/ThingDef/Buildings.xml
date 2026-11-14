@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: chemfuel cooler -->
+  <CAS_ChemfuelCooler.label>クーラー(液化燃料)</CAS_ChemfuelCooler.label>
+  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. The exhaust also carries the heat of the burnt chemfuel, so it vents about twice the heat it removes, more than an electric cooler. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
+  <CAS_ChemfuelCooler.description>液化燃料で動く冷却装置で、壁に埋め込むことができる。片側から冷気が、反対側から熱い排気が出る。排気には燃えた液化燃料の熱も含まれるため、取り除いた熱のおよそ2倍を排出し、電気式のクーラーより多い。夏に部屋を冷やしたり、冷凍庫を作ったりするのに使える。</CAS_ChemfuelCooler.description>
+  <!-- EN: chemfuel heater -->
+  <CAS_ChemfuelHeater.label>ストーブ(液化燃料)</CAS_ChemfuelHeater.label>
+  <!-- EN: A device that burns chemfuel to produce heat. It holds the temperature you set, giving as much heat as a campfire for about 2 chemfuel a day at full power. -->
+  <CAS_ChemfuelHeater.description>液化燃料を燃やして熱を生み出す装置。設定した温度を保ち、最大出力で1日あたり約2の液化燃料で焚き火と同じだけの熱を出す。</CAS_ChemfuelHeater.description>
+  <!-- EN: chemfuel crematorium -->
+  <CA_ChemfuelCrematorium.label>火葬炉(液化燃料)</CA_ChemfuelCrematorium.label>
+  <!-- EN: A huge crematorium that runs via chemfuel, which vaporizes corpses with extremely high temperatures. -->
+  <CA_ChemfuelCrematorium.description>液化燃料で動く巨大な火葬炉。極めて高い温度で死体を蒸発させる。</CA_ChemfuelCrematorium.description>
+  <!-- EN: chemfuel sun lamp -->
+  <CA_Sunlamp.label>太陽灯(液化燃料)</CA_Sunlamp.label>
+  <!-- EN: An industrial lamp which lights an area brightly enough to grow crops, but consumes a huge amount of chemfuel. It also has a slightly lower lighting radius. Automatically turns itself off at night. -->
+  <CA_Sunlamp.description>作物が育つほど明るく一帯を照らす産業用ランプだが、液化燃料を大量に消費する。照明範囲はやや狭い。夜間は自動的に消灯する。</CA_Sunlamp.description>
+  <!-- EN: Off for plant resting period -->
+  <CA_Sunlamp.comps.CompSchedule.offMessage>植物が成長しない時間帯は消灯</CA_Sunlamp.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel-powered standing lamp -->
+  <CA_ChemfuelStandingLamp.label>スタンド灯(液化燃料)</CA_ChemfuelStandingLamp.label>
+  <!-- EN: A chemfuel-powered standing lamp that lights an area. People need light to move and work at full speed. -->
+  <CA_ChemfuelStandingLamp.description>液化燃料で動くスタンド灯。一帯を照らす。人は全速力で移動し働くために光を必要とする。</CA_ChemfuelStandingLamp.description>
+  <!-- EN: chemfuel smithy -->
+  <CA_ChemfuelSmithy.label>鍛冶台(液化燃料)</CA_ChemfuelSmithy.label>
+  <!-- EN: A chemfuel-powered station for smithing non-mechanical weapons and tools. -->
+  <CA_ChemfuelSmithy.description>液化燃料で動く作業台。機械を使わない武器や道具を鍛造する。</CA_ChemfuelSmithy.description>
+  <!-- EN: chemfuel smelter -->
+  <CA_ChemfuelSmelter.label>溶鉱炉(液化燃料)</CA_ChemfuelSmelter.label>
+  <!-- EN: Extracts usable metal from slag chunks and other mixed metal items. Consumes a lot of chemfuel and runs very hot. -->
+  <CA_ChemfuelSmelter.description>鉄くずの塊や混合金属のアイテムから使える金属を取り出す。液化燃料を大量に消費し、非常に高温になる。</CA_ChemfuelSmelter.description>
+  <!-- EN: wood-fired turbine -->
+  <CA_WoodFiredTurbine.label>タービン(薪)</CA_WoodFiredTurbine.label>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
+  <CA_WoodFiredTurbine.description>薪で動くターボジェット発電機。かさばるが大量の電力を生み出す。燃料は手で補給する必要がある。</CA_WoodFiredTurbine.description>
+  <!-- EN: chemfuel turbine -->
+  <CA_ChemfuelTurbine.label>タービン(液化燃料)</CA_ChemfuelTurbine.label>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
+  <CA_ChemfuelTurbine.description>液化燃料で動くターボジェット。かさばるが大量の電力を生み出し、液化燃料のパイプで燃料を補給できる。</CA_ChemfuelTurbine.description>
+  <!-- EN: chemfuel floodlight -->
+  <CA_ChemfuelFloodlight.label>投光照明(液化燃料)</CA_ChemfuelFloodlight.label>
+  <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->
+  <CA_ChemfuelFloodlight.description>液化燃料で動く背の高い照明で、一帯を照らす。屋外に置いても火事にならず、道路の照明に最適で、夜間だけ点灯する。</CA_ChemfuelFloodlight.description>
+  <!-- EN: Off during the day -->
+  <CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>日中は消灯</CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel stove -->
+  <CE_ChemfuelStove.label>カマド(液化燃料)</CE_ChemfuelStove.label>
+  <!-- EN: A chemfuel-powered stove with an attached countertop for preparing meals. -->
+  <CE_ChemfuelStove.description>液化燃料で動くカマド。調理台が付いていて食事を作れる。</CE_ChemfuelStove.description>
+  <!-- EN: chemfuel wall light -->
+  <CAS_ChemfuelWallLight.label>壁掛け灯(液化燃料)</CAS_ChemfuelWallLight.label>
+  <!-- EN: A chemfuel-powered wall light that lights an area. People need light to move and work at full speed. Can be safely placed outdoors. -->
+  <CAS_ChemfuelWallLight.description>液化燃料で動く壁掛け灯。一帯を照らす。人は全速力で移動し働くために光を必要とする。屋外にも安全に設置できる。</CAS_ChemfuelWallLight.description>
+  <!-- EN: chemfuel-powered excavator -->
+  <SCP_ChemDrill.label>掘削機(液化燃料)</SCP_ChemDrill.label>
+  <!-- EN: A chemfuel-powered deep-crust drilling excavator for extracting minerals from deep under the surface. Great for caravaning due to its portability. -->
+  <SCP_ChemDrill.description>液化燃料で動く深部掘削機。地下深くの鉱物を採掘する。持ち運べるのでキャラバンに最適。</SCP_ChemDrill.description>
+</LanguageData>

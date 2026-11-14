@@ -5,7 +5,7 @@
 	<ThingDef ParentName="BuildingBase">
 		<defName>CA_GasTurbine</defName>
 		<label>gas-powered turbine</label>
-		<description>A helixien gas powered turbojet. Although cumbersome, it produces a lot power and can be linked to the helixien gas network.</description>
+		<description>A helixien gas powered turbojet. Although cumbersome, it produces a lot of power and can be linked to the helixien gas network.</description>
 		<thingClass>Building</thingClass>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<graphicData>

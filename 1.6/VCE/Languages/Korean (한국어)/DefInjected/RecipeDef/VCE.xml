@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: healthy fried meats x20 -->
+  <CE_DeepFryMeatsNoBadHediff.label>건강한 고기 튀기기 x20</CE_DeepFryMeatsNoBadHediff.label>
+  <!-- EN: Deep fry large meat chunks. Air fried food is very tasty. -->
+  <CE_DeepFryMeatsNoBadHediff.description>큰 고기 덩어리를 튀깁니다. 에어프라이어로 만든 음식은 아주 맛있습니다.</CE_DeepFryMeatsNoBadHediff.description>
+  <!-- EN: Deep frying meats. -->
+  <CE_DeepFryMeatsNoBadHediff.jobString>고기를 튀기는 중.</CE_DeepFryMeatsNoBadHediff.jobString>
+  <!-- EN: healthy fried vegetables x20 -->
+  <CE_DeepFryVegetables.label>건강한 채소 튀기기 x20</CE_DeepFryVegetables.label>
+  <!-- EN: Healthy fried vegetables. Air fried food is very tasty. -->
+  <CE_DeepFryVegetables.description>건강한 채소 튀김입니다. 에어프라이어로 만든 음식은 아주 맛있습니다.</CE_DeepFryVegetables.description>
+  <!-- EN: Deep frying vegetables. -->
+  <CE_DeepFryVegetables.jobString>채소를 튀기는 중.</CE_DeepFryVegetables.jobString>
+</LanguageData>

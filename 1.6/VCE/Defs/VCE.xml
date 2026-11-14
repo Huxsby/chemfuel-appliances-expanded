@@ -106,7 +106,7 @@
 	<!-- Chemfuel grill -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>CE_ChemfuelGrill</defName>
-		<label>grill</label>
+		<label>chemfuel grill</label>
 		<description>A grill is a device that cooks food by applying heat from below. This is a chemfuel powered grill that needs chemfuel as fuel to work.</description>
 		<thingClass>Building_WorkTable</thingClass>
 		<graphicData>
@@ -303,7 +303,7 @@
 	<!-- MAYBE PENDING COMPLETION -->
 	<ThingDef ParentName="BuildingBase">
 		<defName>CE_AirFryer</defName>
-		<label>Air fryer </label>
+		<label>air fryer</label>
 		<description>An air fryer is a small countertop convection oven designed to simulate deep frying without submerging the food in oil. A fan circulates hot air at high speed, producing a crisp layer via browning reactions. Much healthier than deep frying.</description>
 		<thingClass>Building_WorkTable</thingClass>
 		<graphicData>

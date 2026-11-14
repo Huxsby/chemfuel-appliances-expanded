@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: infinite chemfuel pump -->
+  <CE_InfiniteChemfuelPump.label>pompe à chemfuel infinie</CE_InfiniteChemfuelPump.label>
+  <!-- EN: A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a chemfuel pond to work but will not spend the pond's capacity. -->
+  <CE_InfiniteChemfuelPump.description>Une grande pompe capable de produire du chemfuel à partir d'atomes tirés de l'air et de la croûte. Elle a besoin d'un bassin de chemfuel pour fonctionner, mais n'en consomme pas la capacité.</CE_InfiniteChemfuelPump.description>
+</LanguageData>

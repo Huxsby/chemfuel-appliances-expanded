@@ -3,7 +3,7 @@
     <ThingDef ParentName="FurnitureBase">
         <defName>CA_ChemfuelBrazier</defName>
         <label>chemfuel brazier</label>
-        <description>A Chemfuel Brazier. Will light the surroundings and create heat.</description>
+        <description>A chemfuel brazier. Will light the surroundings and create heat.</description>
         <category>Building</category>
         <tickerType>Normal</tickerType>
         <drawerType>RealtimeOnly</drawerType>
@@ -73,6 +73,9 @@
                             <li MayRequire="Ludeon.RimWorld.Royalty,Ludeon.RimWorld.Ideology">DarklightBrazier</li>
                             <li MayRequire="Ludeon.RimWorld.Ideology">Darktorch</li>
                             <li MayRequire="Ludeon.RimWorld.Ideology">DarktorchFungus</li>
+                            <!-- The chemfuel braziers too, as the patch adds them to the vanilla flames' lists -->
+                            <li>CA_ChemfuelBrazier</li>
+                            <li MayRequire="Ludeon.RimWorld.Ideology">CA_ChemfuelBrazierDark</li>
                         </defs>
                         <offsetPerBuilding>0.02</offsetPerBuilding>
                         <radius>9.9</radius>

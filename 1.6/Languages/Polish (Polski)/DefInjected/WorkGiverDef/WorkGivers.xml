@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: drill at chemfuel-powered excavator -->
+  <SCP_ChemDrill.label>wierć koparką na chem-paliwo</SCP_ChemDrill.label>
+  <!-- EN: drill -->
+  <SCP_ChemDrill.verb>wiercić</SCP_ChemDrill.verb>
+  <!-- EN: drilling -->
+  <SCP_ChemDrill.gerund>wiercenie</SCP_ChemDrill.gerund>
+</LanguageData>

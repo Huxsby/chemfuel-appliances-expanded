@@ -17,6 +17,7 @@ namespace AppliancesExpanded
     /// - Switching it back on (the vanilla toggle, V by default) costs a warm-up: one hour
     ///   of consumption plus 2% of the tank, never more than a quarter of the tank. While
     ///   off it burns nothing, so without a cost it would pay to switch off for every pause.
+    ///   The mod settings can scale the warm-up or turn it off (AppliancesExpandedMod).
     /// </summary>
     public class CompRefuelableAppliance : CompRefuelable
     {
@@ -38,10 +39,25 @@ namespace AppliancesExpanded
             }
         }
 
-        /// <summary>Fuel spent when switched back on, in fuel units (chemfuel, wood...).</summary>
-        public float RestartCost => Mathf.Min(
-            Props.fuelConsumptionRate / 24f * RestartHours + Props.fuelCapacity * RestartTankFraction,
-            Props.fuelCapacity * RestartMaxTankFraction);
+        /// <summary>
+        /// Fuel spent when switched back on, in fuel units (chemfuel, wood...); zero when the
+        /// player turned the warm-up off in the mod settings, scaled by their setting otherwise.
+        /// </summary>
+        public float RestartCost
+        {
+            get
+            {
+                AppliancesExpandedSettings settings = AppliancesExpandedMod.Settings;
+                if (settings != null && !settings.restartCost)
+                {
+                    return 0f;
+                }
+                float cost = Mathf.Min(
+                    Props.fuelConsumptionRate / 24f * RestartHours + Props.fuelCapacity * RestartTankFraction,
+                    Props.fuelCapacity * RestartMaxTankFraction);
+                return cost * (settings?.restartCostScale ?? 1f);
+            }
+        }
 
         public override void CompTick()
         {
@@ -67,7 +83,7 @@ namespace AppliancesExpanded
         public override void ReceiveCompSignal(string signal)
         {
             base.ReceiveCompSignal(signal);
-            if (signal == CompFlickable.FlickedOnSignal && HasFuel)
+            if (signal == CompFlickable.FlickedOnSignal && HasFuel && RestartCost > 0f)
             {
                 ConsumeFuel(Mathf.Min(RestartCost, Fuel));
             }
@@ -77,7 +93,7 @@ namespace AppliancesExpanded
         {
             Cache();
             string text = base.CompInspectStringExtra();
-            if (flickable != null && !flickable.SwitchIsOn)
+            if (flickable != null && !flickable.SwitchIsOn && RestartCost > 0f)
             {
                 string cost = "AE_RestartCost".Translate(RestartCost.ToString("0.##"), Props.fuelFilter.AnyAllowedDef?.label ?? "");
                 text = text.NullOrEmpty() ? cost : text + "\n" + cost;

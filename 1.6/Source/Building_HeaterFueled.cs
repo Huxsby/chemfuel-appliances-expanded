@@ -4,11 +4,46 @@ using Verse;
 
 namespace AppliancesExpanded
 {
+    /// <summary>
+    /// The fueled heater and cooler tick rarely (every 250 ticks, like vanilla's) and burn
+    /// their fuel themselves, so each rare tick burns 250 ticks' worth: the Def's
+    /// fuelConsumptionRate is then the real consumption per day at full power, which is
+    /// also what the warm-up cost (CompRefuelableAppliance) reads. They used to burn one
+    /// tick's worth per rare tick, with a rate of 750 "per day" that meant 3.
+    /// </summary>
+    public static class FueledTempControl
+    {
+        public static void Burn(CompRefuelable fuel, CompTempControl tempControl, bool highPower)
+        {
+            float perRareTick = fuel.Props.fuelConsumptionRate / GenDate.TicksPerDay * GenTicks.TickRareInterval;
+            fuel.ConsumeFuel(highPower ? perRareTick : perRareTick * tempControl.Props.lowPowerConsumptionFactor);
+            tempControl.operatingAtHighPower = highPower;
+        }
+    }
+
+    /// <summary>
+    /// Vanilla's CompTempControl ends its target temperature line with a line break, for the
+    /// power consumption line that follows on powered buildings. These burn fuel and have no
+    /// power line, so the text ended in whitespace, which the game reports as an error in
+    /// developer mode whenever the heater or cooler is selected.
+    /// </summary>
+    public class CompTempControlFueled : CompTempControl
+    {
+        public override string CompInspectStringExtra() => base.CompInspectStringExtra()?.TrimEnd();
+    }
+
     public class Building_CoolerFueled : Building_TempControl
     {
-        private const float HeatOutputMultiplier = 1.25f;
+        // Vanilla's electric cooler vents 1.25 times the heat it removes: the extra quarter is
+        // the compressor's work (a COP of 4, like a real air conditioner), while the heat of
+        // the generator that powers it stays elsewhere. This one burns its fuel on the spot,
+        // and all of that heat leaves through the hot side too. A small engine driving a
+        // compressor vents about 1.8 to 2.2 times the heat removed (engine 25-30% efficient,
+        // COP 3-4); 2 also makes the fuel's heat (the extra 1x) equal to the chemfuel
+        // heater's, which burns the same fuel per day.
+        private const float HeatOutputMultiplier = 2f;
 
-        private const float EfficiencyLossPerDegreeDifference = 0.0076923077f;
+        private const float EfficiencyLossPerDegreeDifference = 1f / 130f;
 
         public CompRefuelable compRefuelable;
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
@@ -37,7 +72,7 @@ namespace AppliancesExpanded
                 {
                     num = temperature - 40f;
                 }
-                float num2 = 1f - (num * 0.0076923077f);
+                float num2 = 1f - (num * EfficiencyLossPerDegreeDifference);
                 if (num2 < 0f)
                 {
                     num2 = 0f;
@@ -48,18 +83,10 @@ namespace AppliancesExpanded
                 if (flag)
                 {
                     intVec.GetRoom(base.Map).Temperature += num4;
-                    GenTemperature.PushHeat(intVec2, base.Map, (0f - num3) * 1.25f);
+                    GenTemperature.PushHeat(intVec2, base.Map, (0f - num3) * HeatOutputMultiplier);
                 }
             }
-            if (flag)
-            {
-                compRefuelable.ConsumeFuel(compRefuelable.ConsumptionRatePerTick);
-            }
-            else
-            {
-                compRefuelable.ConsumeFuel(compRefuelable.ConsumptionRatePerTick * compTempControl.Props.lowPowerConsumptionFactor);
-            }
-            compTempControl.operatingAtHighPower = flag;
+            FueledTempControl.Burn(compRefuelable, compTempControl, flag);
         }
     }
     public class Building_HeaterFueled : Building_TempControl
@@ -85,13 +112,8 @@ namespace AppliancesExpanded
                 if (flag)
                 {
                     this.GetRoom().Temperature += num2;
-                    compRefuelable.ConsumeFuel(compRefuelable.ConsumptionRatePerTick);
                 }
-                else
-                {
-                    compRefuelable.ConsumeFuel(compRefuelable.ConsumptionRatePerTick * compTempControl.Props.lowPowerConsumptionFactor);
-                }
-                compTempControl.operatingAtHighPower = flag;
+                FueledTempControl.Burn(compRefuelable, compTempControl, flag);
             }
             else
             {

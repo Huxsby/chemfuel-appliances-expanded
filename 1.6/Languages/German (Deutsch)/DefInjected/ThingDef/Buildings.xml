@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: chemfuel cooler -->
+  <CAS_ChemfuelCooler.label>Sprit-Kühlung</CAS_ChemfuelCooler.label>
+  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. The exhaust also carries the heat of the burnt chemfuel, so it vents about twice the heat it removes, more than an electric cooler. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
+  <CAS_ChemfuelCooler.description>Eine spritbetriebene Kühlmaschine, die sich in eine Wand einbauen lässt. Auf einer Seite strömt kalte Luft aus, auf der anderen heiße Abluft. Die Abluft trägt auch die Wärme des verbrannten Sprits mit sich, daher gibt sie etwa doppelt so viel Wärme ab, wie sie entzieht – mehr als eine elektrische Kühlung. Damit lassen sich Räume im Sommer kühlen oder ein Kühlraum einrichten.</CAS_ChemfuelCooler.description>
+  <!-- EN: chemfuel heater -->
+  <CAS_ChemfuelHeater.label>Sprit-Heizung</CAS_ChemfuelHeater.label>
+  <!-- EN: A device that burns chemfuel to produce heat. It holds the temperature you set, giving as much heat as a campfire for about 2 chemfuel a day at full power. -->
+  <CAS_ChemfuelHeater.description>Ein Gerät, das Sprit verbrennt, um Wärme zu erzeugen. Es hält die eingestellte Temperatur und heizt so stark wie ein Lagerfeuer, für etwa 2 Sprit pro Tag bei voller Leistung.</CAS_ChemfuelHeater.description>
+  <!-- EN: chemfuel crematorium -->
+  <CA_ChemfuelCrematorium.label>Sprit-Krematorium</CA_ChemfuelCrematorium.label>
+  <!-- EN: A huge crematorium that runs via chemfuel, which vaporizes corpses with extremely high temperatures. -->
+  <CA_ChemfuelCrematorium.description>Ein riesiges, spritbetriebenes Krematorium, das Leichen bei extrem hohen Temperaturen verdampft.</CA_ChemfuelCrematorium.description>
+  <!-- EN: chemfuel sun lamp -->
+  <CA_Sunlamp.label>Sprit-Sonnenlampe</CA_Sunlamp.label>
+  <!-- EN: An industrial lamp which lights an area brightly enough to grow crops, but consumes a huge amount of chemfuel. It also has a slightly lower lighting radius. Automatically turns itself off at night. -->
+  <CA_Sunlamp.description>Eine Industrielampe, die einen Bereich hell genug für den Anbau von Pflanzen beleuchtet, aber riesige Mengen Sprit verbraucht. Ihr Leuchtradius ist etwas kleiner. Schaltet sich nachts automatisch ab.</CA_Sunlamp.description>
+  <!-- EN: Off for plant resting period -->
+  <CA_Sunlamp.comps.CompSchedule.offMessage>Aus während Ruhephase der Pflanzen</CA_Sunlamp.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel-powered standing lamp -->
+  <CA_ChemfuelStandingLamp.label>Sprit-Stehlampe</CA_ChemfuelStandingLamp.label>
+  <!-- EN: A chemfuel-powered standing lamp that lights an area. People need light to move and work at full speed. -->
+  <CA_ChemfuelStandingLamp.description>Eine spritbetriebene Stehlampe, die einen Bereich beleuchtet. Menschen brauchen Licht, um sich mit voller Geschwindigkeit zu bewegen und zu arbeiten.</CA_ChemfuelStandingLamp.description>
+  <!-- EN: chemfuel smithy -->
+  <CA_ChemfuelSmithy.label>Sprit-Schmiede</CA_ChemfuelSmithy.label>
+  <!-- EN: A chemfuel-powered station for smithing non-mechanical weapons and tools. -->
+  <CA_ChemfuelSmithy.description>Eine spritbetriebene Werkbank zum Schmieden nichtmechanischer Waffen und Werkzeuge.</CA_ChemfuelSmithy.description>
+  <!-- EN: chemfuel smelter -->
+  <CA_ChemfuelSmelter.label>Sprit-Schmelzofen</CA_ChemfuelSmelter.label>
+  <!-- EN: Extracts usable metal from slag chunks and other mixed metal items. Consumes a lot of chemfuel and runs very hot. -->
+  <CA_ChemfuelSmelter.description>Gewinnt verwertbares Metall aus Stahlschrott und anderen Gegenständen aus gemischten Metallen. Verbraucht viel Sprit und wird sehr heiß.</CA_ChemfuelSmelter.description>
+  <!-- EN: wood-fired turbine -->
+  <CA_WoodFiredTurbine.label>Holzturbine</CA_WoodFiredTurbine.label>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
+  <CA_WoodFiredTurbine.description>Ein holzbefeuerter Turbinengenerator. Zwar sperrig, liefert aber viel Strom. Muss von Hand nachgefüllt werden.</CA_WoodFiredTurbine.description>
+  <!-- EN: chemfuel turbine -->
+  <CA_ChemfuelTurbine.label>Sprit-Turbine</CA_ChemfuelTurbine.label>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
+  <CA_ChemfuelTurbine.description>Ein spritbetriebenes Strahltriebwerk. Zwar sperrig, liefert aber viel Strom und kann über Spritleitungen nachgefüllt werden.</CA_ChemfuelTurbine.description>
+  <!-- EN: chemfuel floodlight -->
+  <CA_ChemfuelFloodlight.label>Sprit-Flutlicht</CA_ChemfuelFloodlight.label>
+  <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->
+  <CA_ChemfuelFloodlight.description>Ein hohes, spritbetriebenes Flutlicht, das einen Bereich beleuchtet. Kann im Freien aufgestellt werden, ohne Feuer zu fangen, ideal zur Straßenbeleuchtung, und leuchtet nur nachts.</CA_ChemfuelFloodlight.description>
+  <!-- EN: Off during the day -->
+  <CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>Aus während des Tages</CA_ChemfuelFloodlight.comps.CompSchedule.offMessage>
+  <!-- EN: chemfuel stove -->
+  <CE_ChemfuelStove.label>Sprit-Herd</CE_ChemfuelStove.label>
+  <!-- EN: A chemfuel-powered stove with an attached countertop for preparing meals. -->
+  <CE_ChemfuelStove.description>Ein spritbetriebener Herd mit Arbeitsplatte zum Zubereiten von Mahlzeiten.</CE_ChemfuelStove.description>
+  <!-- EN: chemfuel wall light -->
+  <CAS_ChemfuelWallLight.label>Sprit-Wandlampe</CAS_ChemfuelWallLight.label>
+  <!-- EN: A chemfuel-powered wall light that lights an area. People need light to move and work at full speed. Can be safely placed outdoors. -->
+  <CAS_ChemfuelWallLight.description>Eine spritbetriebene Wandlampe, die einen Bereich beleuchtet. Menschen brauchen Licht, um sich mit voller Geschwindigkeit zu bewegen und zu arbeiten. Kann gefahrlos im Freien angebracht werden.</CAS_ChemfuelWallLight.description>
+  <!-- EN: chemfuel-powered excavator -->
+  <SCP_ChemDrill.label>Sprit-Bagger</SCP_ChemDrill.label>
+  <!-- EN: A chemfuel-powered deep-crust drilling excavator for extracting minerals from deep under the surface. Great for caravaning due to its portability. -->
+  <SCP_ChemDrill.description>Ein spritbetriebener Tiefbohrbagger, der Mineralien aus der Tiefe fördert. Dank seiner Tragbarkeit ideal für Karawanen.</SCP_ChemDrill.description>
+</LanguageData>

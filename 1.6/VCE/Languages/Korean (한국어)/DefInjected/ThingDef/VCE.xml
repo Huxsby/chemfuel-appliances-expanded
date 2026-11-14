@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: healthy fried meat -->
+  <CE_DeepFriedBigMeatNoBadHediff.label>건강한 고기 튀김</CE_DeepFriedBigMeatNoBadHediff.label>
+  <!-- EN: Meat tenderized then filleted, then rolled in a thick batter before being air fried. The end result is a tasty soul food - Not quite as filling as a meal, but very pleasing to eat. -->
+  <CE_DeepFriedBigMeatNoBadHediff.description>고기를 연하게 두드려 포를 뜬 뒤 두꺼운 반죽을 입혀 에어프라이어로 튀긴 요리입니다. 맛있는 소울 푸드로, 식사만큼 배부르진 않지만 먹는 즐거움이 큽니다.</CE_DeepFriedBigMeatNoBadHediff.description>
+  <!-- EN: healthy fried vegetables -->
+  <CE_DeepFriedVegetablesNoBadHediff.label>건강한 채소 튀김</CE_DeepFriedVegetablesNoBadHediff.label>
+  <!-- EN: Vegetables julienned then patted dry before being air fried until golden brown. As crispy and pleasing as they are, these deep fried treats are not as filling as a normal meal. -->
+  <CE_DeepFriedVegetablesNoBadHediff.description>채썰어 물기를 뺀 채소를 에어프라이어로 노릇하게 튀긴 요리입니다. 바삭하고 맛있지만 일반 식사만큼 배부르지는 않습니다.</CE_DeepFriedVegetablesNoBadHediff.description>
+  <!-- EN: chemfuel deep fryer -->
+  <CE_ChemfuelDeepFrier.label>화학연료 튀김기</CE_ChemfuelDeepFrier.label>
+  <!-- EN: A deep fryer is a kitchen appliance used for deep frying, and this particular model uses chemfuel to power itself. Deep frying is a method of cooking by submerging food into oil at high heat, typically between temperatures of 350 °F and 375 °F (175 °C to 190 °C). -->
+  <CE_ChemfuelDeepFrier.description>튀김기는 음식을 기름에 담가 튀기는 주방 기구로, 기름 온도는 보통 175°C에서 190°C입니다. 이 모델은 화학연료로 작동합니다.</CE_ChemfuelDeepFrier.description>
+  <!-- EN: chemfuel grill -->
+  <CE_ChemfuelGrill.label>화학연료 그릴</CE_ChemfuelGrill.label>
+  <!-- EN: A grill is a device that cooks food by applying heat from below. This is a chemfuel powered grill that needs chemfuel as fuel to work. -->
+  <CE_ChemfuelGrill.description>그릴은 아래에서 올라오는 열로 음식을 익힙니다. 이 그릴은 화학연료로 작동합니다.</CE_ChemfuelGrill.description>
+  <!-- EN: chemfuel pot -->
+  <CE_ChemfuelPot.label>화학연료 솥</CE_ChemfuelPot.label>
+  <!-- EN: Soup is ancient as time itself, well almost. This is a chemfuel powered cooking pot, which needs chemfuel to work. -->
+  <CE_ChemfuelPot.description>수프는 시간만큼이나 오래되었다고 해도 과언이 아닙니다. 이 솥은 화학연료로 작동합니다.</CE_ChemfuelPot.description>
+  <!-- EN: air fryer -->
+  <CE_AirFryer.label>에어프라이어</CE_AirFryer.label>
+  <!-- EN: An air fryer is a small countertop convection oven designed to simulate deep frying without submerging the food in oil. A fan circulates hot air at high speed, producing a crisp layer via browning reactions. Much healthier than deep frying. -->
+  <CE_AirFryer.description>에어프라이어는 음식을 기름에 담그지 않고 튀김을 흉내 내는 작은 조리대용 대류식 오븐입니다. 팬이 뜨거운 공기를 빠르게 순환시켜 바삭한 겉면을 만듭니다. 튀김보다 훨씬 건강합니다.</CE_AirFryer.description>
+</LanguageData>

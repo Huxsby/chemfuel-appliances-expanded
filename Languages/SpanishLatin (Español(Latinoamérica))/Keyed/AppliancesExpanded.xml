@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation , using the game's own terms for this language.
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
+  <!-- EN: Switching back on costs {0} {1} (warm-up). -->
   <AE_RestartCost>Volver a encenderlo cuesta {0} de {1} (calentamiento).</AE_RestartCost>
+  <!-- EN: Switching an appliance back on costs a warm-up -->
+  <AE_Settings_RestartCost>Volver a encender un aparato cuesta un calentamiento</AE_Settings_RestartCost>
+  <!-- EN: Lamps, sun lamps, braziers, turbines, the heater and the cooler burn no fuel while switched off (V). With this on, switching them back on costs one hour of consumption plus 2% of the tank, never more than a quarter of it. Off, switching back on is free. -->
+  <AE_Settings_RestartCostTip>Lámparas, lámparas solares, braseros, turbinas, el calefactor y el enfriador no gastan combustible mientras están apagados (V). Con esta opción, volver a encenderlos cuesta una hora de consumo más el 2% del tanque, nunca más de una cuarta parte. Sin ella, encenderlos es gratis.</AE_Settings_RestartCostTip>
+  <!-- EN: Warm-up cost: {0} of the default -->
+  <AE_Settings_RestartCostScale>Costo del calentamiento: {0} del normal</AE_Settings_RestartCostScale>
 </LanguageData>
