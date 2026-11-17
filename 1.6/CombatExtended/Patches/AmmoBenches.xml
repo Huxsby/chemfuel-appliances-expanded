@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Combat Extended: the chemfuel smithies craft what CE crafts at the fueled smithy (ammo and
+  the like). CE's own patch for the original mod looks for the original's packageId, so it
+  never loads with this one; this uses the extension point CE offers to other mods instead:
+  its AmmoInjectorOptions def copies the recipes of each tagged vanilla bench onto the benches
+  listed under that tag. Loaded only with CE (loadFolders.xml).
+-->
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/CombatExtended.AmmoInjectorOptions[defName="ammoInjectorOptions"]/benchesByTag/CE_AutoEnableCrafting_FueledSmithy</xpath>
+    <value>
+      <li>CA_ChemfuelSmithy</li>
+      <li MayRequire="vanillaexpanded.vfeproduction">CE_FueledSmithyLarge</li>
+    </value>
+  </Operation>
+
+</Patch>

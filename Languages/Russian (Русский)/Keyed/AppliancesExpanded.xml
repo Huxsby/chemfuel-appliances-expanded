@@ -10,4 +10,14 @@
   <AE_Settings_RestartCostTip>Лампы, солнечные лампы, жаровни, турбины, обогреватель и кондиционер не расходуют топливо в выключенном состоянии (V). С этой опцией повторное включение стоит час расхода плюс 2% бака, но не больше четверти. Без неё включение бесплатно.</AE_Settings_RestartCostTip>
   <!-- EN: Warm-up cost: {0} of the default -->
   <AE_Settings_RestartCostScale>Стоимость прогрева: {0} от стандартной</AE_Settings_RestartCostScale>
+  <!-- EN: Deepchem refinery (Vanilla Chemfuel Expanded): -->
+  <AE_Settings_Refinery>Deepchem refinery (Vanilla Chemfuel Expanded):</AE_Settings_Refinery>
+  <!-- EN: Refines deepchem into synthread -->
+  <AE_Settings_RefineSynthread>Перерабатывает deepchem в синткань</AE_Settings_RefineSynthread>
+  <!-- EN: Refines deepchem into neutroamine -->
+  <AE_Settings_RefineNeutroamine>Перерабатывает deepchem в нейтроамин</AE_Settings_RefineNeutroamine>
+  <!-- EN: This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice. -->
+  <AE_Settings_RefineTip>Этот мод добавляет этот продукт в deepchem refinery. Отключите, если его уже производит другой мод. Действует после перезапуска игры; затем проверьте, что производит каждый завод: удаление продукта может изменить их выбор.</AE_Settings_RefineTip>
+  <!-- EN: Restart the game to apply the refinery changes. -->
+  <AE_Settings_RestartNeeded>Перезапустите игру, чтобы применить изменения завода.</AE_Settings_RestartNeeded>
 </LanguageData>

@@ -2,6 +2,20 @@
 
 Release notes of Chemfuel Appliances Expanded (Continued), newest first.
 
+## 1.0.3
+
+1.0.3 - Combat Extended support, refinery settings, and the first full test on RimWorld 1.6.
+
+### New
+- Combat Extended: the chemfuel smithy (and the large one, with Vanilla Furniture Expanded - Production) gets the recipes Combat Extended adds to the vanilla smithy, ammo included. Combat Extended's own patch for the original mod never reached this version, because it looks for the original's ID.
+- Mod settings, with Vanilla Chemfuel Expanded: the synthread and neutroamine this mod adds to the deepchem refinery can each be turned off, if another mod already makes them. Both stay on by default. A change applies after restarting the game; then check what each refinery is making.
+
+### Fixes
+- A deepchem refinery set to a product that no longer exists in its list (after turning one off, or after removing a mod) goes back to its first product on load, instead of throwing an error every tick.
+
+### Tested
+- On RimWorld 1.6 (the main branch) for the first time in full: every appliance, crops under the sun lamps, the drawings of every building, and Combat Extended. Also on 1.7 (build 5011).
+
 ## 1.0.2
 
 1.0.2 - translations, mod settings and a full review against the base game.

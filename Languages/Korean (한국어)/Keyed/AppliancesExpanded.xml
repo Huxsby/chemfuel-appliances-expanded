@@ -10,4 +10,14 @@
   <AE_Settings_RestartCostTip>램프, 태양등, 화로, 터빈, 전열기, 냉방기는 꺼져 있는 동안(V) 연료를 소모하지 않습니다. 이 옵션을 켜면 다시 켤 때 한 시간 소모량에 연료통의 2%를 더한 만큼이 들며, 연료통의 4분의 1을 넘지 않습니다. 끄면 다시 켜는 데 비용이 들지 않습니다.</AE_Settings_RestartCostTip>
   <!-- EN: Warm-up cost: {0} of the default -->
   <AE_Settings_RestartCostScale>예열 비용: 기본값의 {0}</AE_Settings_RestartCostScale>
+  <!-- EN: Deepchem refinery (Vanilla Chemfuel Expanded): -->
+  <AE_Settings_Refinery>Deepchem refinery (Vanilla Chemfuel Expanded):</AE_Settings_Refinery>
+  <!-- EN: Refines deepchem into synthread -->
+  <AE_Settings_RefineSynthread>deepchem을 합성원단으로 정제</AE_Settings_RefineSynthread>
+  <!-- EN: Refines deepchem into neutroamine -->
+  <AE_Settings_RefineNeutroamine>deepchem을 뉴트로아민으로 정제</AE_Settings_RefineNeutroamine>
+  <!-- EN: This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice. -->
+  <AE_Settings_RefineTip>이 모드는 deepchem refinery에 이 제품을 추가합니다. 다른 모드가 이미 만든다면 끄세요. 게임을 다시 시작한 뒤 적용되며, 제품을 빼면 선택이 바뀔 수 있으니 그 뒤 각 정제소가 무엇을 만드는지 확인하세요.</AE_Settings_RefineTip>
+  <!-- EN: Restart the game to apply the refinery changes. -->
+  <AE_Settings_RestartNeeded>정제소 변경 사항을 적용하려면 게임을 다시 시작하세요.</AE_Settings_RestartNeeded>
 </LanguageData>

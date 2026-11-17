@@ -43,6 +43,7 @@
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VChemE</li>
   <li IfModActive="VanillaExpanded.VFEProduction">1.6/VFE_Production</li>
   <li IfModActive="ferny.BetterArchitect">1.6/BetterArchitect</li>
+  <li IfModActive="CETeam.CombatExtended">1.6/CombatExtended</li>
 </v1.6>
 
 <!-- 1.7 (Waylith): the 1.6 content plus the 1.7 folder, which only holds what changes
@@ -59,6 +60,7 @@
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VChemE</li>
   <li IfModActive="VanillaExpanded.VFEProduction">1.6/VFE_Production</li>
   <li IfModActive="ferny.BetterArchitect">1.6/BetterArchitect</li>
+  <li IfModActive="CETeam.CombatExtended">1.6/CombatExtended</li>
   <li>1.7</li>
   <li IfModActive="VanillaExpanded.VChemfuelE">1.7/VChemE</li>
 </v1.7>

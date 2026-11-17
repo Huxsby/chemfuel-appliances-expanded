@@ -10,4 +10,14 @@
   <AE_Settings_RestartCostTip>ランプ、太陽灯、火鉢、タービン、ストーブ、クーラーは電源を切っている間(V)燃料を消費しない。この設定がオンのとき、再点火には1時間分の消費量とタンクの2%が必要(タンクの4分の1を超えない)。オフなら再点火は無料。</AE_Settings_RestartCostTip>
   <!-- EN: Warm-up cost: {0} of the default -->
   <AE_Settings_RestartCostScale>暖機コスト: 標準の{0}</AE_Settings_RestartCostScale>
+  <!-- EN: Deepchem refinery (Vanilla Chemfuel Expanded): -->
+  <AE_Settings_Refinery>Deepchem refinery（Vanilla Chemfuel Expanded）:</AE_Settings_Refinery>
+  <!-- EN: Refines deepchem into synthread -->
+  <AE_Settings_RefineSynthread>deepchem をシンスレッドに精製する</AE_Settings_RefineSynthread>
+  <!-- EN: Refines deepchem into neutroamine -->
+  <AE_Settings_RefineNeutroamine>deepchem をニュートロアミンに精製する</AE_Settings_RefineNeutroamine>
+  <!-- EN: This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice. -->
+  <AE_Settings_RefineTip>このModは deepchem refinery にこの製品を追加します。他のModがすでに作っている場合はオフにしてください。ゲームの再起動後に反映されます。製品を外すと選択が変わることがあるので、その後各精製所が何を作っているか確認してください。</AE_Settings_RefineTip>
+  <!-- EN: Restart the game to apply the refinery changes. -->
+  <AE_Settings_RestartNeeded>精製所の変更を反映するにはゲームを再起動してください。</AE_Settings_RestartNeeded>
 </LanguageData>

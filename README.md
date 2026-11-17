@@ -22,7 +22,7 @@ Continued with the permission Scorpio gave to anyone who wishes to continue his 
 - [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
 - [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
 
-Optional content loads only with Royalty, Ideology, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Power and Production, Vanilla Factions Expanded - Empire, Helixien Gas or Better Architect Menu (see `loadFolders.xml`). Not compatible with Combat Extended.
+Optional content loads only with Royalty, Ideology, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Power and Production, Vanilla Factions Expanded - Empire, Helixien Gas or Better Architect Menu (see `loadFolders.xml`). With Combat Extended, the chemfuel smithies get the recipes it adds to the vanilla smithy (`1.6/CombatExtended`). Other compatibility patches that other mods made for the original look for its package ID (`scpchemfuel.appliances`) and do not apply to this version yet.
 
 ## Moving from the original
 

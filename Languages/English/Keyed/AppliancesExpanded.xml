@@ -7,4 +7,10 @@
   <AE_Settings_RestartCostTip>Lamps, sun lamps, braziers, turbines, the heater and the cooler burn no fuel while switched off (V). With this on, switching them back on costs one hour of consumption plus 2% of the tank, never more than a quarter of it. Off, switching back on is free.</AE_Settings_RestartCostTip>
   <!-- {0}: a percentage, 100% being the default warm-up -->
   <AE_Settings_RestartCostScale>Warm-up cost: {0} of the default</AE_Settings_RestartCostScale>
+  <!-- Mod settings, only with Vanilla Chemfuel Expanded: its deepchem refinery (the name stays in English, as that mod ships only in English) -->
+  <AE_Settings_Refinery>Deepchem refinery (Vanilla Chemfuel Expanded):</AE_Settings_Refinery>
+  <AE_Settings_RefineSynthread>Refines deepchem into synthread</AE_Settings_RefineSynthread>
+  <AE_Settings_RefineNeutroamine>Refines deepchem into neutroamine</AE_Settings_RefineNeutroamine>
+  <AE_Settings_RefineTip>This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice.</AE_Settings_RefineTip>
+  <AE_Settings_RestartNeeded>Restart the game to apply the refinery changes.</AE_Settings_RestartNeeded>
 </LanguageData>

@@ -10,4 +10,14 @@
   <AE_Settings_RestartCostTip>Les lampes, lampes horticoles, braseros, turbines, le radiateur et le climatiseur ne consomment pas de combustible lorsqu'ils sont éteints (V). Avec cette option, les rallumer coûte une heure de consommation plus 2 % du réservoir, jamais plus d'un quart. Sans elle, les rallumer est gratuit.</AE_Settings_RestartCostTip>
   <!-- EN: Warm-up cost: {0} of the default -->
   <AE_Settings_RestartCostScale>Coût du préchauffage : {0} de la valeur par défaut</AE_Settings_RestartCostScale>
+  <!-- EN: Deepchem refinery (Vanilla Chemfuel Expanded): -->
+  <AE_Settings_Refinery>Deepchem refinery (Vanilla Chemfuel Expanded) :</AE_Settings_Refinery>
+  <!-- EN: Refines deepchem into synthread -->
+  <AE_Settings_RefineSynthread>Raffine le deepchem en synthé</AE_Settings_RefineSynthread>
+  <!-- EN: Refines deepchem into neutroamine -->
+  <AE_Settings_RefineNeutroamine>Raffine le deepchem en neutroamine</AE_Settings_RefineNeutroamine>
+  <!-- EN: This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice. -->
+  <AE_Settings_RefineTip>Ce mod ajoute ce produit à la deepchem refinery. Désactivez-le si un autre mod le fabrique déjà. Prend effet après le redémarrage du jeu ; vérifiez ensuite ce que fabrique chaque raffinerie, car retirer un produit peut changer leur choix.</AE_Settings_RefineTip>
+  <!-- EN: Restart the game to apply the refinery changes. -->
+  <AE_Settings_RestartNeeded>Redémarrez le jeu pour appliquer les changements de la raffinerie.</AE_Settings_RestartNeeded>
 </LanguageData>

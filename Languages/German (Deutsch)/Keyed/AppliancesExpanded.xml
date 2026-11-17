@@ -10,4 +10,14 @@
   <AE_Settings_RestartCostTip>Lampen, Sonnenlampen, Feuerschalen, Turbinen, die Heizung und die Kühlung verbrauchen ausgeschaltet (V) keinen Brennstoff. Mit dieser Option kostet das Wiedereinschalten eine Stunde Verbrauch plus 2 % des Tanks, nie mehr als ein Viertel davon. Ohne sie ist das Wiedereinschalten kostenlos.</AE_Settings_RestartCostTip>
   <!-- EN: Warm-up cost: {0} of the default -->
   <AE_Settings_RestartCostScale>Kosten des Aufwärmens: {0} des Standardwerts</AE_Settings_RestartCostScale>
+  <!-- EN: Deepchem refinery (Vanilla Chemfuel Expanded): -->
+  <AE_Settings_Refinery>Deepchem refinery (Vanilla Chemfuel Expanded):</AE_Settings_Refinery>
+  <!-- EN: Refines deepchem into synthread -->
+  <AE_Settings_RefineSynthread>Raffiniert Deepchem zu Syngarn</AE_Settings_RefineSynthread>
+  <!-- EN: Refines deepchem into neutroamine -->
+  <AE_Settings_RefineNeutroamine>Raffiniert Deepchem zu Neutramin</AE_Settings_RefineNeutroamine>
+  <!-- EN: This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice. -->
+  <AE_Settings_RefineTip>Diese Mod fügt der Deepchem refinery dieses Produkt hinzu. Schalte es ab, wenn eine andere Mod es schon herstellt. Wirkt nach einem Neustart des Spiels; prüfe danach, was jede Raffinerie herstellt, denn das Entfernen eines Produkts kann ihre Auswahl ändern.</AE_Settings_RefineTip>
+  <!-- EN: Restart the game to apply the refinery changes. -->
+  <AE_Settings_RestartNeeded>Starte das Spiel neu, um die Änderungen an der Raffinerie anzuwenden.</AE_Settings_RestartNeeded>
 </LanguageData>

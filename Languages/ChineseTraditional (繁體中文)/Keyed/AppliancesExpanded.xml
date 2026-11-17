@@ -10,4 +10,14 @@
   <AE_Settings_RestartCostTip>燈、太陽燈、火盆、渦輪發電機、電暖爐和空調在關閉時（V）不消耗燃料。啟用此選項後，重新開啟需要消耗一小時的用量加上燃料箱的2%，最多不超過四分之一。關閉此選項則重新開啟免費。</AE_Settings_RestartCostTip>
   <!-- EN: Warm-up cost: {0} of the default -->
   <AE_Settings_RestartCostScale>預熱消耗：預設值的{0}</AE_Settings_RestartCostScale>
+  <!-- EN: Deepchem refinery (Vanilla Chemfuel Expanded): -->
+  <AE_Settings_Refinery>Deepchem refinery（Vanilla Chemfuel Expanded）：</AE_Settings_Refinery>
+  <!-- EN: Refines deepchem into synthread -->
+  <AE_Settings_RefineSynthread>將 deepchem 精煉為合成纖維</AE_Settings_RefineSynthread>
+  <!-- EN: Refines deepchem into neutroamine -->
+  <AE_Settings_RefineNeutroamine>將 deepchem 精煉為中性胺</AE_Settings_RefineNeutroamine>
+  <!-- EN: This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice. -->
+  <AE_Settings_RefineTip>本模組為 deepchem refinery 加入此產品。如果其他模組已經生產它，請關閉此項。重新啟動遊戲後生效；之後請檢查每座精煉廠正在生產什麼，因為移除產品可能會改變它們的選擇。</AE_Settings_RefineTip>
+  <!-- EN: Restart the game to apply the refinery changes. -->
+  <AE_Settings_RestartNeeded>重新啟動遊戲以套用精煉廠的變更。</AE_Settings_RestartNeeded>
 </LanguageData>
