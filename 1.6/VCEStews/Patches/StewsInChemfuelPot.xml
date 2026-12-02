@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  With Vanilla Cooking Expanded - Stews, the chemfuel pot also cooks its three stews, so one
+  chemfuel building covers soups and stews instead of adding a chemfuel twin of the wood-fired
+  stew pot. Loaded only with VCE and Stews (loadFolders.xml).
+
+  The pot asks for Soup cooking; its stews also ask for Stew cooking. RimWorld has no either-or
+  research, so the stews need both: VEF hides a process from the pot's menu until every project
+  in its researchPrerequisites is finished, and lists it under that project in the research tab.
+  Stews' own wood-fired pot already asks for Stew cooking, so for it nothing changes.
+
+  While a stew cooks, the pot shows Stews' stew pot instead of its own lid: StewPotFull_* is
+  Stews' VCE_StewPotFull (Vanilla Expanded team) reduced to the pot, so
+  it sits on the chemfuel station like the soup lid. VEF has one cooking texture per building;
+  the pot's CompProcessTexture (1.6/VCE) draws it per bill.
+-->
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="CE_ChemfuelPot"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+    <value>
+      <li>VCE_SimpleStewRecipe</li>
+      <li>VCE_FineStewRecipe</li>
+      <li>VCE_LavishStewRecipe</li>
+    </value>
+  </Operation>
+
+  <!-- Stews' three processes get the stew pot; any other bill keeps the pot's own lid. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="CE_ChemfuelPot"]/comps/li[@Class="AppliancesExpanded.CompProperties_ProcessTexture"]</xpath>
+    <value>
+      <textures>
+        <li>
+          <texture>Things/Buildings/ChemfuelPot/StewPotFull</texture>
+          <processes>
+            <li>VCE_SimpleStewRecipe</li>
+            <li>VCE_FineStewRecipe</li>
+            <li>VCE_LavishStewRecipe</li>
+          </processes>
+        </li>
+      </textures>
+    </value>
+  </Operation>
+
+  <!-- Add the list if Stews ever leaves it out, or the project to the list it has. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PipeSystem.ProcessDef[defName="VCE_SimpleStewRecipe" or defName="VCE_FineStewRecipe" or defName="VCE_LavishStewRecipe"]/researchPrerequisites</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/PipeSystem.ProcessDef[defName="VCE_SimpleStewRecipe" or defName="VCE_FineStewRecipe" or defName="VCE_LavishStewRecipe"]</xpath>
+      <value>
+        <researchPrerequisites>
+          <li>VCE_StewCooking</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/PipeSystem.ProcessDef[defName="VCE_SimpleStewRecipe" or defName="VCE_FineStewRecipe" or defName="VCE_LavishStewRecipe"]/researchPrerequisites</xpath>
+      <value>
+        <li>VCE_StewCooking</li>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

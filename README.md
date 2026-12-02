@@ -15,6 +15,8 @@ Original mod: [Appliances Expanded](https://steamcommunity.com/sharedfiles/filed
 - **Sir Van**: art and infographics
 - **Argon**: art and XML
 
+The stew pot drawn on the chemfuel pot while a stew cooks (`Textures/Things/Buildings/ChemfuelPot/StewPotFull_*`) comes from [Vanilla Cooking Expanded - Stews](https://steamcommunity.com/sharedfiles/filedetails/?id=2134312965), by the Vanilla Expanded team (Oskar Potocki, Sarg Bjornson, Chowder), reduced to the pot alone.
+
 Continued with the permission Scorpio gave to anyone who wishes to continue his mods, as long as the original and its contributors are credited. The history of this repository starts with Scorpio's own commits.
 
 ## Requirements
@@ -34,7 +36,7 @@ Do not run this together with the original Appliances Expanded (`scpchemfuel.app
 About/            name, package ID, credits, preview
 Languages/        strings of the mod's own code
 Patches/          patches shared by every game version
-Textures/         art (Sir Van and Argon)
+Textures/         art (Sir Van and Argon; the stew pot, Vanilla Expanded team)
 1.3/ 1.4/ 1.5/    older game versions, kept as the original left them (declared, not maintained)
 1.6/              the current content: Defs, patches, assemblies and C# source
   Source/         the main assembly (builds for 1.6 and, with -p:GameVersion=1.7, for 1.7)

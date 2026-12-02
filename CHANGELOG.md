@@ -2,6 +2,23 @@
 
 Release notes of Chemfuel Appliances Expanded (Continued), newest first.
 
+## 1.0.4
+
+1.0.4 - Stews in the chemfuel pot, and chemfuel pot fixes.
+
+### New
+- Vanilla Cooking Expanded - Stews: the chemfuel pot also cooks its simple, fine and lavish stews. They need Stew cooking as well as the pot's Soup cooking; until then they do not show in the pot's menu.
+- While a stew cooks, the chemfuel pot shows Stews' own stew pot on top; soups keep the pot's own lid. The stew pot's art is the Vanilla Expanded team's.
+
+### Fixes
+- Chemfuel pot: its bills no longer get stuck on the first one. If the first bill's ingredient is not on the map, the pot moves on to the first bill in the list whose ingredient is there; the list order still decides when several are available.
+- Chemfuel pot: in a north-south column of pots, the one above covered the lid of the one below while cooking. Fixed in every rotation.
+- Chemfuel pot: where two cooking pots touch, the southern one is now always drawn in front (a stew pot could cover the soup pot below it).
+- Chemfuel pot: its progress bar (shown with the cursor over the pot) went under the lid of the pot below it.
+
+### Tested
+- On RimWorld 1.7 (build 5026): every appliance, with every Vanilla Expanded add-on this mod supports, the drawings of every building (also three side by side and in a column), and a list of over a hundred mods.
+
 ## 1.0.3
 
 1.0.3 - Combat Extended support, refinery settings, and the first full test on RimWorld 1.6.

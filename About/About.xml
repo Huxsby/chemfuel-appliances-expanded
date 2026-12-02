@@ -20,7 +20,7 @@
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.0.3</modVersion>
+  <modVersion>1.0.4</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -63,6 +63,8 @@ WHAT'S NEW IN THIS CONTINUATION
 - Fixes: the heater and cooler kept running when switched off; the crematorium burned fuel while idle; the deep fryers threw an error in their info panel; the darklight brazier had an orange flame; chemfuel braziers counted three times towards throne room requirements; red errors without Royalty.
 - Vanilla Furniture Expanded - Production: the chemfuel smithy and stove link to its cabinets and kitchen sink.
 - Better Architect Menu: each appliance sits next to its vanilla counterpart.
+- Vanilla Cooking Expanded - Stews: the chemfuel pot also cooks its stews, and shows Stews' own stew pot while one cooks.
+- Chemfuel pot: bills no longer get stuck on a first bill with no ingredient, and pots in a column no longer cover each other while cooking.
 
 CREDITS
 Original mod: Appliances Expanded by Scorpio
@@ -71,6 +73,8 @@ Scorpio: direction and XML
 Taranchuk: C#
 Sir Van: art and infographics
 Argon: art and XML
+The stew pot drawn on the chemfuel pot while a stew cooks comes from Vanilla Cooking Expanded - Stews, by the Vanilla Expanded team (Oskar Potocki, Sarg Bjornson, Chowder):
+https://steamcommunity.com/sharedfiles/filedetails/?id=2134312965
 Continued with the permission Scorpio gave to anyone who wishes to continue the mod, as long as the original and its contributors are credited.
 
 MOVING FROM THE ORIGINAL

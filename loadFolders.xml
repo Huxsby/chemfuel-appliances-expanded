@@ -40,6 +40,7 @@
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VFE_PowerVChemE</li>
   <li IfModActive="VanillaExpanded.HelixienGas">1.6/VHelixE</li>
   <li IfModActive="VanillaExpanded.VCookE">1.6/VCE</li>
+  <li IfModActiveAll="VanillaExpanded.VCookE,VanillaExpanded.VCookEStews">1.6/VCEStews</li>
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VChemE</li>
   <li IfModActive="VanillaExpanded.VFEProduction">1.6/VFE_Production</li>
   <li IfModActive="ferny.BetterArchitect">1.6/BetterArchitect</li>
@@ -57,6 +58,7 @@
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VFE_PowerVChemE</li>
   <li IfModActive="VanillaExpanded.HelixienGas">1.6/VHelixE</li>
   <li IfModActive="VanillaExpanded.VCookE">1.6/VCE</li>
+  <li IfModActiveAll="VanillaExpanded.VCookE,VanillaExpanded.VCookEStews">1.6/VCEStews</li>
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VChemE</li>
   <li IfModActive="VanillaExpanded.VFEProduction">1.6/VFE_Production</li>
   <li IfModActive="ferny.BetterArchitect">1.6/BetterArchitect</li>
