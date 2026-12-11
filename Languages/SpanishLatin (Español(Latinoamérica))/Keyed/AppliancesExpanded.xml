@@ -20,4 +20,6 @@
   <AE_Settings_RefineTip>Este mod agrega este producto a la deepchem refinery. Desactívalo si otro mod ya lo fabrica. Se aplica al reiniciar el juego; después revisa qué fabrica cada refinería, porque quitar un producto puede cambiar su elección.</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>Reinicia el juego para aplicar los cambios de la refinería.</AE_Settings_RestartNeeded>
+  <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
+  <AE_WallLightUninstalled>Una lámpara de pared de quimbustible no tenía espacio delante de su muro y se desinstaló. Las lámparas de pared ahora se cuelgan delante del muro, como la lámpara de pared del juego base.</AE_WallLightUninstalled>
 </LanguageData>

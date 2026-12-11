@@ -831,8 +831,16 @@
 		<defName>CAS_ChemfuelWallLight</defName>
 		<label>chemfuel wall light</label>
 		<graphicData>
-			<texPath>Things/Buildings/ChemfuelWallLight/ChemfuelWallLight</texPath>
+			<!-- Hangs like vanilla's WallLamp: on the floor tile, drawn over the wall it faces. The
+			     Attached textures are the same art re-filed for that rotation (north: the old south,
+			     south: the old north, east: the old east mirrored), drawn a whole tile over so the
+			     light looks exactly as it did when it sat on the wall's own tile (up to 1.0.4) -->
+			<texPath>Things/Buildings/ChemfuelWallLight/ChemfuelWallLightAttached</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
+			<drawOffsetNorth>(0,0,1)</drawOffsetNorth>
+			<drawOffsetSouth>(0,0,-1)</drawOffsetSouth>
+			<drawOffsetEast>(1,0,0)</drawOffsetEast>
+			<drawOffsetWest>(-1,0,0)</drawOffsetWest>
 			<shadowData>
 				<volume>(0, 0, 0)</volume>
 				<offset>(0,0,0)</offset>
@@ -844,15 +852,22 @@
 		<statBases>
 			<Mass>2</Mass>
 		</statBases>
+		<!-- On the wall's own tile it took the pipes and conduits running under the wall: PipeSystem
+		     destroys the pipes under every chemfuel refuelable it spawns -->
 		<placeWorkers>
-			<li>VEF.Buildings.PlaceWorker_OnWall</li>
+			<li>Placeworker_AttachedToWall</li>
 		</placeWorkers>
-		<altitudeLayer>Item</altitudeLayer>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
+		<passability>Standable</passability>
+		<pathCost>0</pathCost>
+		<terrainAffordanceNeeded IsNull="True" />
+		<overrideMinifiedRot>North</overrideMinifiedRot>
+		<minifiedDrawOffset>(0, 0, 0.2)</minifiedDrawOffset>
 		<description>A chemfuel-powered wall light that lights an area. People need light to move and work at full speed. Can be safely placed outdoors.</description>
 		<comps Inherit="false">
 
 			<li Class="VEF.Buildings.CompProperties_GlowerExtended">
-				<spawnGlowerInFacedCell>true</spawnGlowerInFacedCell>
+				<spawnGlowerInFacedCell>false</spawnGlowerInFacedCell>
 				<colorOptions>
 					<li>
 						<glowRadius>12</glowRadius>
@@ -862,7 +877,10 @@
 					</li>
 				</colorOptions>
 			</li>
-			<li Class="VEF.Buildings.CompProperties_MountableOnWall"/>
+			<!-- Moves lights saved on the wall's own tile (up to 1.0.4) to the tile in front (Source/CompWallLightMigration.cs) -->
+			<li>
+				<compClass>AppliancesExpanded.CompWallLightMigration</compClass>
+			</li>
 
 			<li Class="CompProperties_Refuelable">
 				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
@@ -880,11 +898,11 @@
 		</comps>
 		<building>
 			<isEdifice>false</isEdifice>
-			<canPlaceOverWall>true</canPlaceOverWall>
+			<isAttachment>true</isAttachment>
 		</building>
 		<rotatable>true</rotatable>
 		<clearBuildingArea>false</clearBuildingArea>
-		<defaultPlacingRot>South</defaultPlacingRot>
+		<defaultPlacingRot>North</defaultPlacingRot>
 		<tickerType>Normal</tickerType>
 	</ThingDef>
 	<!-- Chemfuel Drill -->

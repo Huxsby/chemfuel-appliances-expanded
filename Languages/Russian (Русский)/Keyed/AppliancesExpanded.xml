@@ -20,4 +20,6 @@
   <AE_Settings_RefineTip>Этот мод добавляет этот продукт в deepchem refinery. Отключите, если его уже производит другой мод. Действует после перезапуска игры; затем проверьте, что производит каждый завод: удаление продукта может изменить их выбор.</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>Перезапустите игру, чтобы применить изменения завода.</AE_Settings_RestartNeeded>
+  <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
+  <AE_WallLightUninstalled>Перед стеной настенного светильника на химтопливе не было места, и он был демонтирован. Теперь настенные светильники вешаются перед стеной, как настенный светильник из основной игры.</AE_WallLightUninstalled>
 </LanguageData>

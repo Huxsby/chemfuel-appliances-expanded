@@ -20,4 +20,6 @@
   <AE_Settings_RefineTip>本模组为 deepchem refinery 添加此产品。如果其他模组已经生产它，请关闭此项。重启游戏后生效；之后请检查每座精炼厂正在生产什么，因为移除产品可能会改变它们的选择。</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>重启游戏以应用精炼厂的更改。</AE_Settings_RestartNeeded>
+  <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
+  <AE_WallLightUninstalled>一盏壁灯（化合燃料）前方没有空间，已被拆下。壁灯现在像原版壁灯一样挂在墙前。</AE_WallLightUninstalled>
 </LanguageData>

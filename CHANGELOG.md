@@ -2,6 +2,18 @@
 
 Release notes of Chemfuel Appliances Expanded (Continued), newest first.
 
+## 1.0.5
+
+1.0.5 - The chemfuel wall light hangs on the wall like the base game's wall lamp.
+
+### Fixes
+- Chemfuel wall light: it now hangs like the base game's wall lamp, on the floor tile in front of the wall and facing it, instead of sitting inside the wall. Building it no longer destroys a pipe or conduit running under the wall, and a wall can hold a light on each side. Thanks to Friday 13 for the report.
+- With Vanilla Chemfuel Expanded: the wall light still refills from a chemfuel pipe on its tile, but it is no longer part of the pipe itself. Building it keeps that pipe, and no pipe end shows on the floor under the light.
+- Existing saves: wall lights already built are moved in front of their wall when the game loads, keeping their fuel, colour and on/off switch. A light with no free tile in front is uninstalled next to the wall, ready to be placed again, and a message says so.
+
+### Tested
+- On RimWorld 1.7 (build 5036) and 1.6 (build 4871): every appliance with every Vanilla Expanded add-on this mod supports, the wall light's drawings next to the base game's wall lamp, and a save from version 1.0.4 with wall lights over piped walls.
+
 ## 1.0.4
 
 1.0.4 - Stews in the chemfuel pot, and chemfuel pot fixes.

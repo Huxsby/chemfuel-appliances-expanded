@@ -2,7 +2,8 @@
 
   <!--
     The mod's second assembly: the ThingComp of the infinite deepchem extractor
-    (CA_InfiniteDeepchemPumpjack). Only loaded with Vanilla Chemfuel Expanded.
+    (CA_InfiniteDeepchemPumpjack) and the wall light's pipe connector
+    (CompRefillWithPipesWallMounted). Only loaded with Vanilla Chemfuel Expanded.
 
     It depends on PipeSystem, part of Vanilla Expanded Framework. There is no NuGet
     package and its DLL is never copied into the repo: it builds against the copy Steam
@@ -45,6 +46,7 @@
 
   <ItemGroup>
     <Compile Include="VChemEAppliancesMod.cs" />
+    <Compile Include="CompRefillWithPipesWallMounted.cs" />
     <Compile Include="Properties/AssemblyInfo.cs" />
   </ItemGroup>
 
@@ -54,7 +56,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(GameVersion)' == '1.7'">
-    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5026-unstable" />
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5036-unstable" />
   </ItemGroup>
 
   <ItemGroup>
