@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: Switching back on costs {0} {1} (warm-up). -->
@@ -20,6 +20,14 @@
   <AE_Settings_RefineTip>Este mod añade este producto a la deepchem refinery. Desactívalo si otro mod ya lo fabrica. Se aplica al reiniciar el juego; después revisa qué fabrica cada refinería, porque quitar un producto puede cambiar su elección.</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>Reinicia el juego para aplicar los cambios de la refinería.</AE_Settings_RestartNeeded>
+  <!-- EN: Draw chemfuel and deepchem pipes side by side -->
+  <AE_Settings_PipesSideBySide>Dibujar en paralelo las tuberías de biocombustible y de deepchem</AE_Settings_PipesSideBySide>
+  <!-- EN: Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does. -->
+  <AE_Settings_PipesSideBySideTip>Donde comparten casillas, ninguna tapa a la otra. Solo cambia el dibujo. Desactívalo para dibujar las dos en el centro de la casilla, como hace Vanilla Chemfuel Expanded.</AE_Settings_PipesSideBySideTip>
+  <!-- EN: Darklight button only with the darkness meme -->
+  <AE_Settings_DarklightNeedsMeme>Botón de luz oscura solo con el meme oscuridad</AE_Settings_DarklightNeedsMeme>
+  <!-- EN: The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do. -->
+  <AE_Settings_DarklightNeedsMemeTip>La lámpara de pie, la lámpara de pared, la lámpara de exteriores y la lámpara solar de este mod pueden cambiar a luz oscura si tu ideoligión principal tiene el meme oscuridad. Desactívalo para tener siempre el botón, como las lámparas del juego base.</AE_Settings_DarklightNeedsMemeTip>
   <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
   <AE_WallLightUninstalled>Una lámpara de pared de biocombustible no tenía sitio delante de su muro y se ha desinstalado. Las lámparas de pared ahora se cuelgan delante del muro, como la lámpara de pared del juego base.</AE_WallLightUninstalled>
 </LanguageData>

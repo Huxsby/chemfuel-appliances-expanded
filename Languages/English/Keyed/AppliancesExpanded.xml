@@ -13,6 +13,12 @@
   <AE_Settings_RefineNeutroamine>Refines deepchem into neutroamine</AE_Settings_RefineNeutroamine>
   <AE_Settings_RefineTip>This mod adds this product to the deepchem refinery. Turn it off if another mod already makes it. Takes effect after restarting the game; then check what each refinery is making, since removing a product can change their choice.</AE_Settings_RefineTip>
   <AE_Settings_RestartNeeded>Restart the game to apply the refinery changes.</AE_Settings_RestartNeeded>
+  <!-- Mod setting, only with Vanilla Chemfuel Expanded: its pipes (deepchem stays in English) -->
+  <AE_Settings_PipesSideBySide>Draw chemfuel and deepchem pipes side by side</AE_Settings_PipesSideBySide>
+  <AE_Settings_PipesSideBySideTip>Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does.</AE_Settings_PipesSideBySideTip>
+  <!-- Mod setting, only with Ideology: the darklight button of the lights of this mod -->
+  <AE_Settings_DarklightNeedsMeme>Darklight button only with the darkness meme</AE_Settings_DarklightNeedsMeme>
+  <AE_Settings_DarklightNeedsMemeTip>The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do.</AE_Settings_DarklightNeedsMemeTip>
   <!-- Message when a wall light saved inside a wall (up to 1.0.4) cannot be moved in front of it on load -->
   <AE_WallLightUninstalled>A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp.</AE_WallLightUninstalled>
 </LanguageData>

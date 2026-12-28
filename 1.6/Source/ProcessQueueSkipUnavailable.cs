@@ -9,20 +9,10 @@ using Verse;
 namespace AppliancesExpanded
 {
     /// <summary>
-    /// Vanilla Expanded Framework's advanced processors (the chemfuel pot) take their bills in
-    /// order, but ProcessStack.FirstCanDo locks onto the first bill still short of its count and
-    /// keeps it until it finishes, without looking at whether its ingredient exists. With
-    /// "simple soup" first and only fine soup in storage, the pot waits forever while the fine
-    /// soup bill below it could run.
-    ///
-    /// While the bill it locked onto has nothing loaded, nobody is bringing its ingredient and
-    /// none is on the map, this moves the stack to the first bill in list order whose ingredient
-    /// is on the map. VEF itself drops an idle locked bill when the list changes
-    /// (Notify_ProcessChange), so switching one that never started is safe. Only processors of
-    /// this mod's own buildings, checked every 250 ticks per processor.
-    ///
-    /// The types are looked up by name: PipeSystem ships with Vanilla Expanded Framework, a hard
-    /// dependency, but this assembly does not reference it.
+    /// Vanilla Expanded Framework's processors lock onto the first unfinished bill even when its
+    /// ingredient is not on the map, and the bills below never run. While that bill has nothing loaded
+    /// nor on its way, this moves on to the first one that can run. Only for the buildings of this mod.
+    /// Types are looked up by name: PipeSystem is not referenced here.
     /// </summary>
     [HarmonyPatch]
     public static class ProcessQueueSkipUnavailable

@@ -5,11 +5,8 @@ using Verse;
 namespace AppliancesExpanded
 {
     /// <summary>
-    /// The fueled heater and cooler tick rarely (every 250 ticks, like vanilla's) and burn
-    /// their fuel themselves, so each rare tick burns 250 ticks' worth: the Def's
-    /// fuelConsumptionRate is then the real consumption per day at full power, which is
-    /// also what the warm-up cost (CompRefuelableAppliance) reads. They used to burn one
-    /// tick's worth per rare tick, with a rate of 750 "per day" that meant 3.
+    /// Burns the fuel of a rare tick (250 ticks), so the Def's fuelConsumptionRate is the real
+    /// consumption per day at full power.
     /// </summary>
     public static class FueledTempControl
     {
@@ -22,10 +19,8 @@ namespace AppliancesExpanded
     }
 
     /// <summary>
-    /// Vanilla's CompTempControl ends its target temperature line with a line break, for the
-    /// power consumption line that follows on powered buildings. These burn fuel and have no
-    /// power line, so the text ended in whitespace, which the game reports as an error in
-    /// developer mode whenever the heater or cooler is selected.
+    /// Vanilla ends this text with a line break for the power line that follows. These have none, and
+    /// the game logs an error for trailing whitespace.
     /// </summary>
     public class CompTempControlFueled : CompTempControl
     {
@@ -34,13 +29,8 @@ namespace AppliancesExpanded
 
     public class Building_CoolerFueled : Building_TempControl
     {
-        // Vanilla's electric cooler vents 1.25 times the heat it removes: the extra quarter is
-        // the compressor's work (a COP of 4, like a real air conditioner), while the heat of
-        // the generator that powers it stays elsewhere. This one burns its fuel on the spot,
-        // and all of that heat leaves through the hot side too. A small engine driving a
-        // compressor vents about 1.8 to 2.2 times the heat removed (engine 25-30% efficient,
-        // COP 3-4); 2 also makes the fuel's heat (the extra 1x) equal to the chemfuel
-        // heater's, which burns the same fuel per day.
+        // Vanilla's cooler vents 1.25 times the heat it removes. This one also burns its fuel on the
+        // spot, and that heat leaves through the hot side: as much as the chemfuel heater makes of it.
         private const float HeatOutputMultiplier = 2f;
 
         private const float EfficiencyLossPerDegreeDifference = 1f / 130f;
@@ -53,8 +43,7 @@ namespace AppliancesExpanded
         }
         public override void TickRare()
         {
-            // Switched off (toggle, V): no cooling and no fuel, like vanilla's cooler without
-            // power. It used to check only the fuel and kept running.
+            // No power to look at, so the switch is.
             if (!compRefuelable.HasFuel || !FlickUtility.WantsToBeOn(this))
             {
                 compTempControl.operatingAtHighPower = false;
@@ -101,7 +90,6 @@ namespace AppliancesExpanded
         }
         public override void TickRare()
         {
-            // Same as the cooler: switched off means no heat and no fuel.
             if (compRefuelable.HasFuel && FlickUtility.WantsToBeOn(this))
             {
                 float ambientTemperature = base.AmbientTemperature;

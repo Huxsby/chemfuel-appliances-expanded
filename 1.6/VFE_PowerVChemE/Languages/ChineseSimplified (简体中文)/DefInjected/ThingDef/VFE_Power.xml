@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: infinite chemfuel pump -->
   <CE_InfiniteChemfuelPump.label>无限化合燃料泵</CE_InfiniteChemfuelPump.label>
-  <!-- EN: A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a chemfuel pond to work but will not spend the pond's capacity. -->
-  <CE_InfiniteChemfuelPump.description>一台大型泵，能利用从空气和地壳中提取的原子生成化合燃料。需要化合燃料池才能运作，但不会消耗池的储量。</CE_InfiniteChemfuelPump.description>
+  <!-- EN: A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a deepchem deposit to work but will not spend the deposit's capacity. -->
+  <CE_InfiniteChemfuelPump.description>一台大型泵，能利用从空气和地壳中提取的原子生成化合燃料。需要deepchem矿藏才能运作，但不会消耗矿藏的储量。</CE_InfiniteChemfuelPump.description>
 </LanguageData>

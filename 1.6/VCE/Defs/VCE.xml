@@ -78,13 +78,12 @@
 				<heatPushMaxTemperature>36</heatPushMaxTemperature>
 				<heatPerSecond>6</heatPerSecond>
 			</li>
-			<li Class="CompProperties_Flickable" />
 			<li Class="CompProperties_AffectedByFacilities">
 				<linkableFacilities>
 					<li>ToolCabinet</li>
 				</linkableFacilities>
 			</li>
-			<!-- With its properties, like vanilla's workbenches: with a bare <li><compClass>, the inspect panel threw InvalidCastException -->
+			<!-- With its properties: a bare compClass throws in the inspect panel -->
 			<li Class="CompProperties_ReportWorkSpeed">
 				<workSpeedStat>WorkTableWorkSpeedFactor</workSpeedStat>
 			</li>
@@ -281,16 +280,13 @@
 					<li>VCE_LavishSoupRecipe</li>
 					<li>VCE_GourmetSoupRecipe</li>
 				</processes>
-				<!-- y 0.05: VEF draws the bar 3/74 above the building and each pot's cooking texture two
-				     altitude steps (0.073) above it, so the bar, which reaches the tile south, went under
-				     that pot's lid. This puts it above every pot, still far below the next layer. -->
+				<!-- Above the cooking texture of every pot: at the framework's height, the pot to the south covers the bar -->
 				<progressBarOffset>(0,0.05,-0.75)</progressBarOffset>
 				<hideSettings>true</hideSettings>
 				<inProgressTexture>Things/Buildings/ChemfuelPot/ChemfuelPotFull</inProgressTexture>
 				<finishedTexture>Things/Buildings/ChemfuelPot/ChemfuelPotFull</finishedTexture>
 			</li>
-			<!-- Draws the cooking texture in VEF's place, the southern pot of a column in front;
-			     with Stews, also gives the stews their own pot (1.6/VCEStews). -->
+			<!-- Draws the cooking texture in the framework's place, the southern pot of a column in front -->
 			<li Class="AppliancesExpanded.CompProperties_ProcessTexture" />
 		</comps>
 		<minifiedDef>MinifiedThing</minifiedDef>
@@ -378,7 +374,7 @@
 					<li>ToolCabinet</li>
 				</linkableFacilities>
 			</li>
-			<!-- With its properties, like vanilla's workbenches: with a bare <li><compClass>, the inspect panel threw InvalidCastException -->
+			<!-- With its properties: a bare compClass throws in the inspect panel -->
 			<li Class="CompProperties_ReportWorkSpeed">
 				<workSpeedStat>WorkTableWorkSpeedFactor</workSpeedStat>
 			</li>

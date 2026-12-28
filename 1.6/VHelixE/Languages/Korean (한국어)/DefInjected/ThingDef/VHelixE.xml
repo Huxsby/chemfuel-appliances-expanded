@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
-     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
-<LanguageData>
-  <!-- EN: gas-powered turbine -->
-  <CA_GasTurbine.label>가스 터빈</CA_GasTurbine.label>
-  <!-- EN: A helixien gas powered turbojet. Although cumbersome, it produces a lot of power and can be linked to the helixien gas network. -->
-  <CA_GasTurbine.description>helixien 가스로 작동하는 터보제트입니다. 다루기 번거롭지만 전력을 많이 생산하며 helixien 가스 네트워크에 연결할 수 있습니다.</CA_GasTurbine.description>
-</LanguageData>

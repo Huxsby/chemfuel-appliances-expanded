@@ -38,7 +38,6 @@
   <li IfModActive="Ludeon.RimWorld.Royalty">1.6/Royalty</li>
   <li IfModActive="Ludeon.RimWorld.Ideology">1.6/Ideology</li>
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VFE_PowerVChemE</li>
-  <li IfModActive="VanillaExpanded.HelixienGas">1.6/VHelixE</li>
   <li IfModActive="VanillaExpanded.VCookE">1.6/VCE</li>
   <li IfModActiveAll="VanillaExpanded.VCookE,VanillaExpanded.VCookEStews">1.6/VCEStews</li>
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VChemE</li>
@@ -47,16 +46,14 @@
   <li IfModActive="CETeam.CombatExtended">1.6/CombatExtended</li>
 </v1.6>
 
-<!-- 1.7 (Waylith): the 1.6 content plus the 1.7 folder, which only holds what changes
-     (today, the DLLs built for net10.0 and Harmony 3). The last folder in the list wins:
-     a file with the same path inside 1.7 hides the 1.6 one. -->
+<!-- 1.7 loads the 1.6 content plus what changes in 1.7. The last folder wins: a file with the same
+     path there hides the 1.6 one -->
 <v1.7>
   <li>/</li>
   <li>1.6</li>
   <li IfModActive="Ludeon.RimWorld.Royalty">1.6/Royalty</li>
   <li IfModActive="Ludeon.RimWorld.Ideology">1.6/Ideology</li>
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VFE_PowerVChemE</li>
-  <li IfModActive="VanillaExpanded.HelixienGas">1.6/VHelixE</li>
   <li IfModActive="VanillaExpanded.VCookE">1.6/VCE</li>
   <li IfModActiveAll="VanillaExpanded.VCookE,VanillaExpanded.VCookEStews">1.6/VCEStews</li>
   <li IfModActive="VanillaExpanded.VChemfuelE">1.6/VChemE</li>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: Switching back on costs {0} {1} (warm-up). -->
@@ -20,6 +20,14 @@
   <AE_Settings_RefineTip>이 모드는 deepchem refinery에 이 제품을 추가합니다. 다른 모드가 이미 만든다면 끄세요. 게임을 다시 시작한 뒤 적용되며, 제품을 빼면 선택이 바뀔 수 있으니 그 뒤 각 정제소가 무엇을 만드는지 확인하세요.</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>정제소 변경 사항을 적용하려면 게임을 다시 시작하세요.</AE_Settings_RestartNeeded>
+  <!-- EN: Draw chemfuel and deepchem pipes side by side -->
+  <AE_Settings_PipesSideBySide>화학연료 파이프와 deepchem 파이프를 나란히 그리기</AE_Settings_PipesSideBySide>
+  <!-- EN: Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does. -->
+  <AE_Settings_PipesSideBySideTip>같은 칸을 지나는 곳에서 서로를 가리지 않습니다. 그림만 바뀝니다. 끄면 Vanilla Chemfuel Expanded처럼 둘 다 칸 가운데에 그립니다.</AE_Settings_PipesSideBySideTip>
+  <!-- EN: Darklight button only with the darkness meme -->
+  <AE_Settings_DarklightNeedsMeme>암흑 가르침이 있을 때만 암광 버튼 표시</AE_Settings_DarklightNeedsMeme>
+  <!-- EN: The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do. -->
+  <AE_Settings_DarklightNeedsMemeTip>주 사상에 암흑 가르침이 있으면 이 모드의 스탠드 등, 벽등, 투광등, 태양등을 암광으로 변경할 수 있습니다. 끄면 기본 게임의 조명처럼 버튼이 항상 표시됩니다.</AE_Settings_DarklightNeedsMemeTip>
   <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
   <AE_WallLightUninstalled>화학연료 벽등 앞에 공간이 없어 설치 해제되었습니다. 이제 벽등은 기본 게임의 벽등처럼 벽 앞에 설치됩니다.</AE_WallLightUninstalled>
 </LanguageData>

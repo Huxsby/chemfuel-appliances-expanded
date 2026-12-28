@@ -70,7 +70,8 @@ namespace VChemEAppliances
             }
             bottomPos = trueCenter + new Vector3(0f, 1f, 0f);
             pumpPosMax = trueCenter + new Vector3(0f, 0f, 1.1f);
-            if (lumpCells.NullOrEmpty())
+            // A new deposit means new tiles to extract from; a load keeps the saved ones.
+            if (!respawningAfterLoad || lumpCells.NullOrEmpty())
             {
                 lumpCells = new List<IntVec3>();
                 HashSet<IntVec3> hashSet = new();

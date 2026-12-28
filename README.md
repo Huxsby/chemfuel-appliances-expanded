@@ -24,11 +24,11 @@ Continued with the permission Scorpio gave to anyone who wishes to continue his 
 - [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
 - [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
 
-Optional content loads only with Royalty, Ideology, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Power and Production, Vanilla Factions Expanded - Empire, Helixien Gas or Better Architect Menu (see `loadFolders.xml`). With Combat Extended, the chemfuel smithies get the recipes it adds to the vanilla smithy (`1.6/CombatExtended`). Other compatibility patches that other mods made for the original look for its package ID (`scpchemfuel.appliances`) and do not apply to this version yet.
+Optional content loads only with Royalty, Ideology, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Power and Production, Vanilla Factions Expanded - Empire or Better Architect Menu (see `loadFolders.xml`). With Combat Extended, the chemfuel smithies get the recipes it adds to the vanilla smithy (`1.6/CombatExtended`). Other compatibility patches that other mods made for the original look for its package ID (`scpchemfuel.appliances`) and do not apply to this version yet.
 
 ## Moving from the original
 
-Do not run this together with the original Appliances Expanded (`scpchemfuel.appliances`): both define the same buildings. Unsubscribe from the original first. The buildings keep their internal names, so they stay in your saves.
+Do not run this together with the original Appliances Expanded (`scpchemfuel.appliances`): both define the same buildings. Unsubscribe from the original first. The buildings keep their internal names, so they stay in your saves. This continuation removed two: a darklight sun lamp loads as a sun lamp, still dark, and a gas turbine as a chemfuel turbine.
 
 ## Layout
 
@@ -48,7 +48,7 @@ On 1.7 the game loads the 1.6 folders and then `1.7` on top, so a file in `1.7/`
 
 ## Translations
 
-Spanish (Spain and Latin America), French, Brazilian Portuguese, Italian, German, Polish, Russian, Simplified and Traditional Chinese, Japanese and Korean, in RimWorld's own format: `Languages/<language>/Keyed/` for the strings of the mod's code, and `DefInjected/` inside each load folder for its buildings and items (`1.6/Languages/`, `1.6/VCE/Languages/`...), so a conditional folder's translations load only with its mod. Each entry keeps the English it translates in an `<!-- EN: ... -->` comment. They are machine-assisted drafts that use each language's own RimWorld terms; corrections by native speakers are welcome as issues or pull requests. Terms of mods that ship only in English (deepchem, helixien) are kept as those mods show them.
+Spanish (Spain and Latin America), French, Brazilian Portuguese, Italian, German, Polish, Russian, Simplified and Traditional Chinese, Japanese and Korean, in RimWorld's own format: `Languages/<language>/Keyed/` for the strings of the mod's code, and `DefInjected/` inside each load folder for its buildings and items (`1.6/Languages/`, `1.6/VCE/Languages/`...), so a conditional folder's translations load only with its mod. Each entry keeps the English it translates in an `<!-- EN: ... -->` comment. They are machine-assisted drafts that use each language's own RimWorld terms; corrections by native speakers are welcome as issues or pull requests. Terms of mods that ship only in English (deepchem) are kept as those mods show them.
 
 ## Bug reports and pull requests
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: Switching back on costs {0} {1} (warm-up). -->
@@ -20,6 +20,14 @@
   <AE_Settings_RefineTip>本模组为 deepchem refinery 添加此产品。如果其他模组已经生产它，请关闭此项。重启游戏后生效；之后请检查每座精炼厂正在生产什么，因为移除产品可能会改变它们的选择。</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>重启游戏以应用精炼厂的更改。</AE_Settings_RestartNeeded>
+  <!-- EN: Draw chemfuel and deepchem pipes side by side -->
+  <AE_Settings_PipesSideBySide>并排显示化合燃料管道和 deepchem 管道</AE_Settings_PipesSideBySide>
+  <!-- EN: Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does. -->
+  <AE_Settings_PipesSideBySideTip>两种管道共用格子时不会互相遮挡。只改变显示效果。关闭后，两者都画在格子中央，与 Vanilla Chemfuel Expanded 原本相同。</AE_Settings_PipesSideBySideTip>
+  <!-- EN: Darklight button only with the darkness meme -->
+  <AE_Settings_DarklightNeedsMeme>仅在拥有“黑暗亲和”模因时显示微光按钮</AE_Settings_DarklightNeedsMeme>
+  <!-- EN: The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do. -->
+  <AE_Settings_DarklightNeedsMemeTip>当你的主流文化形态拥有“黑暗亲和”模因时，本模组的落地灯、壁灯、泛光灯和太阳灯可以切换为微光。关闭后，按钮会始终显示，与原版灯具相同。</AE_Settings_DarklightNeedsMemeTip>
   <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
   <AE_WallLightUninstalled>一盏壁灯（化合燃料）前方没有空间，已被拆下。壁灯现在像原版壁灯一样挂在墙前。</AE_WallLightUninstalled>
 </LanguageData>

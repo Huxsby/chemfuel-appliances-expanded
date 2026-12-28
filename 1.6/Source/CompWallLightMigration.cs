@@ -5,22 +5,10 @@ using Verse;
 namespace AppliancesExpanded
 {
     /// <summary>
-    /// Moves a chemfuel wall light saved the old way to where it hangs now.
-    ///
-    /// Up to 1.0.4 the light sat on the wall's own tile (VEF's PlaceWorker_OnWall), its rotation
-    /// pointing to the side it lit. That tile is where pipes and conduits run under the wall, and
-    /// PipeSystem destroys the pipes under every chemfuel refuelable it spawns. From 1.0.5 it hangs like vanilla's WallLamp: on the floor tile in front of the
-    /// wall, its rotation pointing to the wall. A Def cannot move what a save already holds, so
-    /// once the map has loaded a light found inside a wall goes to the tile it lit, turned to face
-    /// the wall: same light, fuel, colour and switch. If something there leaves no room for it, it
-    /// is uninstalled next to the wall instead and the player is told.
-    ///
-    /// Respawned as after a load, so PipeSystem does not take the pipes of its new tile either.
-    /// Only runs once per light: afterwards no wall is inside its tile.
-    ///
-    /// Before an uninstall, VEF's glower gets the tick it is waiting for: it marks itself dirty on
-    /// spawn and settles on its first tick, and a light minified before that tried to settle
-    /// inside its box, with no map, and threw on every tick. By name: this assembly does not reference VEF.
+    /// Saves from 1.0.4 and earlier have the wall light inside the wall. Once the map has loaded it
+    /// moves to the tile it lit, facing the wall; with no room there, it is uninstalled.
+    /// Spawned as on a load, so PipeSystem keeps the pipes of the new tile. The glower needs one tick
+    /// before an uninstall, or it throws inside the box.
     /// </summary>
     public class CompWallLightMigration : ThingComp
     {

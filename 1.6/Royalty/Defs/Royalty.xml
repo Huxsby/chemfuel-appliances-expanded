@@ -30,7 +30,7 @@
         <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
         <comps>
             <li Class="CompProperties_Refuelable">
-                <!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+                <!-- Follows the schedule; switching it back on costs a warm-up -->
                 <compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
                 <fuelConsumptionRate>1.0</fuelConsumptionRate>
                 <fuelCapacity>5.0</fuelCapacity>

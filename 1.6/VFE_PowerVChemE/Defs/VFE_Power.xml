@@ -5,7 +5,7 @@
 	<ThingDef ParentName="BuildingBase" MayRequire="VanillaExpanded.VFEPower">
 		<defName>CE_InfiniteChemfuelPump</defName>
 		<label>infinite chemfuel pump</label>
-		<description>A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a chemfuel pond to work but will not spend the pond's capacity.</description>
+		<description>A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a deepchem deposit to work but will not spend the deposit's capacity.</description>
 		<thingClass>Building</thingClass>
 		<graphicData>
 			<texPath>Things/Buildings/Special/ChemfuelExtractor/ChemfuelExtractor</texPath>
@@ -28,6 +28,10 @@
 		<tickerType>Normal</tickerType>
 		<canOverlapZones>false</canOverlapZones>
 		<size>(4,4)</size>
+		<placeWorkers>
+			<li>VChemEAppliances.PlaceWorker_OverDeepchem</li>
+		</placeWorkers>
+		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<costList>
 			<Steel>300</Steel>
 			<ComponentIndustrial>8</ComponentIndustrial>
@@ -38,6 +42,8 @@
 				<basePowerConsumption>500</basePowerConsumption>
 			</li>
 			<li Class="PipeSystem.CompProperties_SpawnerOrNet">
+				<!-- Stops without a deposit under it -->
+				<compClass>VChemEAppliances.CompSpawnerOverDeepchem</compClass>
 				<pipeNet>VCHE_ChemfuelNet</pipeNet>
 				<!-- Vanilla part -->
 				<requiresPower>true</requiresPower>

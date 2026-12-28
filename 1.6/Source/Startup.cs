@@ -8,9 +8,7 @@ namespace AppliancesExpanded
     {
         static Startup()
         {
-            // With the assembly given explicitly: PatchAll() without arguments is obsolete in
-            // Harmony 3 (RimWorld 1.7) because detecting the assembly can fail after
-            // inlining. With the argument it works the same in Harmony 2.
+            // Without the assembly, PatchAll is obsolete in Harmony 3: inlining can make it pick another one.
             new Harmony("AppliancesExpanded.Mod").PatchAll(typeof(Startup).Assembly);
         }
     }

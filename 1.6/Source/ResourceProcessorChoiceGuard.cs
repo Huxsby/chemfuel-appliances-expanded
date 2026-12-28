@@ -5,15 +5,9 @@ using Verse;
 namespace AppliancesExpanded
 {
     /// <summary>
-    /// Vanilla Expanded Framework's resource processors (the deepchem refinery) save the
-    /// chosen product as an index into the def's result list (CompResourceProcessor.resultIndex)
-    /// and never check it on load. When a setting removes synthread or neutroamine from the
-    /// refinery, a refinery that was making it would load with an index past the end of the
-    /// list and throw on every tick. On load, an index out of range goes back to the first
-    /// product, the processor's own default.
-    ///
-    /// The type is looked up by name: PipeSystem ships with Vanilla Expanded Framework, a hard
-    /// dependency, but this assembly does not reference it.
+    /// A resource processor saves its chosen product as an index and does not check it on load. If a
+    /// setting took that product away, the index is out of range and throws on every tick: it goes back
+    /// to the first product. The type is looked up by name: PipeSystem is not referenced here.
     /// </summary>
     [HarmonyPatch]
     public static class ResourceProcessorChoiceGuard

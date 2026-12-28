@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: Switching back on costs {0} {1} (warm-up). -->
@@ -20,6 +20,14 @@
   <AE_Settings_RefineTip>Этот мод добавляет этот продукт в deepchem refinery. Отключите, если его уже производит другой мод. Действует после перезапуска игры; затем проверьте, что производит каждый завод: удаление продукта может изменить их выбор.</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>Перезапустите игру, чтобы применить изменения завода.</AE_Settings_RestartNeeded>
+  <!-- EN: Draw chemfuel and deepchem pipes side by side -->
+  <AE_Settings_PipesSideBySide>Рисовать трубы химтоплива и deepchem рядом</AE_Settings_PipesSideBySide>
+  <!-- EN: Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does. -->
+  <AE_Settings_PipesSideBySideTip>Там, где они проходят по одним клеткам, ни одна не закрывает другую. Меняется только вид. Отключите, чтобы рисовать обе посередине клетки, как в Vanilla Chemfuel Expanded.</AE_Settings_PipesSideBySideTip>
+  <!-- EN: Darklight button only with the darkness meme -->
+  <AE_Settings_DarklightNeedsMeme>Кнопка тусклого света только с чертой «почитание тьмы»</AE_Settings_DarklightNeedsMeme>
+  <!-- EN: The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do. -->
+  <AE_Settings_DarklightNeedsMemeTip>Торшер, настенный светильник, прожектор и солнечную лампу этого мода можно переключить на тусклый свет, если у вашей основной идеолигии есть черта «почитание тьмы». Отключите, чтобы кнопка была всегда, как у ламп основной игры.</AE_Settings_DarklightNeedsMemeTip>
   <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
   <AE_WallLightUninstalled>Перед стеной настенного светильника на химтопливе не было места, и он был демонтирован. Теперь настенные светильники вешаются перед стеной, как настенный светильник из основной игры.</AE_WallLightUninstalled>
 </LanguageData>

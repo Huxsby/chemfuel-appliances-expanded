@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  VFE Production's cabinets linkable to the chemfuel appliances, as they are to their
-  vanilla counterparts: VFE adds VFE_SmithyCabinet to FueledSmithy and the kitchen sink
-  (VFE_KitchenSinkCabinet) to FueledStove, and not to ours. Players asked for it on the
-  original's page since 2023. This
-  folder only loads with VFE Production active.
--->
+<!-- The cabinets of Vanilla Furniture Expanded - Production link to the chemfuel smithy and stove as
+  to their vanilla counterparts -->
 <Patch>
 
   <!-- Chemfuel smithy: it already has CompAffectedByFacilities (with the ToolCabinet) -->
@@ -16,9 +11,8 @@
     </value>
   </Operation>
 
-  <!-- Chemfuel stove: it has no CompAffectedByFacilities; it gets one, with the kitchen
-       sink, and the placeWorker that draws the links while placing it (what VFE does to
-       FueledStove) -->
+  <!-- Chemfuel stove: it has no CompAffectedByFacilities; it gets one, with the kitchen sink, and the
+       placeWorker that draws the links -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="CE_ChemfuelStove"]/comps</xpath>
     <value>

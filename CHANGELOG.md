@@ -2,6 +2,35 @@
 
 Release notes of Chemfuel Appliances Expanded (Continued), newest first.
 
+## 1.0.6
+
+1.0.6 - Darklight for the sun lamp, deepchem production rebalanced, and pipes drawn side by side.
+
+### Darklight (Ideology)
+- The sun lamp can be changed to darklight, and crops keep growing under it. The separate darklight sun lamp is gone: the ones in your save become sun lamps, still dark.
+- The darklight button of the standing lamp, wall light, floodlight and sun lamp now shows only if your primary ideoligion has the darkness meme. Lights you already changed stay dark and can be changed back. To always have the button, turn that off in the mod settings.
+
+### Removed
+- The gas turbine is gone, since Vanilla Helixien Gas Expanded has its own generators. The ones in your save become chemfuel turbines, which cost the same and give the same power, but burn chemfuel: they start empty.
+
+### With Vanilla Chemfuel Expanded
+- Chemfuel and deepchem pipes are drawn side by side, so neither hides the other where they share tiles. You can turn it off in the mod settings.
+- Deepchem refinery: 24 deepchem make 25 synthread or 5 neutroamine. It used to take 150 deepchem for 35 synthread or 5 neutroamine.
+- Infinite deepchem reactor: 24 deepchem a day instead of 83.
+- Infinite chemfuel pump (it also needs Vanilla Furniture Expanded - Power): it can only be built over a deepchem deposit, like the infinite deepchem reactor. The ones you already have keep working where they are.
+
+### Fixes
+- Chemfuel excavator: the F key showed on the "Allow" button but toggled automatic refuelling instead, because both used the same key. The "Allow" button is gone and F only toggles refuelling. To stop colonists from drilling and refuelling, switch the excavator off (V). One you had forbidden is allowed again.
+- Chemfuel crematorium, smelter, deep fryer, large stove and large smithy: their on/off switch is gone, like the base game's fueled smithy and stove. Colonists ignored it and kept working.
+- Infinite deepchem reactor: moved to another deposit, it made nothing once the first one was spent.
+- Pipes of Vanilla Chemfuel Expanded are no longer drawn joined to a valve of the other kind, nor with a branch towards a chemfuel wall light next to them.
+- The heater and the cooler have their shorter descriptions back.
+
+### Tested
+- On RimWorld 1.7 (build 5041): every appliance with Vanilla Furniture Expanded - Power and Production, Vanilla Cooking Expanded and its Stews, and Vanilla Chemfuel Expanded; the same with Better Architect Menu and with Combat Extended; and in a list of 175 mods.
+- A save made with version 1.0.5: everything is still there, with the darklight sun lamp and the gas turbine converted as above.
+- Not tested again on RimWorld 1.6, which gets the same changes.
+
 ## 1.0.5
 
 1.0.5 - The chemfuel wall light hangs on the wall like the base game's wall lamp.

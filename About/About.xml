@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>Chemfuel Appliances Expanded (Continued)</name>
   <packageId>huxsby.chemfuelappliances</packageId>
-  <!-- Mandatory credit: it is the condition of Scorpio's permission. -->
+  <!-- Mandatory credit: it is the condition of Scorpio's permission -->
   <authors>
     <li>Scorpio</li>
     <li>Taranchuk</li>
@@ -10,9 +10,8 @@
     <li>Argon</li>
     <li>Huxsby</li>
   </authors>
-  <!-- 1.3 to 1.5 are declared because their load folders ship and the Workshop uploader
-       refuses a loadFolders.xml version missing here. That
-       content stays as upstream left it: only 1.6 and 1.7 are tested and maintained. -->
+  <!-- 1.3 to 1.5 are declared because the Workshop uploader refuses a loadFolders.xml version missing
+       here. Only 1.6 and 1.7 are maintained -->
   <supportedVersions>
     <li>1.3</li>
     <li>1.4</li>
@@ -20,7 +19,7 @@
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.0.5</modVersion>
+  <modVersion>1.0.6</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -65,6 +64,11 @@ WHAT'S NEW IN THIS CONTINUATION
 - Better Architect Menu: each appliance sits next to its vanilla counterpart.
 - Vanilla Cooking Expanded - Stews: the chemfuel pot also cooks its stews, and shows Stews' own stew pot while one cooks.
 - Chemfuel pot: bills no longer get stuck on a first bill with no ingredient, and pots in a column no longer cover each other while cooking.
+- Chemfuel wall light: it hangs in front of the wall instead of sitting inside it.
+- Combat Extended: the chemfuel smithies make the same ammo as the vanilla smithy.
+- Vanilla Chemfuel Expanded: chemfuel and deepchem pipes are drawn side by side (mod settings); the deepchem refinery asks less for synthread and neutroamine; the infinite deepchem reactor is slower, and the infinite chemfuel pump needs a deepchem deposit under it.
+- Darklight: with Ideology, the standing lamp, wall light, floodlight and sun lamp can be changed to darklight if your primary ideoligion has the darkness meme, or always (mod settings). The separate darklight sun lamp is gone: the ones in your saves become sun lamps, still dark.
+- Removed: the gas turbine. The ones in your saves become chemfuel turbines.
 
 CREDITS
 Original mod: Appliances Expanded by Scorpio

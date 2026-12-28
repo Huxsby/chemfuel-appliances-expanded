@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: Switching back on costs {0} {1} (warm-up). -->
@@ -20,6 +20,14 @@
   <AE_Settings_RefineTip>Ce mod ajoute ce produit à la deepchem refinery. Désactivez-le si un autre mod le fabrique déjà. Prend effet après le redémarrage du jeu ; vérifiez ensuite ce que fabrique chaque raffinerie, car retirer un produit peut changer leur choix.</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>Redémarrez le jeu pour appliquer les changements de la raffinerie.</AE_Settings_RestartNeeded>
+  <!-- EN: Draw chemfuel and deepchem pipes side by side -->
+  <AE_Settings_PipesSideBySide>Dessiner côte à côte les tuyaux de chemfuel et de deepchem</AE_Settings_PipesSideBySide>
+  <!-- EN: Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does. -->
+  <AE_Settings_PipesSideBySideTip>Là où ils partagent des cases, aucun ne cache l'autre. Seul le dessin change. Désactivez pour les dessiner tous deux au milieu de la case, comme Vanilla Chemfuel Expanded.</AE_Settings_PipesSideBySideTip>
+  <!-- EN: Darklight button only with the darkness meme -->
+  <AE_Settings_DarklightNeedsMeme>Bouton de lumière sombre seulement avec le mème Pénombre</AE_Settings_DarklightNeedsMeme>
+  <!-- EN: The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do. -->
+  <AE_Settings_DarklightNeedsMemeTip>La lampe sur pied, la lampe murale, le lampadaire et la lampe horticole de ce mod peuvent passer à la lumière sombre si votre idéoligion principale a le mème Pénombre. Désactivez pour toujours avoir le bouton, comme les lampes du jeu de base.</AE_Settings_DarklightNeedsMemeTip>
   <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
   <AE_WallLightUninstalled>Une lampe murale à chemfuel n'avait pas de place devant son mur et a été désinstallée. Les lampes murales se placent désormais devant le mur, comme la lampe murale du jeu de base.</AE_WallLightUninstalled>
 </LanguageData>

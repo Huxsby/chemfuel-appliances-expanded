@@ -3,7 +3,7 @@
 	<ThingDef ParentName="BuildingBase">
 		<defName>CAS_ChemfuelCooler</defName>
 		<label>chemfuel cooler</label>
-		<description>An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. The exhaust also carries the heat of the burnt chemfuel, so it vents about twice the heat it removes, more than an electric cooler. Can be used to cool down rooms during summer, or to create a walk-in freezer.</description>
+		<description>An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. Can be used to cool down rooms during summer, or to create a walk-in freezer.</description>
 		<thingClass>AppliancesExpanded.Building_CoolerFueled</thingClass>
 		<graphicData>
 			<texPath>Things/Buildings/Temp/ChemCooler/ChemCooler</texPath>
@@ -44,10 +44,10 @@
 		</building>
 		<comps>
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
 				<consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
-				<!-- Per day at full power, a tenth of it idle (Source/Building_HeaterFueled.cs); a campfire gives the same heat for 10 wood, about 2 chemfuel -->
+				<!-- Per day at full power, a tenth of it idle. A campfire gives the same heat for 10 wood, about 2 chemfuel -->
 				<fuelConsumptionRate>2</fuelConsumptionRate>
 				<fuelCapacity>15.0</fuelCapacity>
 				<fuelFilter>
@@ -59,7 +59,7 @@
 			</li>
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_TempControl">
-				<!-- No trailing line break in the inspect panel (Source/Building_HeaterFueled.cs) -->
+				<!-- No trailing line break in the inspect panel -->
 				<compClass>AppliancesExpanded.CompTempControlFueled</compClass>
 				<energyPerSecond>-21</energyPerSecond>
 			</li>
@@ -76,7 +76,7 @@
 	<ThingDef ParentName="BuildingBase">
 		<defName>CAS_ChemfuelHeater</defName>
 		<label>chemfuel heater</label>
-		<description>A device that burns chemfuel to produce heat. It holds the temperature you set, giving as much heat as a campfire for about 2 chemfuel a day at full power.</description>
+		<description>A device that burns chemfuel to produce heat. It can automatically turn itself on or off to reach a specific target temperature.</description>
 		<thingClass>AppliancesExpanded.Building_HeaterFueled</thingClass>
 		<graphicData>
 			<texPath>Things/Buildings/Temp/ChemHeater/ChemHeater</texPath>
@@ -124,10 +124,10 @@
 		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
 		<comps>
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
 				<consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
-				<!-- Per day at full power, a tenth of it idle (Source/Building_HeaterFueled.cs); a campfire gives the same heat for 10 wood, about 2 chemfuel -->
+				<!-- Per day at full power, a tenth of it idle. A campfire gives the same heat for 10 wood, about 2 chemfuel -->
 				<fuelConsumptionRate>2</fuelConsumptionRate>
 				<fuelCapacity>15.0</fuelCapacity>
 				<fuelFilter>
@@ -139,7 +139,7 @@
 			</li>
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_TempControl">
-				<!-- No trailing line break in the inspect panel (Source/Building_HeaterFueled.cs) -->
+				<!-- No trailing line break in the inspect panel -->
 				<compClass>AppliancesExpanded.CompTempControlFueled</compClass>
 				<energyPerSecond>21</energyPerSecond>
 			</li>
@@ -213,7 +213,7 @@
 		</inspectorTabs>
 		<comps>
 			<li Class="CompProperties_Refuelable">
-				<!-- Like the other workbenches: it only burns fuel while working (proposed by broms122 in PR 1 of the original repo) -->
+				<!-- Like the other workbenches, it only burns fuel while working (proposed by broms122) -->
 				<consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
 				<fuelConsumptionRate>10</fuelConsumptionRate>
 				<fuelCapacity>100.0</fuelCapacity>
@@ -224,13 +224,12 @@
 				</fuelFilter>
 				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
 			</li>
-			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Glower">
 				<glowRadius>6</glowRadius>
 				<glowColor>(217,112,33,0)</glowColor>
 			</li>
 			<li Class="CompProperties_HeatPusher">
-				<!-- Heat while fueled and switched on, working or not, and fuel only while working: 12 made it a free heater. 4 is the pilot flame of vanilla's fueled stove, which burns fuel the same way -->
+				<!-- It heats while fueled, working or not, but only burns fuel while working: 4 is what vanilla's fueled stove gives -->
 				<compClass>CompHeatPusherPowered</compClass>
 				<heatPerSecond>4</heatPerSecond>
 			</li>
@@ -281,16 +280,18 @@
 		</costList>
 		<comps>
 			<li Class="CompProperties_Glower">
-				<!-- Crops only grow on overlit tiles: other artificial light stops at 50% (GlowGrid.GroundGlowAt) and crops need 51%. A tile is overlit when its light distance (1 at the lamp, +1 per straight step, +1.41 per diagonal one) is under overlightRadius: 7 overlights 101 tiles, exactly the growing zone the lamp's button makes (radius 5.8), and is the least that covers it, as vanilla's sun lamp has. These had 10 since 2022 (225 tiles); the lighting radius is slightly lower than vanilla's 14, as their description says -->
+				<!-- Crops only grow on overlit tiles: those with a light distance (1 at the lamp, +1 per straight step, +1.41 per diagonal one) under this radius. 7 is the least that covers the whole growing zone, 101 tiles -->
 				<overlightRadius>7</overlightRadius>
 				<glowRadius>12</glowRadius>
 				<glowColor>(370,370,370,0)</glowColor>
+				<!-- Dark, it still overlights its growing zone -->
+				<darklightToggle>true</darklightToggle>
 			</li>
 
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
-				<!-- What vanilla's sun lamp (2,900 W) costs through a chemfuel generator for the same 101 growing tiles; upstream had 18 until 2023 and 9 since -->
+				<!-- What vanilla's sun lamp (2,900 W) costs through a chemfuel generator -->
 				<fuelConsumptionRate>13</fuelConsumptionRate>
 				<fuelCapacity>90.0</fuelCapacity>
 				<fuelFilter>
@@ -301,11 +302,11 @@
 				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
 			</li>
 			<li Class="CompProperties_HeatPusher">
-				<!-- Vanilla's class, as the darklight one: VEF's CompHeatPusherNeedResource only adds pipe checks, and this lamp has no pipes. Off at night through its schedule (FlickUtility.WantsToBeOn reads it) -->
+				<!-- Vanilla's class: the framework's CompHeatPusherNeedResource only adds pipe checks, and this lamp has no pipes -->
 				<compClass>CompHeatPusherPowered</compClass>
 				<heatPerSecond>3</heatPerSecond>
 			</li>
-			<!-- Same schedule as vanilla's sun lamp: dark and burning nothing at night, as the description says -->
+			<!-- Same schedule as vanilla's sun lamp -->
 			<li Class="CompProperties_Schedule">
 				<startTime>0.25</startTime>
 				<endTime>0.8</endTime>
@@ -338,7 +339,7 @@
 				<darklightToggle>true</darklightToggle>
 			</li>
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
 				<fuelConsumptionRate>1</fuelConsumptionRate>
 				<fuelCapacity>10.0</fuelCapacity>
@@ -506,13 +507,12 @@
 				<consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
 				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
 			</li>
-			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Glower">
 				<glowRadius>6</glowRadius>
 				<glowColor>(217,112,33,0)</glowColor>
 			</li>
 			<li Class="CompProperties_HeatPusher">
-				<!-- Heat while fueled and switched on, working or not, and fuel only while working: 12 made it a free heater. 4 is the pilot flame of vanilla's fueled stove, which burns fuel the same way -->
+				<!-- It heats while fueled, working or not, but only burns fuel while working: 4 is what vanilla's fueled stove gives -->
 				<compClass>CompHeatPusherPowered</compClass>
 				<heatPerSecond>4</heatPerSecond>
 			</li>
@@ -590,7 +590,7 @@
 			</li>
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
 				<fuelConsumptionRate>75.0</fuelConsumptionRate>
 				<fuelCapacity>200.0</fuelCapacity>
@@ -669,7 +669,7 @@
 			</li>
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
 				<fuelConsumptionRate>18.0</fuelConsumptionRate>
 				<fuelCapacity>90.0</fuelCapacity>
@@ -727,7 +727,7 @@
 				<darklightToggle>true</darklightToggle>
 			</li>
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
 				<fuelConsumptionRate>2.0</fuelConsumptionRate>
 				<fuelCapacity>10.0</fuelCapacity>
@@ -741,7 +741,7 @@
 			<li Class="CompProperties_Styleable"/>
 			<!-- On/off toggle (V); off burns no fuel -->
 			<li Class="CompProperties_Flickable"/>
-			<!-- Night only, as its description always said: dark and burning nothing by day (Source/CompRefuelableAppliance.cs respects the schedule). It used to burn all day -->
+			<!-- Night only, as its description says -->
 			<li Class="CompProperties_Schedule">
 				<startTime>0.75</startTime>
 				<endTime>0.25</endTime>
@@ -831,10 +831,7 @@
 		<defName>CAS_ChemfuelWallLight</defName>
 		<label>chemfuel wall light</label>
 		<graphicData>
-			<!-- Hangs like vanilla's WallLamp: on the floor tile, drawn over the wall it faces. The
-			     Attached textures are the same art re-filed for that rotation (north: the old south,
-			     south: the old north, east: the old east mirrored), drawn a whole tile over so the
-			     light looks exactly as it did when it sat on the wall's own tile (up to 1.0.4) -->
+			<!-- Hangs like vanilla's WallLamp: on the floor tile, drawn over the wall it faces. The Attached textures are the same art re-filed for that rotation -->
 			<texPath>Things/Buildings/ChemfuelWallLight/ChemfuelWallLightAttached</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
 			<drawOffsetNorth>(0,0,1)</drawOffsetNorth>
@@ -852,8 +849,7 @@
 		<statBases>
 			<Mass>2</Mass>
 		</statBases>
-		<!-- On the wall's own tile it took the pipes and conduits running under the wall: PipeSystem
-		     destroys the pipes under every chemfuel refuelable it spawns -->
+		<!-- Not on the wall's own tile: PipeSystem destroys the pipes under every chemfuel refuelable it spawns -->
 		<placeWorkers>
 			<li>Placeworker_AttachedToWall</li>
 		</placeWorkers>
@@ -877,13 +873,13 @@
 					</li>
 				</colorOptions>
 			</li>
-			<!-- Moves lights saved on the wall's own tile (up to 1.0.4) to the tile in front (Source/CompWallLightMigration.cs) -->
+			<!-- Moves lights saved inside the wall (up to 1.0.4) to the tile in front -->
 			<li>
 				<compClass>AppliancesExpanded.CompWallLightMigration</compClass>
 			</li>
 
 			<li Class="CompProperties_Refuelable">
-				<!-- Respects the schedule; switching back on costs a warm-up (Source/CompRefuelableAppliance.cs) -->
+				<!-- Follows the schedule; switching it back on costs a warm-up -->
 				<compClass>AppliancesExpanded.CompRefuelableAppliance</compClass>
 				<fuelConsumptionRate>0.5</fuelConsumptionRate>
 				<fuelCapacity>10.0</fuelCapacity>
@@ -979,10 +975,10 @@
 				</fuelFilter>
 				<showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
 			</li>
-			<li Class="CompProperties_Forbiddable"/>
+			<!-- The switch, not CompProperties_Forbiddable as well: "Allow" and the auto-refuel toggle share a key (F), and off already keeps colonists from drilling and refuelling -->
 			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_HeatPusher">
-				<!-- Heat while fueled and switched on, working or not, and fuel only while working: 12 made it a free heater. 4 is the pilot flame of vanilla's fueled stove, which burns fuel the same way -->
+				<!-- It heats while fueled, working or not, but only burns fuel while working: 4 is what vanilla's fueled stove gives -->
 				<compClass>CompHeatPusherPowered</compClass>
 				<heatPerSecond>4</heatPerSecond>
 			</li>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: Switching back on costs {0} {1} (warm-up). -->
@@ -20,6 +20,14 @@
   <AE_Settings_RefineTip>Ten mod dodaje ten produkt do deepchem refinery. Wyłącz go, jeśli inny mod już go wytwarza. Działa po ponownym uruchomieniu gry; potem sprawdź, co wytwarza każda rafineria, bo usunięcie produktu może zmienić ich wybór.</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>Uruchom grę ponownie, aby zastosować zmiany rafinerii.</AE_Settings_RestartNeeded>
+  <!-- EN: Draw chemfuel and deepchem pipes side by side -->
+  <AE_Settings_PipesSideBySide>Rysuj rury chem-paliwa i deepchem obok siebie</AE_Settings_PipesSideBySide>
+  <!-- EN: Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does. -->
+  <AE_Settings_PipesSideBySideTip>Tam, gdzie dzielą pola, żadna nie zasłania drugiej. Zmienia się tylko wygląd. Wyłącz, aby rysować obie na środku pola, tak jak w Vanilla Chemfuel Expanded.</AE_Settings_PipesSideBySideTip>
+  <!-- EN: Darklight button only with the darkness meme -->
+  <AE_Settings_DarklightNeedsMeme>Przycisk ciemnego światła tylko z poglądem ciemność</AE_Settings_DarklightNeedsMeme>
+  <!-- EN: The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do. -->
+  <AE_Settings_DarklightNeedsMemeTip>Lampę stojącą, lampę ścienną, lampę uliczną i lampę słoneczną z tego moda można zmienić na ciemne światło, jeśli twoja główna ideologia ma pogląd ciemność. Wyłącz, aby przycisk był zawsze dostępny, jak w lampach z podstawowej gry.</AE_Settings_DarklightNeedsMemeTip>
   <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
   <AE_WallLightUninstalled>Lampa ścienna na chem-paliwo nie miała miejsca przed swoją ścianą i została zdemontowana. Lampy ścienne wiszą teraz przed ścianą, jak lampa ścienna z podstawowej gry.</AE_WallLightUninstalled>
 </LanguageData>

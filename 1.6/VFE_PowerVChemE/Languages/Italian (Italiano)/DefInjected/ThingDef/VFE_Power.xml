@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: infinite chemfuel pump -->
   <CE_InfiniteChemfuelPump.label>pompa di chemfuel infinita</CE_InfiniteChemfuelPump.label>
-  <!-- EN: A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a chemfuel pond to work but will not spend the pond's capacity. -->
-  <CE_InfiniteChemfuelPump.description>Una grande pompa in grado di generare chemfuel usando atomi ricavati dall'aria e dalla crosta. Ha bisogno di uno stagno di chemfuel per funzionare, ma non ne consuma la capacità.</CE_InfiniteChemfuelPump.description>
+  <!-- EN: A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a deepchem deposit to work but will not spend the deposit's capacity. -->
+  <CE_InfiniteChemfuelPump.description>Una grande pompa in grado di generare chemfuel usando atomi ricavati dall'aria e dalla crosta. Ha bisogno di un giacimento di deepchem per funzionare, ma non ne consuma la capacità.</CE_InfiniteChemfuelPump.description>
 </LanguageData>

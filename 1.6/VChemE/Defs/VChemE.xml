@@ -53,7 +53,8 @@
 				<compClass>VChemEAppliances.CompPumpjackInfinite</compClass>
 				<pipeNet>VCHE_DeepchemNet</pipeNet>
 				<deepThing>VCHE_Deepchem</deepThing>
-				<ticksPerPortion>720</ticksPerPortion>
+				<!-- 24 deepchem a day, 72 chemfuel through the refinery: the same return for its cost as the infinite chemfuel pump -->
+				<ticksPerPortion>2500</ticksPerPortion>
 				<useDeepCountPerPortion>false</useDeepCountPerPortion>
 				<soundAmbient>VCHE_PumpjackAmbient</soundAmbient>
 			</li>

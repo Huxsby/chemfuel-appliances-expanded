@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: chemfuel cooler -->
   <CAS_ChemfuelCooler.label>refrigeratore a chemfuel</CAS_ChemfuelCooler.label>
-  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. The exhaust also carries the heat of the burnt chemfuel, so it vents about twice the heat it removes, more than an electric cooler. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
-  <CAS_ChemfuelCooler.description>Una macchina refrigerante alimentata a chemfuel, che si può incassare in un muro. L'aria fredda esce da un lato e quella calda dall'altro. L'aria calda porta con sé anche il calore del chemfuel bruciato, quindi espelle circa il doppio del calore che sottrae, più di un refrigeratore elettrico. Serve a rinfrescare le stanze d'estate o a creare una cella frigorifera.</CAS_ChemfuelCooler.description>
+  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
+  <CAS_ChemfuelCooler.description>Una macchina refrigerante alimentata a chemfuel, che si può incassare in un muro. L'aria fredda esce da un lato e quella calda dall'altro. Serve a rinfrescare le stanze d'estate o a creare una cella frigorifera.</CAS_ChemfuelCooler.description>
   <!-- EN: chemfuel heater -->
   <CAS_ChemfuelHeater.label>stufa a chemfuel</CAS_ChemfuelHeater.label>
-  <!-- EN: A device that burns chemfuel to produce heat. It holds the temperature you set, giving as much heat as a campfire for about 2 chemfuel a day at full power. -->
-  <CAS_ChemfuelHeater.description>Un apparecchio che brucia chemfuel per produrre calore. Mantiene la temperatura impostata e scalda quanto un falò consumando circa 2 di chemfuel al giorno alla massima potenza.</CAS_ChemfuelHeater.description>
+  <!-- EN: A device that burns chemfuel to produce heat. It can automatically turn itself on or off to reach a specific target temperature. -->
+  <CAS_ChemfuelHeater.description>Un apparecchio che brucia chemfuel per produrre calore. Si può spegnere o accendere automaticamente per raggiungere una certa temperatura impostata.</CAS_ChemfuelHeater.description>
   <!-- EN: chemfuel crematorium -->
   <CA_ChemfuelCrematorium.label>forno crematorio a chemfuel</CA_ChemfuelCrematorium.label>
   <!-- EN: A huge crematorium that runs via chemfuel, which vaporizes corpses with extremely high temperatures. -->

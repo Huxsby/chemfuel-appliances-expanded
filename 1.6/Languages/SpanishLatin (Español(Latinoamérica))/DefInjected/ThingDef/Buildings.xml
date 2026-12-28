@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: chemfuel cooler -->
   <CAS_ChemfuelCooler.label>enfriador de quimbustible</CAS_ChemfuelCooler.label>
-  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. The exhaust also carries the heat of the burnt chemfuel, so it vents about twice the heat it removes, more than an electric cooler. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
-  <CAS_ChemfuelCooler.description>Una máquina de refrigeración que funciona con quimbustible y puede encajarse en una pared. Por un lado sale aire frío y por el otro, aire caliente. Ese aire también se lleva el calor del quimbustible quemado, así que expulsa casi el doble del calor que extrae, más que un enfriador eléctrico. Sirve para enfriar habitaciones en verano o para crear una cámara frigorífica.</CAS_ChemfuelCooler.description>
+  <!-- EN: An air-cooling machine that runs on chemfuel, can fit into a wall. Cool air comes out one side, while hot exhaust comes out the other. Can be used to cool down rooms during summer, or to create a walk-in freezer. -->
+  <CAS_ChemfuelCooler.description>Una máquina de refrigeración que funciona con quimbustible y puede encajarse en una pared. Por un lado sale aire frío y por el otro, aire caliente. Sirve para enfriar habitaciones en verano o para crear una cámara frigorífica.</CAS_ChemfuelCooler.description>
   <!-- EN: chemfuel heater -->
   <CAS_ChemfuelHeater.label>calefactor de quimbustible</CAS_ChemfuelHeater.label>
-  <!-- EN: A device that burns chemfuel to produce heat. It holds the temperature you set, giving as much heat as a campfire for about 2 chemfuel a day at full power. -->
-  <CAS_ChemfuelHeater.description>Un aparato que quema quimbustible para dar calor. Mantiene la temperatura que elijas y da tanto calor como una fogata por unos 2 de quimbustible al día a plena potencia.</CAS_ChemfuelHeater.description>
+  <!-- EN: A device that burns chemfuel to produce heat. It can automatically turn itself on or off to reach a specific target temperature. -->
+  <CAS_ChemfuelHeater.description>Un aparato que quema quimbustible para dar calor. Puede apagarse o encenderse automáticamente cuando se alcance la temperatura deseada.</CAS_ChemfuelHeater.description>
   <!-- EN: chemfuel crematorium -->
   <CA_ChemfuelCrematorium.label>crematorio de quimbustible</CA_ChemfuelCrematorium.label>
   <!-- EN: A huge crematorium that runs via chemfuel, which vaporizes corpses with extremely high temperatures. -->

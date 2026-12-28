@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: infinite chemfuel pump -->
   <CE_InfiniteChemfuelPump.label>무한 화학연료 펌프</CE_InfiniteChemfuelPump.label>
-  <!-- EN: A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a chemfuel pond to work but will not spend the pond's capacity. -->
-  <CE_InfiniteChemfuelPump.description>공기와 지각에서 추출한 원자로 화학연료를 만들어 내는 대형 펌프입니다. 작동하려면 화학연료 웅덩이가 필요하지만 웅덩이의 용량은 줄지 않습니다.</CE_InfiniteChemfuelPump.description>
+  <!-- EN: A large pump capable of generating chemfuel, using atoms extracted from the air and crust. Needs a deepchem deposit to work but will not spend the deposit's capacity. -->
+  <CE_InfiniteChemfuelPump.description>공기와 지각에서 추출한 원자로 화학연료를 만들어 내는 대형 펌프입니다. 작동하려면 deepchem 매장지가 필요하지만 매장량은 줄지 않습니다.</CE_InfiniteChemfuelPump.description>
 </LanguageData>

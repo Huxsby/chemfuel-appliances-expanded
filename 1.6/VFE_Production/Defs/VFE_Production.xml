@@ -54,7 +54,6 @@
               <li>VFE_KitchenSinkCabinet</li>
             </linkableFacilities>
           </li>
-          <li Class="CompProperties_Flickable"/>
           <li Class="CompProperties_Refuelable">
             <fuelConsumptionRate>12.0</fuelConsumptionRate>
             <fuelCapacity>120.0</fuelCapacity>
@@ -156,7 +155,6 @@
                     <li>VFE_SmithyCabinet</li>
                 </linkableFacilities>
             </li>
-            <li Class="CompProperties_Flickable" />
             <li Class="CompProperties_Refuelable">
                 <fuelConsumptionRate>15.0</fuelConsumptionRate>
                 <fuelCapacity>150.0</fuelCapacity>

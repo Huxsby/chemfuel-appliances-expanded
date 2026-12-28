@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The chemfuel wall light hangs on the wall: it is refilled from the chemfuel pipes, but it is
-     not a pipe. Its own connector keeps the pipes on its floor tile (CompRefillWithPipesWallMounted;
-     declaring it makes PipeSystem's AutoLinkRefuelables skip the light), and the net draws no pipe
-     end into its tile, which showed on the floor under a light hung over a piped wall. Ratio 1, as VChemE's linkToRefuelables for chemfuel. -->
+<!-- Refilled from the chemfuel pipes without being one: its own connector keeps the pipes on its
+     tile, and the net draws no pipe end there. Ratio 1, as Vanilla Chemfuel Expanded gives every
+     chemfuel refuelable -->
 <Patch>
 	<Operation Class="PatchOperationAdd">
 		<xpath>/Defs/ThingDef[defName="CAS_ChemfuelWallLight"]/comps</xpath>

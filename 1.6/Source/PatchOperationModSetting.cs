@@ -4,22 +4,15 @@ using Verse;
 namespace AppliancesExpanded
 {
     /// <summary>
-    /// Applies its <c>match</c> operation only while one of the mod's settings is on. XML
-    /// patches cannot read mod settings, and some content the mod adds to other mods (the
-    /// deepchem refinery's synthread and neutroamine) duplicates what other mods already do
-    /// with their own balance, so players asked to turn it off.
-    ///
-    /// Mod settings are read before patching (LoadedModManager.LoadAllActiveMods runs
-    /// CreateModClasses before LoadModXML), so the setting is known here; a change takes
-    /// effect on the next start.
+    /// Applies its <c>match</c> operation only while one of the mod's settings is on. Settings are read
+    /// before patching, so a change takes effect on the next start.
     /// </summary>
     public class PatchOperationModSetting : PatchOperation
     {
         public string setting;
         public PatchOperation match;
 
-        // Public, not protected: Krafs.Publicizer makes the game's members public at build time,
-        // and the runtime accepts an override that widens access.
+        // Public because the reference assemblies are publicized; the runtime accepts the wider access.
         public override bool ApplyWorker(XmlDocument xml)
         {
             AppliancesExpandedSettings settings = AppliancesExpandedMod.Settings ?? new AppliancesExpandedSettings();

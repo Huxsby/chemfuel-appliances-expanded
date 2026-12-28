@@ -1,14 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <!--
-    GameVersion chooses which game version it builds against:
-      1.6 (default): net48 + Krafs.Rimworld.Ref 1.6 + Harmony 2.
-          Output to ../Assemblies/ (1.6/Assemblies), what RimWorld 1.6 loads.
-      1.7 (-p:GameVersion=1.7): net10.0 + Krafs.Rimworld.Ref 1.7 + Harmony 3, as the 1.7
-          wiki recommends. Output to ../../1.7/Assemblies/, which in 1.7 hides the 1.6
-          DLL (loadFolders.xml loads 1.7 with higher priority).
-    There is a single code base, this folder's: there is no 1.7/Source.
-  -->
+  <!-- GameVersion chooses the game: 1.6 (default) builds net48 with Harmony 2 into 1.6/Assemblies, and
+    1.7 (-p:GameVersion=1.7) net10.0 with Harmony 3 into 1.7/Assemblies, which hides the other in 1.7 -->
 
   <PropertyGroup>
     <GameVersion Condition="'$(GameVersion)' == ''">1.6</GameVersion>
@@ -48,6 +41,7 @@
     <Compile Include="CompProcessTexture.cs" />
     <Compile Include="CompRefuelableAppliance.cs" />
     <Compile Include="CompWallLightMigration.cs" />
+    <Compile Include="DarklightButton.cs" />
     <Compile Include="PatchOperationModSetting.cs" />
     <Compile Include="ProcessQueueSkipUnavailable.cs" />
     <Compile Include="Properties/AssemblyInfo.cs" />
@@ -64,10 +58,10 @@
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
   </ItemGroup>
 
-  <!-- RimWorld 1.7: Krafs' references are all prereleases (-unstable), hence the exact version.
+  <!-- RimWorld 1.7: the installed build's references, by exact version (beta builds only have an -unstable prerelease).
        Harmony 3 is still a release candidate; the wiki asks for 3.0 on 1.7. -->
   <ItemGroup Condition="'$(GameVersion)' == '1.7'">
-    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5036-unstable" />
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" />
     <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.5" ExcludeAssets="runtime" />
   </ItemGroup>
 

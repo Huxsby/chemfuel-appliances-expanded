@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  Same patch as the root Patches/RefineNeutramine.xml, which this file hides in 1.6 and 1.7 (for each
-  relative path the game only loads the file of the last loadFolders.xml folder that has it),
-  wrapped in a mod setting: Vanilla Chemfuel Expanded's deepchem refinery makes neutroamine only
-  while "refineNeutroamine" is on (on by default, as in the original), because other mods already make it
-  with their own balance. The root file stays for 1.3 to 1.5, which are not touched.
--->
+<!-- Hides the patch with the same name in the root folder, which 1.3 to 1.5 still load. Other mods make neutroamine with their own balance, so a mod setting turns this off.
+  24 deepchem are 96 silver: between what Vanilla Furniture Expanded - Factory (47) and Fortifications - Industrial (200)
+  ask for 5 neutroamine -->
 <Patch>
 
   <Operation Class="AppliancesExpanded.PatchOperationModSetting">
@@ -20,8 +16,8 @@
             <xpath>Defs/ThingDef[defName="PS_DeepchemRefinery"]/comps/li[@Class="PipeSystem.CompProperties_ResourceProcessor"]/results</xpath>
             <value>
               <li>
-                <countNeeded>150</countNeeded>
-                <eachTicks>14000</eachTicks>
+                <countNeeded>24</countNeeded>
+                <eachTicks>7200</eachTicks>
                 <thing>Neutroamine</thing>
                 <thingCount>5</thingCount>
                 <net MayRequire="vanillaracesexpanded.android">VREA_NeutroamineNet</net>

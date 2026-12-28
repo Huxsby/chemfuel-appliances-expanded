@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: darklight chemfuel brazier -->
   <CA_ChemfuelBrazierDark.label>暗光火盆（化合燃料）</CA_ChemfuelBrazierDark.label>
   <!-- EN: A darklight chemfuel brazier. Will light the surroundings and create heat. -->
   <CA_ChemfuelBrazierDark.description>燃燒化合燃料的暗光火盆。以暗光照亮周圍並產生熱量。</CA_ChemfuelBrazierDark.description>
-  <!-- EN: darklight chemfuel sun lamp -->
-  <CA_SunlampDark.label>暗光太陽燈（化合燃料）</CA_SunlampDark.label>
-  <!-- EN: An industrial lamp which lights an area with Darklight enough to grow crops, but consumes a huge amount of chemfuel. It also has a slightly lower lighting radius. Automatically turns itself off at night. -->
-  <CA_SunlampDark.description>一種工業照明燈，能以暗光將一片區域照亮到足以種植作物的程度，但會消耗大量化合燃料。照明半徑也略小。夜間自動關閉。</CA_SunlampDark.description>
-  <!-- EN: Off for plant resting period -->
-  <CA_SunlampDark.comps.CompSchedule.offMessage>在非植物生長期間自動關閉</CA_SunlampDark.comps.CompSchedule.offMessage>
 </LanguageData>

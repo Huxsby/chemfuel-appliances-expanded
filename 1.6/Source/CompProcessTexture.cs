@@ -7,19 +7,10 @@ using Verse;
 namespace AppliancesExpanded
 {
     /// <summary>
-    /// Draws the cooking texture of Vanilla Expanded Framework's advanced processors in VEF's
-    /// place, for two reasons:
-    /// - VEF draws one inProgressTexture/finishedTexture per building and its ProcessDefs carry
-    ///   no graphic, so the chemfuel pot showed its own lid over Stews' stews too. Here each bill
-    ///   can list its own texture; a bill not listed keeps VEF's.
-    /// - VEF draws every building's cooking texture at the same height above it, so where two
-    ///   pots touch, which one is in front changed from frame to frame. Here it rises the further
-    ///   south the building stands, so the southern one is in front, as RimWorld draws things.
-    ///
-    /// VEF's cached graphics are taken and its fields emptied, so VEF draws nothing; the
-    /// conditions are VEF's (CompAdvancedResourceProcessor.PostDraw). Comes after the processor
-    /// in the comp list, so VEF's graphics, loaded after spawning, show for a single frame. The
-    /// types are looked up by name: this assembly does not reference PipeSystem.
+    /// Draws the cooking texture of an advanced processor in Vanilla Expanded Framework's place: each
+    /// bill can have its own, and of two touching buildings the southern one is in front.
+    /// It takes the graphics from the framework, which then draws nothing, so it goes after the
+    /// processor in the comp list. Types are looked up by name: PipeSystem is not referenced here.
     /// </summary>
     public class CompProperties_ProcessTexture : CompProperties
     {

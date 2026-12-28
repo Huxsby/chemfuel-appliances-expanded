@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Draft translation , using the game's own terms for this language.
+<!-- Draft translation, using the game's own terms for this language.
      Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
 <LanguageData>
   <!-- EN: Switching back on costs {0} {1} (warm-up). -->
@@ -20,6 +20,14 @@
   <AE_Settings_RefineTip>このModは deepchem refinery にこの製品を追加します。他のModがすでに作っている場合はオフにしてください。ゲームの再起動後に反映されます。製品を外すと選択が変わることがあるので、その後各精製所が何を作っているか確認してください。</AE_Settings_RefineTip>
   <!-- EN: Restart the game to apply the refinery changes. -->
   <AE_Settings_RestartNeeded>精製所の変更を反映するにはゲームを再起動してください。</AE_Settings_RestartNeeded>
+  <!-- EN: Draw chemfuel and deepchem pipes side by side -->
+  <AE_Settings_PipesSideBySide>液化燃料と deepchem のパイプを並べて描画する</AE_Settings_PipesSideBySide>
+  <!-- EN: Where they share tiles, neither hides the other. Only the drawing changes. Turn it off to draw both in the middle of the tile, as Vanilla Chemfuel Expanded does. -->
+  <AE_Settings_PipesSideBySideTip>同じマスを共有する場所で、互いに隠れなくなります。変わるのは見た目だけです。オフにすると、Vanilla Chemfuel Expanded と同じく両方をマスの中央に描画します。</AE_Settings_PipesSideBySideTip>
+  <!-- EN: Darklight button only with the darkness meme -->
+  <AE_Settings_DarklightNeedsMeme>ミーム「暗闇」がある時だけダークライトのボタンを表示</AE_Settings_DarklightNeedsMeme>
+  <!-- EN: The standing lamp, wall light, floodlight and sun lamp of this mod can be changed to darklight if your primary ideoligion has the darkness meme. Turn it off to always have the button, as the base game's lamps do. -->
+  <AE_Settings_DarklightNeedsMemeTip>主要な思想にミーム「暗闇」がある場合、このMODのスタンド灯、壁掛け灯、投光照明、太陽灯をダークライトに変更できます。オフにすると、バニラのランプと同じく常にボタンを表示します。</AE_Settings_DarklightNeedsMemeTip>
   <!-- EN: A chemfuel wall light had no room in front of its wall and was uninstalled. Wall lights now hang in front of the wall, like the base game's wall lamp. -->
   <AE_WallLightUninstalled>壁掛け灯(液化燃料)の前に空きがなかったため、取り外されました。壁掛け灯はバニラの壁掛け灯と同じく、壁の手前に設置されるようになりました。</AE_WallLightUninstalled>
 </LanguageData>

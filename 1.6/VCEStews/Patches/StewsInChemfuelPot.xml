@@ -1,19 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  With Vanilla Cooking Expanded - Stews, the chemfuel pot also cooks its three stews, so one
-  chemfuel building covers soups and stews instead of adding a chemfuel twin of the wood-fired
-  stew pot. Loaded only with VCE and Stews (loadFolders.xml).
-
-  The pot asks for Soup cooking; its stews also ask for Stew cooking. RimWorld has no either-or
-  research, so the stews need both: VEF hides a process from the pot's menu until every project
-  in its researchPrerequisites is finished, and lists it under that project in the research tab.
-  Stews' own wood-fired pot already asks for Stew cooking, so for it nothing changes.
-
-  While a stew cooks, the pot shows Stews' stew pot instead of its own lid: StewPotFull_* is
-  Stews' VCE_StewPotFull (Vanilla Expanded team) reduced to the pot, so
-  it sits on the chemfuel station like the soup lid. VEF has one cooking texture per building;
-  the pot's CompProcessTexture (1.6/VCE) draws it per bill.
--->
+<!-- The chemfuel pot also cooks the three stews of Vanilla Cooking Expanded - Stews. A process stays
+  hidden until all its research is finished, so they need both Soup cooking and Stew cooking.
+  While one cooks, the pot shows the stew pot of that mod: StewPotFull_* is its VCE_StewPotFull
+  (Vanilla Expanded team) reduced to the pot -->
 <Patch>
 
   <Operation Class="PatchOperationAdd">
