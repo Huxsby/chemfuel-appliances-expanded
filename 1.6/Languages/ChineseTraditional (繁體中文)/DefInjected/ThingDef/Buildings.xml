@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>從金屬碎片和其他混合金屬物品中提煉出可用的金屬。消耗大量化合燃料，運轉時溫度很高。</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>渦輪發電機（燃木）</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>以木柴為燃料的渦輪噴射發電機。雖然笨重，但發電量很大。需要手動補充燃料。</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>以木柴為燃料的渦輪噴射發電機。雖然笨重，但發電量很大。需要手動補充燃料。就發電量而言，建造成本低於工業發電機，但效率較低。運轉時溫度很高：請保持房間通風。</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>渦輪發電機（化合燃料）</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>以化合燃料為動力的渦輪噴射發電機。雖然笨重，但發電量很大，並且可以透過化合燃料管線補充燃料。</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>以化合燃料為動力的渦輪噴射發電機。雖然笨重，但發電量很大，並且可以透過化合燃料管線補充燃料。就發電量而言，建造成本低於工業發電機，但效率較低。運轉時溫度很高：請保持房間通風。</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>泛光燈（化合燃料）</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>Odzyskuje użyteczny metal z odłamków metalu i innych przedmiotów z mieszanych metali. Zużywa dużo chem-paliwa i bardzo się nagrzewa.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>Turbina na drewno</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>Turboodrzutowy generator opalany drewnem. Choć nieporęczny, wytwarza dużo energii. Trzeba go uzupełniać ręcznie.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>Turboodrzutowy generator opalany drewnem. Choć nieporęczny, wytwarza dużo energii. Trzeba go uzupełniać ręcznie. Tańszy w budowie niż generatory przemysłowe o tej samej mocy, ale mniej wydajny. Bardzo się nagrzewa: zadbaj o wentylację pomieszczenia.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>Turbina na chem-paliwo</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>Silnik turboodrzutowy zasilany chem-paliwem. Choć nieporęczny, wytwarza dużo energii i może być uzupełniany rurami z chem-paliwem.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>Silnik turboodrzutowy zasilany chem-paliwem. Choć nieporęczny, wytwarza dużo energii i może być uzupełniany rurami z chem-paliwem. Tańszy w budowie niż generatory przemysłowe o tej samej mocy, ale mniej wydajny. Bardzo się nagrzewa: zadbaj o wentylację pomieszczenia.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>Lampa uliczna na chem-paliwo</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

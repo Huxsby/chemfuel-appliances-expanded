@@ -4,8 +4,8 @@
 <LanguageData>
   <!-- EN: large chemfuel stove -->
   <CA_ChemfuelStoveLarge.label>большая плита на химтопливе</CA_ChemfuelStoveLarge.label>
-  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. -->
-  <CA_ChemfuelStoveLarge.description>Большая промышленная плита с несколькими духовками на химтопливе, готовящая еду значительно быстрее.</CA_ChemfuelStoveLarge.description>
+  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. Consumes a lot of chemfuel. -->
+  <CA_ChemfuelStoveLarge.description>Большая промышленная плита с несколькими духовками на химтопливе, готовящая еду значительно быстрее. Расходует много химтоплива.</CA_ChemfuelStoveLarge.description>
   <!-- EN: large chemfuel-powered smithy -->
   <CE_FueledSmithyLarge.label>большая кузня на химтопливе</CE_FueledSmithyLarge.label>
   <!-- EN: A huge chemfuel-powered work center for smithing non-mechanical weapons and tools. Consumes a lot of chemfuel. -->

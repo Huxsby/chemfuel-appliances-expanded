@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>고철 덩어리와 기타 혼합 금속 물품에서 쓸 수 있는 금속을 추출합니다. 화학연료를 많이 소모하며 매우 뜨거워집니다.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>나무 터빈</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>나무로 작동하는 터보제트 발전기입니다. 다루기 번거롭지만 전력을 많이 생산합니다. 연료는 손으로 보충해야 합니다.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>나무로 작동하는 터보제트 발전기입니다. 다루기 번거롭지만 전력을 많이 생산합니다. 연료는 손으로 보충해야 합니다. 발전량에 비해 산업용 발전기보다 건설 비용이 저렴하지만 효율은 떨어집니다. 매우 뜨거워지므로 방을 환기해야 합니다.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>화학연료 터빈</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>화학연료로 작동하는 터보제트입니다. 다루기 번거롭지만 전력을 많이 생산하며, 화학연료 파이프로 연료를 보충할 수 있습니다.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>화학연료로 작동하는 터보제트입니다. 다루기 번거롭지만 전력을 많이 생산하며, 화학연료 파이프로 연료를 보충할 수 있습니다. 발전량에 비해 산업용 발전기보다 건설 비용이 저렴하지만 효율은 떨어집니다. 매우 뜨거워지므로 방을 환기해야 합니다.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>화학연료 투광등</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

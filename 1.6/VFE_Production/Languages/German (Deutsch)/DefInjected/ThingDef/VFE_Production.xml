@@ -4,8 +4,8 @@
 <LanguageData>
   <!-- EN: large chemfuel stove -->
   <CA_ChemfuelStoveLarge.label>großer Sprit-Herd</CA_ChemfuelStoveLarge.label>
-  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. -->
-  <CA_ChemfuelStoveLarge.description>Ein großer Industrieherd mit mehreren spritbetriebenen Öfen, der Mahlzeiten deutlich schneller zubereitet.</CA_ChemfuelStoveLarge.description>
+  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. Consumes a lot of chemfuel. -->
+  <CA_ChemfuelStoveLarge.description>Ein großer Industrieherd mit mehreren spritbetriebenen Öfen, der Mahlzeiten deutlich schneller zubereitet. Verbraucht viel Sprit.</CA_ChemfuelStoveLarge.description>
   <!-- EN: large chemfuel-powered smithy -->
   <CE_FueledSmithyLarge.label>große Sprit-Schmiede</CE_FueledSmithyLarge.label>
   <!-- EN: A huge chemfuel-powered work center for smithing non-mechanical weapons and tools. Consumes a lot of chemfuel. -->

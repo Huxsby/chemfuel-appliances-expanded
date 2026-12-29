@@ -4,8 +4,8 @@
 <LanguageData>
   <!-- EN: large chemfuel stove -->
   <CA_ChemfuelStoveLarge.label>大型カマド(液化燃料)</CA_ChemfuelStoveLarge.label>
-  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. -->
-  <CA_ChemfuelStoveLarge.description>液化燃料で動くオーブンを複数備えた大型の業務用カマド。食事をずっと速く作れる。</CA_ChemfuelStoveLarge.description>
+  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. Consumes a lot of chemfuel. -->
+  <CA_ChemfuelStoveLarge.description>液化燃料で動くオーブンを複数備えた大型の業務用カマド。食事をずっと速く作れる。液化燃料を大量に消費する。</CA_ChemfuelStoveLarge.description>
   <!-- EN: large chemfuel-powered smithy -->
   <CE_FueledSmithyLarge.label>大型鍛冶台(液化燃料)</CE_FueledSmithyLarge.label>
   <!-- EN: A huge chemfuel-powered work center for smithing non-mechanical weapons and tools. Consumes a lot of chemfuel. -->

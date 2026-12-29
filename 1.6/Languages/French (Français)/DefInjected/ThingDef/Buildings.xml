@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>Extrait du métal utilisable des débris d'acier et d'autres objets en métaux mélangés. Consomme beaucoup de chemfuel et chauffe énormément.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>turbine à bois</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>Un turboréacteur générateur alimenté au bois. Encombrant, mais il produit beaucoup d'électricité. Doit être ravitaillé à la main.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>Un turboréacteur générateur alimenté au bois. Encombrant, mais il produit beaucoup d'électricité. Doit être ravitaillé à la main. Moins cher à construire que les générateurs industriels pour l'électricité fournie, mais moins efficace. Chauffe énormément : gardez la pièce ventilée.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>turbine à chemfuel</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>Un turboréacteur alimenté au chemfuel. Encombrant, mais il produit beaucoup d'électricité et peut être ravitaillé par des canalisations de chemfuel.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>Un turboréacteur alimenté au chemfuel. Encombrant, mais il produit beaucoup d'électricité et peut être ravitaillé par des canalisations de chemfuel. Moins cher à construire que les générateurs industriels pour l'électricité fournie, mais moins efficace. Chauffe énormément : gardez la pièce ventilée.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>lampadaire à chemfuel</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

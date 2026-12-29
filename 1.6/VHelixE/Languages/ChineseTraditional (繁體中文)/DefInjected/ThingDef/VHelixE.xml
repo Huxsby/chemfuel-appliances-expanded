@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation (machine-assisted, using the game's own terms for this language).
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: gas-powered turbine -->
+  <CA_GasTurbine.label>渦輪發電機（helixien氣）</CA_GasTurbine.label>
+  <!-- EN: A helixien gas powered turbojet. Although cumbersome, it produces a lot of power and can be linked to the helixien gas network. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_GasTurbine.description>以helixien氣為動力的渦輪噴射發電機。雖然笨重，但發電量很大，並且可以接入helixien氣體管網。就發電量而言，建造成本低於工業發電機，但效率較低。運轉時溫度很高：請保持房間通風。</CA_GasTurbine.description>
+</LanguageData>

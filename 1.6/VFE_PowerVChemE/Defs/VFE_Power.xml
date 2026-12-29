@@ -24,10 +24,15 @@
 			<WorkToBuild>2500</WorkToBuild>
 			<Flammability>1.5</Flammability>
 			<Beauty>-20</Beauty>
+			<Mass>40</Mass>
 		</statBases>
 		<tickerType>Normal</tickerType>
 		<canOverlapZones>false</canOverlapZones>
 		<size>(4,4)</size>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<thingCategories>
+			<li>BuildingsPower</li>
+		</thingCategories>
 		<placeWorkers>
 			<li>VChemEAppliances.PlaceWorker_OverDeepchem</li>
 		</placeWorkers>
@@ -37,6 +42,7 @@
 			<ComponentIndustrial>8</ComponentIndustrial>
 		</costList>
 		<comps>
+			<li Class="CompProperties_Flickable"/>
 			<li Class="CompProperties_Power">
 				<compClass>CompPowerTrader</compClass>
 				<basePowerConsumption>500</basePowerConsumption>

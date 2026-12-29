@@ -4,8 +4,8 @@
 <LanguageData>
   <!-- EN: large chemfuel stove -->
   <CA_ChemfuelStoveLarge.label>大型炉灶（化合燃料）</CA_ChemfuelStoveLarge.label>
-  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. -->
-  <CA_ChemfuelStoveLarge.description>一台配有多个化合燃料烤炉的大型工业炉灶，烹饪速度明显更快。</CA_ChemfuelStoveLarge.description>
+  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. Consumes a lot of chemfuel. -->
+  <CA_ChemfuelStoveLarge.description>一台配有多个化合燃料烤炉的大型工业炉灶，烹饪速度明显更快。消耗大量化合燃料。</CA_ChemfuelStoveLarge.description>
   <!-- EN: large chemfuel-powered smithy -->
   <CE_FueledSmithyLarge.label>大型锻造台（化合燃料）</CE_FueledSmithyLarge.label>
   <!-- EN: A huge chemfuel-powered work center for smithing non-mechanical weapons and tools. Consumes a lot of chemfuel. -->

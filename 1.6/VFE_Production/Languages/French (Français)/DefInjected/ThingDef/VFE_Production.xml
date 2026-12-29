@@ -4,8 +4,8 @@
 <LanguageData>
   <!-- EN: large chemfuel stove -->
   <CA_ChemfuelStoveLarge.label>grande cuisinière à chemfuel</CA_ChemfuelStoveLarge.label>
-  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. -->
-  <CA_ChemfuelStoveLarge.description>Une cuisinière industrielle de grande taille, avec plusieurs fours à chemfuel, pour préparer les repas nettement plus vite.</CA_ChemfuelStoveLarge.description>
+  <!-- EN: A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. Consumes a lot of chemfuel. -->
+  <CA_ChemfuelStoveLarge.description>Une cuisinière industrielle de grande taille, avec plusieurs fours à chemfuel, pour préparer les repas nettement plus vite. Consomme beaucoup de chemfuel.</CA_ChemfuelStoveLarge.description>
   <!-- EN: large chemfuel-powered smithy -->
   <CE_FueledSmithyLarge.label>grand établi de forgeron à chemfuel</CE_FueledSmithyLarge.label>
   <!-- EN: A huge chemfuel-powered work center for smithing non-mechanical weapons and tools. Consumes a lot of chemfuel. -->

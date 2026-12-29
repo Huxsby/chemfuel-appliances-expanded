@@ -26,11 +26,11 @@ Continued with the permission Scorpio gave to anyone who wishes to continue his 
 - [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077)
 - [Vanilla Expanded Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013)
 
-Optional content loads only with Royalty, Ideology, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Power and Production, Vanilla Factions Expanded - Empire or Better Architect Menu (see `loadFolders.xml`). With Combat Extended, the chemfuel smithies get the recipes it adds to the vanilla smithy (`1.6/CombatExtended`). Other compatibility patches that other mods made for the original look for its package ID (`scpchemfuel.appliances`) and do not apply to this version yet.
+Optional content loads only with Royalty, Ideology, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Power and Production, Vanilla Helixien Gas Expanded, Vanilla Factions Expanded - Empire or Better Architect Menu (see `loadFolders.xml`). With Combat Extended, the chemfuel smithies get the recipes it adds to the vanilla smithy (`1.6/CombatExtended`). Other compatibility patches that other mods made for the original look for its package ID (`scpchemfuel.appliances`) and do not apply to this version yet.
 
 ## Moving from the original
 
-Do not run this together with the original Appliances Expanded (`scpchemfuel.appliances`): both define the same buildings. Unsubscribe from the original first. The buildings keep their internal names, so they stay in your saves. This continuation removed two: a darklight sun lamp loads as a sun lamp, still dark, and a gas turbine as a chemfuel turbine.
+Do not run this together with the original Appliances Expanded (`scpchemfuel.appliances`): both define the same buildings. Unsubscribe from the original first. The buildings keep their internal names, so they stay in your saves. This continuation removed one: a darklight sun lamp loads as a sun lamp, still dark.
 
 ## Layout
 

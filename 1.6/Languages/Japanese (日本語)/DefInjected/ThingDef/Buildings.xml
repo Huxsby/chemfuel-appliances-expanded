@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>鉄くずの塊や混合金属のアイテムから使える金属を取り出す。液化燃料を大量に消費し、非常に高温になる。</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>タービン(薪)</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>薪で動くターボジェット発電機。かさばるが大量の電力を生み出す。燃料は手で補給する必要がある。</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>薪で動くターボジェット発電機。かさばるが大量の電力を生み出す。燃料は手で補給する必要がある。発電量のわりに工業用発電機より安く建てられるが、効率は劣る。非常に高温になるため、部屋の換気を欠かさないこと。</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>タービン(液化燃料)</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>液化燃料で動くターボジェット。かさばるが大量の電力を生み出し、液化燃料のパイプで燃料を補給できる。</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>液化燃料で動くターボジェット。かさばるが大量の電力を生み出し、液化燃料のパイプで燃料を補給できる。発電量のわりに工業用発電機より安く建てられるが、効率は劣る。非常に高温になるため、部屋の換気を欠かさないこと。</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>投光照明(液化燃料)</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

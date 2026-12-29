@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>Estrae metallo utilizzabile da rottami e altri oggetti di metalli misti. Consuma molto chemfuel e si scalda moltissimo.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>turbina a legna</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>Un generatore a turbogetto alimentato a legna. Sebbene ingombrante, produce molta energia. Va rifornito a mano.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>Un generatore a turbogetto alimentato a legna. Sebbene ingombrante, produce molta energia. Va rifornito a mano. Costa meno da costruire dei generatori industriali per l'energia che produce, ma è meno efficiente. Si scalda moltissimo: tieni ventilata la stanza.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>turbina a chemfuel</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>Un turbogetto alimentato a chemfuel. Sebbene ingombrante, produce molta energia e può essere rifornito tramite tubature di chemfuel.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>Un turbogetto alimentato a chemfuel. Sebbene ingombrante, produce molta energia e può essere rifornito tramite tubature di chemfuel. Costa meno da costruire dei generatori industriali per l'energia che produce, ma è meno efficiente. Si scalda moltissimo: tieni ventilata la stanza.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>faretto a chemfuel</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

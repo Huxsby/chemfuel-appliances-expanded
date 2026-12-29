@@ -4,6 +4,6 @@
 <LanguageData>
   <!-- EN: infinite deepchem reactor -->
   <CA_InfiniteDeepchemPumpjack.label>réacteur à deepchem infini</CA_InfiniteDeepchemPumpjack.label>
-  <!-- EN: Slowly extracts deepchem using atoms extracted from the air and deep crust. A sustainable way to extract Deepchem indefinitely. -->
-  <CA_InfiniteDeepchemPumpjack.description>Extrait lentement du deepchem à partir d'atomes tirés de l'air et de la croûte profonde. Un moyen durable d'extraire du deepchem indéfiniment.</CA_InfiniteDeepchemPumpjack.description>
+  <!-- EN: Slowly extracts deepchem using atoms extracted from the air and deep crust. A sustainable way to extract deepchem indefinitely. Needs a deepchem deposit to work but will not spend the deposit's capacity. -->
+  <CA_InfiniteDeepchemPumpjack.description>Extrait lentement du deepchem à partir d'atomes tirés de l'air et de la croûte profonde. Un moyen durable d'extraire du deepchem indéfiniment. A besoin d'un gisement de deepchem pour fonctionner, mais n'en consomme pas la capacité.</CA_InfiniteDeepchemPumpjack.description>
 </LanguageData>

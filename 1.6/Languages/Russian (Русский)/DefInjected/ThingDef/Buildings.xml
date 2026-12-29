@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>Извлекает пригодный металл из металлолома и других предметов из смешанных металлов. Расходует много химтоплива и сильно нагревается.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>турбина на дровах</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>Турбореактивный генератор на дровах. Громоздкий, но вырабатывает много энергии. Заправляется вручную.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>Турбореактивный генератор на дровах. Громоздкий, но вырабатывает много энергии. Заправляется вручную. Дешевле в постройке, чем промышленные генераторы той же мощности, но менее эффективен. Сильно нагревается: помещение нужно проветривать.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>турбина на химтопливе</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>Турбореактивный двигатель на химтопливе. Громоздкий, но вырабатывает много энергии и может заправляться по трубопроводам химтоплива.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>Турбореактивный двигатель на химтопливе. Громоздкий, но вырабатывает много энергии и может заправляться по трубопроводам химтоплива. Дешевле в постройке, чем промышленные генераторы той же мощности, но менее эффективен. Сильно нагревается: помещение нужно проветривать.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>прожектор на химтопливе</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

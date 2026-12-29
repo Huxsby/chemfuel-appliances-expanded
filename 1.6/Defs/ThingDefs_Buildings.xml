@@ -411,7 +411,7 @@
 		</building>
 		<comps>
 			<li Class="CompProperties_Refuelable">
-				<fuelConsumptionRate>20.0</fuelConsumptionRate>
+				<fuelConsumptionRate>10.0</fuelConsumptionRate>
 				<fuelCapacity>35.0</fuelCapacity>
 				<fuelFilter>
 					<thingDefs>
@@ -545,7 +545,7 @@
 	<ThingDef ParentName="BuildingBase">
 		<defName>CA_WoodFiredTurbine</defName>
 		<label>wood-fired turbine</label>
-		<description>A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand.</description>
+		<description>A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated.</description>
 		<thingClass>Building</thingClass>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<graphicData>
@@ -607,7 +607,7 @@
 			</li>
 			<li Class="CompProperties_HeatPusher">
 				<compClass>CompHeatPusherPowered</compClass>
-				<heatPerSecond>8</heatPerSecond>
+				<heatPerSecond>18</heatPerSecond>
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
 		</comps>
@@ -624,7 +624,7 @@
 	<ThingDef ParentName="BuildingBase">
 		<defName>CA_ChemfuelTurbine</defName>
 		<label>chemfuel turbine</label>
-		<description>A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes.</description>
+		<description>A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated.</description>
 		<thingClass>Building</thingClass>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<graphicData>
@@ -686,7 +686,7 @@
 			</li>
 			<li Class="CompProperties_HeatPusher">
 				<compClass>CompHeatPusherPowered</compClass>
-				<heatPerSecond>8</heatPerSecond>
+				<heatPerSecond>18</heatPerSecond>
 			</li>
 			<li Class="CompProperties_Breakdownable"/>
 		</comps>

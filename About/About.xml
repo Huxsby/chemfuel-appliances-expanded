@@ -19,7 +19,7 @@
     <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.0.6</modVersion>
+  <modVersion>1.0.7</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -68,7 +68,7 @@ WHAT'S NEW IN THIS CONTINUATION
 - Combat Extended: the chemfuel smithies make the same ammo as the vanilla smithy.
 - Vanilla Chemfuel Expanded: chemfuel and deepchem pipes are drawn side by side (mod settings); the deepchem refinery asks less for synthread and neutroamine; the infinite deepchem reactor is slower, and the infinite chemfuel pump needs a deepchem deposit under it.
 - Darklight: with Ideology, the standing lamp, wall light, floodlight and sun lamp can be changed to darklight if your primary ideoligion has the darkness meme, or always (mod settings). The separate darklight sun lamp is gone: the ones in your saves become sun lamps, still dark.
-- Removed: the gas turbine. The ones in your saves become chemfuel turbines.
+- Vanilla Helixien Gas Expanded: the gas turbine burns three times more gas than in the original, so that mod's industrial generator gets more power out of the same gas.
 
 CREDITS
 Original mod: Appliances Expanded by Scorpio

@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>Gewinnt verwertbares Metall aus Stahlschrott und anderen Gegenständen aus gemischten Metallen. Verbraucht viel Sprit und wird sehr heiß.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>Holzturbine</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>Ein holzbefeuerter Turbinengenerator. Zwar sperrig, liefert aber viel Strom. Muss von Hand nachgefüllt werden.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>Ein holzbefeuerter Turbinengenerator. Zwar sperrig, liefert aber viel Strom. Muss von Hand nachgefüllt werden. Für die gelieferte Leistung günstiger zu bauen als Industriegeneratoren, aber weniger effizient. Wird sehr heiß: Den Raum gut belüften.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>Sprit-Turbine</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>Ein spritbetriebenes Strahltriebwerk. Zwar sperrig, liefert aber viel Strom und kann über Spritleitungen nachgefüllt werden.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>Ein spritbetriebenes Strahltriebwerk. Zwar sperrig, liefert aber viel Strom und kann über Spritleitungen nachgefüllt werden. Für die gelieferte Leistung günstiger zu bauen als Industriegeneratoren, aber weniger effizient. Wird sehr heiß: Den Raum gut belüften.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>Sprit-Flutlicht</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

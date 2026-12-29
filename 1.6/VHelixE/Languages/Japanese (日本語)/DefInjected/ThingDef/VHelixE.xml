@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft translation (machine-assisted, using the game's own terms for this language).
+     Corrections from native speakers are welcome: Steam page or the GitHub repository. -->
+<LanguageData>
+  <!-- EN: gas-powered turbine -->
+  <CA_GasTurbine.label>タービン(helixienガス)</CA_GasTurbine.label>
+  <!-- EN: A helixien gas powered turbojet. Although cumbersome, it produces a lot of power and can be linked to the helixien gas network. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_GasTurbine.description>helixienガスで動くターボジェット。かさばるが大量の電力を生み出し、helixienガスのネットワークにつなげられる。発電量のわりに工業用発電機より安く建てられるが、効率は劣る。非常に高温になるため、部屋の換気を欠かさないこと。</CA_GasTurbine.description>
+</LanguageData>

@@ -2,6 +2,30 @@
 
 Release notes of Chemfuel Appliances Expanded (Continued), newest first.
 
+## 1.0.7
+
+1.0.7 - The gas turbine is back, and a balance pass over fuel and heat.
+
+### New
+- The gas turbine is back, with Vanilla Helixien Gas Expanded: 6000 W for 3600 helixien gas a day. It burns three times more gas than it did in the original, so the industrial generator of that mod gets more out of the same gas. The turbine is cheaper to build for the power it gives. If you have not played your save since 1.0.5, your gas turbines will still be there. If you already loaded and saved it with 1.0.6, they became chemfuel turbines, and those stay as they are.
+
+### Infinite deepchem reactor and chemfuel pump
+- The infinite chemfuel pump can be switched off, and uninstalled to move it to another deepchem deposit.
+- The infinite deepchem reactor now needs Biofuel refining too, and construction skill 8. It used to ask for less than the pump. The ones you already built stay.
+- The reactor's description now says that it needs a deepchem deposit, and that it does not spend it.
+
+### Balance
+- Turbines (chemfuel, wood and gas) give off more than twice the heat. ### If you have one in a closed room, add vents or it will get dangerous for your colonists: one vent is enough for one turbine, and three together need two. Outdoors nothing changes.
+- Large chemfuel stove: 36 chemfuel a day in use instead of 12.
+- Large chemfuel smithy: 20 chemfuel a day in use instead of 15.
+- Chemfuel smithy: 10 chemfuel a day in use instead of 20.
+- The large stove and smithy still work 50% faster than the normal ones. They used to burn less fuel too, so there was no reason to build the normal ones. Now they burn twice as much.
+
+### Tested
+- On RimWorld 1.7 (build 5041): every appliance with Vanilla Furniture Expanded - Power and Production, Vanilla Cooking Expanded and its Stews, Vanilla Chemfuel Expanded, and Vanilla Helixien Gas Expanded; the same with Better Architect Menu and with Combat Extended; and in a list of 176 mods.
+- Saves made with versions 1.0.5 and 1.0.6: everything is still there.
+- Not tested again on RimWorld 1.6, which gets the same changes.
+
 ## 1.0.6
 
 1.0.6 - Darklight for the sun lamp, deepchem production rebalanced, and pipes drawn side by side.

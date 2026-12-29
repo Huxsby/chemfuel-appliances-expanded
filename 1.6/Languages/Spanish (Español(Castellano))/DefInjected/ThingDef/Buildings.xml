@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>Extrae metal utilizable de escombros metálicos y otros objetos de metal mezclado. Consume mucho biocombustible y se calienta muchísimo.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>turbina de leña</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>Un generador de turborreactor que funciona con leña. Aunque es aparatoso, produce mucha electricidad. Hay que reabastecerlo a mano.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>Un generador de turborreactor que funciona con leña. Aunque es aparatoso, produce mucha electricidad. Hay que reabastecerlo a mano. Cuesta menos de construir que los generadores industriales para la electricidad que da, pero es menos eficiente. Se calienta muchísimo: mantén ventilada la sala.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>turbina de biocombustible</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>Un turborreactor que funciona con biocombustible. Aunque es aparatoso, produce mucha electricidad y puede reabastecerse con tuberías de biocombustible.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>Un turborreactor que funciona con biocombustible. Aunque es aparatoso, produce mucha electricidad y puede reabastecerse con tuberías de biocombustible. Cuesta menos de construir que los generadores industriales para la electricidad que da, pero es menos eficiente. Se calienta muchísimo: mantén ventilada la sala.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>lámpara de exteriores de biocombustible</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

@@ -3,7 +3,7 @@
     <ThingDef ParentName="BenchBase">
         <defName>CA_ChemfuelStoveLarge</defName>
         <label>large chemfuel stove</label>
-        <description>A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster.</description>
+        <description>A large size manufacturing stove with multiple ovens that run on chemfuel to prepare meals and cook significantly faster. Consumes a lot of chemfuel.</description>
         <thingClass>Building_WorkTable_HeatPush</thingClass>
         <graphicData>
           <texPath>Things/Buildings/Workbenches/ChemfuelLargeStove/ChemfuelLargeStove</texPath> <!-- Replace texture here -->
@@ -55,7 +55,7 @@
             </linkableFacilities>
           </li>
           <li Class="CompProperties_Refuelable">
-            <fuelConsumptionRate>12.0</fuelConsumptionRate>
+            <fuelConsumptionRate>36.0</fuelConsumptionRate>
             <fuelCapacity>120.0</fuelCapacity>
             <fuelConsumptionPerTickInRain>0.0006</fuelConsumptionPerTickInRain>
             <fuelFilter>
@@ -156,7 +156,7 @@
                 </linkableFacilities>
             </li>
             <li Class="CompProperties_Refuelable">
-                <fuelConsumptionRate>15.0</fuelConsumptionRate>
+                <fuelConsumptionRate>20.0</fuelConsumptionRate>
                 <fuelCapacity>150.0</fuelCapacity>
                 <fuelConsumptionPerTickInRain>0.0006</fuelConsumptionPerTickInRain>
                 <fuelFilter>

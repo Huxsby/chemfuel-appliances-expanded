@@ -34,12 +34,12 @@
   <CA_ChemfuelSmelter.description>Extrai metal utilizável de pedaços de escória e outros itens de metal misturado. Consome muito combustível químico e esquenta muito.</CA_ChemfuelSmelter.description>
   <!-- EN: wood-fired turbine -->
   <CA_WoodFiredTurbine.label>turbina a lenha</CA_WoodFiredTurbine.label>
-  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. -->
-  <CA_WoodFiredTurbine.description>Um gerador turbojato movido a lenha. Embora desajeitado, produz muita energia. Precisa ser reabastecido à mão.</CA_WoodFiredTurbine.description>
+  <!-- EN: A wood powered turbojet generator. Although cumbersome, it produces a lot of power. Must be refueled by hand. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_WoodFiredTurbine.description>Um gerador turbojato movido a lenha. Embora desajeitado, produz muita energia. Precisa ser reabastecido à mão. Mais barato de construir que os geradores industriais pela energia que produz, mas menos eficiente. Esquenta muito: mantenha a sala ventilada.</CA_WoodFiredTurbine.description>
   <!-- EN: chemfuel turbine -->
   <CA_ChemfuelTurbine.label>turbina a combustível químico</CA_ChemfuelTurbine.label>
-  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. -->
-  <CA_ChemfuelTurbine.description>Um turbojato movido a combustível químico. Embora desajeitado, produz muita energia e pode ser reabastecido por canos de combustível químico.</CA_ChemfuelTurbine.description>
+  <!-- EN: A chemfuel powered turbojet. Although cumbersome, it produces a lot of power, and can be refueled by chemfuel pipes. Cheaper to build than industrial generators for the power it gives, but less efficient. Runs very hot: keep its room ventilated. -->
+  <CA_ChemfuelTurbine.description>Um turbojato movido a combustível químico. Embora desajeitado, produz muita energia e pode ser reabastecido por canos de combustível químico. Mais barato de construir que os geradores industriais pela energia que produz, mas menos eficiente. Esquenta muito: mantenha a sala ventilada.</CA_ChemfuelTurbine.description>
   <!-- EN: chemfuel floodlight -->
   <CA_ChemfuelFloodlight.label>holofote a combustível químico</CA_ChemfuelFloodlight.label>
   <!-- EN: A tall chemfuel-powered lamp that lights an area, able to be placed outside without catching fire, making it ideal for road lighting and only turns on at night. -->

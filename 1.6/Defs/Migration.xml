@@ -9,10 +9,6 @@
         <CA_SunlampDark>
           <replacement>CA_Sunlamp</replacement>
         </CA_SunlampDark>
-        <!-- Same size and cost -->
-        <CA_GasTurbine>
-          <replacement>CA_ChemfuelTurbine</replacement>
-        </CA_GasTurbine>
       </ThingDef>
     </migratedDefs>
   </VEF.DefMigrationDef>
